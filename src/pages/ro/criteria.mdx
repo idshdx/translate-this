@@ -1,0 +1,146 @@
+---
+layout: "@layouts/default.astro"
+title: Criterii
+draft: false
+---
+
+### Cuprins
+
+- [Definiții](#definitions)
+- [Cerințe universale](#universal-requirements)
+- [Stocare de rezervă și cloud](#backup--cloud-storage)
+- [Cărți și documente](#books--documentaries)
+- [Extensii browser](#browser-extensions)
+- [Configurări și aplicații de birou](#desktop-settings--apps)
+- [Email Aliasing](#email-aliasing)
+- [Mesaj criptat](#encrypted-messaging)
+- [Legături și resurse](#links--resources)
+- [Configurări și aplicații mobile](#mobile-settings--apps)
+- [Autentificare multifactor](#multifactor-authentication)
+- [Administratori de parole](#password-managers)
+- [Mascarea platilor](#payment-masking)
+- [Podcast-uri și videoclipuri](#podcasts--videos)
+- [Voce-over-IP (Voip)](#voice-over-ip-voip)
+- [Rețele virtuale private (VPN)](#virtual-private-networks-vpns)
+- [Navigatori web](#web-browsers)
+
+# Criterii
+
+Fiecare serviciu pe care îl recomandăm trebuie să îndeplinească cel puțin următoarele criterii.
+
+## Definiții
+
+Deoarece multe cuvinte și fraze pot fi subiective, am clarificat unele dintre utilizările noastre aici pentru a evita confuzia.
+
+- **Menținut activ** - Un dezvoltator (sau o echipă de dezvoltare) care actualizează și îmbunătățește în mod regulat proiectul și care se angajează cu feedback-ul utilizatorului, cum ar fi rapoartele de eroare, CV-urile de caracteristici etc. Nu impunem termene specifice acestei definiții deoarece diferite proiecte necesită frecvențe de actualizare diferite, iar diferite echipe de dezvoltare dispun de resurse diferite în ceea ce privește timpul și expertiza. Cu toate acestea, ar trebui să fie ușor de dovedit că proiectul este încă menținut pentru a se califica.
+
+- **Toate sistemele de operare** - Debian, Fedora, Mac, Windows, Android și iOS.
+
+- **Semnare anonimă** - Inregistrarea nu necesita posibila identificare a informatiilor precum un numar de telefon SIM, nume real sau card de credit. Numerele VoIP, adresa de e-mail mascată și criptomoneda sunt forme acceptabile de verificare.
+
+- **Big Tech** - Companiile mari de tehnologie care se angajează în practici de protecție a vieții private, cum ar fi colectarea mai multor date decât este necesar, vânzarea de anunțuri de orientare și mai mult. Companiile includ, dar nu se limitează la Google, Amazon, Facebook, Apple, Microsoft, Discord, Snapchat, TikTok, etc.
+
+- **Mesaj efemeral** - capacitatea de a seta mesaje pentru a șterge automat de pe dispozitiv (și de obicei dispozitive receptoare) după o anumită perioadă de timp.
+
+- **Rezistent la metadate** - Serviciul a luat măsuri semnificative pentru a reduce cantitatea de metadate poate fi colectată de către un actor interior, ordin juridic sau adversar care interceptează traficul într-o stare implicită (adică, fără a exploata alte zero zile, vulnerabilități sau alte eforturi semnificative în afara funcționării tipice a serviciului). Acest lucru ar putea include (dar nu este limitat la) lucruri cum ar fi utilizarea arhitecturii multi-hop pentru a ascunde adresa IP expeditorului sau nu logare istoricul mesajului. _NOTĂ IMPORTANTĂ:_ Acesta este un criteriu larg. Exact ce metadate este obfuscat și modul în care variază de la serviciu la serviciu. Cititorii nu ar trebui să presupună niciodată că toate metadatele sunt protejate sau chiar că toate serviciile obfuscate aceleași metadate. Vă rugăm să consultați serviciul în cauză pentru mai multe detalii cu privire la metadatele pe care le protejează și cum.
+
+- **Auditat recent** - codul a fost examinat de un auditor calificat, independent, terț în ultimii 5 ani și rezultatele au fost publicate într-o formă completă și inteligibilă
+
+- **Sursă disponibilă** - majoritatea covârșitoare a codului sursă este disponibilă pentru revizuire de către oricine pentru a audita, sugerează îmbunătățiri sau raportează vulnerabilități. Orice biți de proprietate ar trebui să fie păstrate la un nivel minim și ar trebui să aibă un motiv valabil pentru a le menține în proprietate, cum ar fi cerințele de autorizare a codului fiind utilizate sau din motive de securitate (ex, Semnal păstrarea caracteristicilor anti-spam ascunse pentru a încetini căutarea spam-urilor).
+
+## Cerințe universale
+
+- Trebuie menținută activ.
+- Trebuie să fie disponibile pe toate sistemele de operare (dacă este cazul). Aplicații web acceptabile pentru desktop, deși nu sunt preferate.
+- Aplicațiile mobile trebuie să fie disponibile prin magazinele Google Play și/sau Apple App (dacă este cazul). F-Droid și / sau APK preferat pentru dispozitive Android.
+- Recomandările trebuie să fie disponibile (cel puțin din partea clientului), cu excepția cazului în care există puține sau nu există astfel de alternative.
+- Recomandările proprii trebuie să aibă un istoric stabilit sau o asigurare a respectării vieții private a utilizatorilor și a suveranității datelor sau trebuie să ofere caracteristici semnificative care să nu fie găsite în omologii lor disponibili care ar fi benefice pentru un model tipic de amenințare
+- Serviciile ar trebui să fie accesibile utilizatorilor finali individuali. Serviciile precum mesageria în timp real, managerii de parole sau e-mailul au adesea o componentă B2B. Acest lucru este în regulă, dar acestea trebuie să aibă, de asemenea, un braț orientat spre consumatori pentru utilizatorii finali individuali să se alăture cu ușurință și să utilizeze serviciul.
+
+## Stocare de rezervă și cloud
+
+- Trebuie să ofere un plan gratuit
+- Trebuie să fie zero cunoștințe
+- Trebuie să vizeze consumatorii (ex, nu ar trebui să existe o abundență de discuții pe paginile principale ale site-ului web despre API-uri, conformitate, și alte subiecte care nu ar fi de interes pentru un consumator mediu)
+
+## Cărți și documente
+
+- Poate fi scutită de regula "trebuie menținută activ," cu toate acestea nu trebuie să fie mai mare de 5 ani sau trebuie să fie probabil încă relevantă și exactă
+- Numai non-ficțiune
+- Numai conținut educațional
+
+## Extensii browser
+
+- Trebuie să îmbunătățească în mod semnificativ confidențialitatea și/sau securitatea utilizatorului până la punctul de compensare a riscului de imprimare suplimentară a browser-ului activat
+
+## Configurări și aplicații de birou
+
+- Modificările de setări recomandate trebuie să reducă cantitatea de date transmise dezvoltatorilor sau trebuie să îmbunătățească securitatea dispozitivului împotriva amenințărilor comune
+- Modificările de setări recomandate nu trebuie să întrerupă funcționalitatea
+
+## Email Aliasing
+
+- Email aliassing nu este același lucru cu e-mailuri temporare sau arzătoare. pseudonimele de e-mail trebuie să ofere adrese de e-mail persistente care înainte la un inbox existent pentru utilizare pe termen lung și gestionarea ușoară
+- Trebuie să permită utilizatorilor să inițieze o nouă conversație de e-mail dintr-un alias
+- Trebuie să permită utilizatorilor să creeze în mod realist un număr mare de pseudonime (cel puțin sute)
+- Trebuie cel puțin să ofere un portal web pentru a gestiona contul și pseudonimele
+- Trebuie să sprijine criptarea PGP
+
+## Mesaj criptat
+
+- Trebuie să aibă mesaje criptate de la un capăt la altul activate implicit
+- Abilitatea de a exporta mesaje (numai mesageri de e-mail, încurajați în timp real)
+- Trebuie să sprijini domenii personalizate (numai e-mail)
+- Trebuie să sprijine mesageria efemeră (numai mesageria în timp real)
+- Trebuie să fie rezistent la metadate (numai mesagerie în timp real)
+
+## Legături și resurse
+
+- Trebuie să fie direct relevante pentru confidențialitatea datelor individuale și/sau securitatea cibernetică
+
+## Configurări și aplicații mobile
+
+- Modificările de setări recomandate trebuie să reducă cantitatea de date transmise producătorului dispozitivului, transportatorului de celule și/sau dezvoltatorilor de aplicații și/sau trebuie să îmbunătățească securitatea dispozitivului împotriva amenințărilor comune
+- Modificările de setări recomandate nu trebuie să întrerupă funcționalitatea
+
+## Autentificare multifactor
+
+- Cheile hardware sunt degajate de regula "trebuie menținute activ" datorită faptului că mulți obțin securitate prin faptul că nu forțează actualizările
+- Trebuie să ofere capacitatea de a exporta semințe
+
+## Administratori de parole
+
+- Pentru ușurința de utilizare a publicului țintă, managerii de parole apatrizi nu sunt permise
+- Trebuie să sprijine crearea, stocarea, importul și exportul cheilor de acces
+- Trebuie să ofere instrumente pentru a ajuta la identificarea posibilelor vulnerabilități ale parolei, cum ar fi parolele slabe, reutilizate sau încălcate
+- Trebuie să fie [auditat recent](/criteria/#definitions)
+
+## Mascarea platilor
+
+- Trebuie să permită crearea a cel puțin un card de credit sau de debit care permite informații bancare reale utilizatorului să fie protejate împotriva skimming card sau furt
+
+## Podcast-uri și videoclipuri
+
+- Trebuie să producă în mod activ conținut
+- Accentul educativ pe conținut
+- Numai conținut neficțiune
+
+## Voce-over-IP (Voip)
+
+- Trebuie să fie capabil de a face și primi apeluri, SMS și MMS la numere de telefon "regulate"
+- Trebuie să aibă o aplicație mobil prima parte
+- Trebuie să vizeze consumatorii (ex, nu ar trebui să existe o abundență de discuții pe paginile principale ale site-ului web despre API-uri, conformitate, și alte subiecte care nu ar fi de interes pentru un consumator mediu)
+- Excepția de la cerința "toate sistemele de operare," necesară numai pentru a fi disponibile pentru dispozitivele mobile (apps desktop preferat)
+
+## Rețele virtuale private (VPN)
+
+- Nu trebuie să țină jurnale
+- Trebuie să aibă clienți disponibili la sursă.
+- Trebuie să oferiți un bloc ad/tracker/malware într-o anumită capacitate rezonabilă
+- Trebuie să ofere cel puțin o formă de plată anonimă (cash, Monero, sau ZCash)
+- Aplicațiile trebuie să fie disponibile pe toate sistemele de operare
+
+## Navigatori web
+
+- Trebuie să fie capabil de auto-actualizare
+- Modificările de setări recomandate trebuie să îmbunătățească confidențialitatea și/sau securitatea utilizatorilor în timp ce provoacă puține sau deloc întreruperi pe site-urile utilizate în mod obișnuit

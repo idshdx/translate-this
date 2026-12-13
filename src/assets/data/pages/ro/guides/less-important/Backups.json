@@ -1,0 +1,50 @@
+{
+  "filen": {
+    "name": "Filen",
+    "logo": "/images/logos/filen.png",
+    "logo_alt": "Filen logo",
+    "link": "https://filen.io/r/834a3bd235bca0caa53141f2ebc30438",
+    "use_cases": [],
+    "pros": [
+      "Include funcția de chat text cu alți utilizatori",
+      "Include note"
+    ],
+    "cons": [
+      "Neauditat",
+      "Nu este disponibil în F- Droid",
+      "Linkurile publice de partajare a fișierelor sunt o caracteristică plătită"
+    ]
+  },
+  "mega": {
+    "name": "Mega",
+    "logo": "/images/logos/mega.png",
+    "logo_alt": "MEGA Logo",
+    "link": "https://mega.nz/aff=UBJLjO7sxZU",
+    "use_cases": [],
+    "pros": [
+      "Include text, audio, și funcția de chat video cu alți utilizatori"
+    ],
+    "cons": [
+      "Neauditat",
+      "Nu este disponibil în F- Droid",
+      "[Cercetare](https://arstechnica.com/information-technology/2022/06/mega-says-it-cant-decrypt-your-files-new-poc-exploit-shows-otherwise/) sugerează că codul Mega este foarte neglijent și confuz, crescând riscul de vulnerabilități",
+      "Mega este [presupus](https://gitlab.com/thenewoil/website/-/issues/79) să fi fost implicat în elaborarea legislației anti-privație în UE (nedovedită)"
+    ]
+  },
+  "protondrive": {
+    "name": "ProtonDrive",
+    "logo": "/images/logos/protondrive.png",
+    "logo_alt": "ProtonDrive Logo",
+    "link": "https://go.getproton.me/aff_c?offer_id=43&aff_id=2187",
+    "use_cases": [],
+    "pros": [
+      "Include ecosistem (VPN, Mail, calendar, manager de parole)",
+      "Recent [auditat](https://proton.me/blog/security-audit-all-proton-apps)"
+    ],
+    "cons": [
+      "Aplicații numai pentru Android, iOS, Mac, & Windows. Numai pe web pe Linux",
+      "Stocarea este împărțită cu contul dumneavoastră de email",
+      "Nu este disponibil în F- Droid"
+    ]
+  }
+}

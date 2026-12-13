@@ -1,0 +1,72 @@
+{
+  "2fas": {
+    "name": "2FAS",
+    "logo": "/images/logos/2fas.png",
+    "logo_alt": "2FAS logo",
+    "link": "https://2fas.com/",
+    "use_cases": [],
+    "pros": [
+      "Disponibil pe Android & iOS",
+      "Se poate sincroniza cu Mac prin intermediul extensiei browser-ului și clipboard-ul partajat (a se vedea Cons)"
+    ],
+    "cons": [
+      "Nu este disponibil pe F-Droid",
+      "Sincronizarea dispozitivului necesită iCloud, date necriptate chiar și cu [Protecția avansată a datelor](/guides/most-important/mobile-settings)"
+    ]
+  },
+  "aegis": {
+    "name": "Aegis Authenticator",
+    "logo": "/images/logos/aegis.png",
+    "logo_alt": "Aegis Authenticator Logo",
+    "link": "https://getaegis.app/",
+    "use_cases": [],
+    "pros": [
+      "Disponibil pe [F- Droid](https://f-droid.org/en/packages/com.beemdevelopment.aegis/)",
+      "Permite backup-uri automate (doar nor)"
+    ],
+    "cons": [
+      "Numai Android"
+    ]
+  },
+  "bitwarden": {
+    "name": "Bitwarden Authenticator",
+    "logo": "/images/logos/bitwarden_auth.png",
+    "logo_alt": "Bitwarden Authenticator Logo",
+    "link": "https://bitwarden.com/products/authenticator/",
+    "use_cases": [],
+    "pros": [
+      "Disponibil pe Android & iOS"
+    ],
+    "cons": [
+      "Nu este disponibil pe F-Droid"
+    ]
+  },
+  "ente": {
+    "name": "ente Authenticator",
+    "logo": "/images/logos/ente-auth.png",
+    "logo_alt": "ente Authenticator logo",
+    "link": "https://ente.io/auth/",
+    "use_cases": [],
+    "pros": [
+      "Disponibil pe [toate sistemele de operare](/criteria#definitions)",
+      "Disponibil pe [F- Droid](https://f-droid.org/en/packages/io.ente.auth/)",
+      "Nu este necesar niciun cont (numai modul offline)"
+    ],
+    "cons": [
+      "@ info: whatsthis"
+    ]
+  },
+  "proton": {
+    "name": "Proton Authenticator",
+    "logo": "/images/logos/protonauth.png",
+    "logo_alt": "Proton Authenticator Logo",
+    "link": "https://proton.me/authenticator",
+    "use_cases": [],
+    "pros": [
+      "Disponibil pe [toate sistemele de operare](/criteria#definitions)",
+      "Disponibil pe [F- Droid](https://f-droid.org/en/packages/proton.android.authenticator.fdroid/)",
+      "Include ecosistemul proton (VPN, calendar, e-mail, stocare cloud, manager parole, și mai mult)"
+    ],
+    "cons": []
+  }
+}

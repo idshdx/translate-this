@@ -1,0 +1,62 @@
+{
+  "criterias": [
+    "Indice",
+    "AI"
+  ],
+  "tools": {
+    "brave": {
+      "name": "Brave Search",
+      "logo": "/images/logos/brave.png",
+      "link": "https://search.brave.com/",
+      "values": {
+        "Indice": "Curajos",
+        "AI": "Da"
+      }
+    },
+    "ecosia": {
+      "name": "Ecosia",
+      "logo": "/images/logos/ecosia.png",
+      "link": "https://www.ecosia.org/",
+      "values": {
+        "Indice": "[Bing și Google](https://ecosia.helpscoutdocs.com/article/579-search-results-providers)",
+        "AI": "Da"
+      }
+    },
+    "kagi": {
+      "name": "Kagi",
+      "logo": "/images/logos/kagi.png",
+      "link": "https://kagi.com/",
+      "values": {
+        "Indice": "Kagi, [altele](https://help.kagi.com/kagi/search-details/search-sources.html)",
+        "AI": "Opțional"
+      }
+    },
+    "mojeek": {
+      "name": "Mojeek",
+      "logo": "/images/logos/mojeek.png",
+      "link": "https://www.mojeek.com/",
+      "values": {
+        "Indice": "Mojeek",
+        "AI": "Nu"
+      }
+    },
+    "searx": {
+      "name": "SearXNG",
+      "logo": "/images/logos/searxng.png",
+      "link": "https://github.com/searxng/searxng",
+      "values": {
+        "Indice": "Depinde de caz",
+        "AI": "Nu"
+      }
+    },
+    "waterfox": {
+      "name": "Waterfox",
+      "logo": "/images/logos/waterfox.png",
+      "link": "https://search.waterfox.net/",
+      "values": {
+        "Indice": "Google",
+        "AI": "Nu"
+      }
+    }
+  }
+}

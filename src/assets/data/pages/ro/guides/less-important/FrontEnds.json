@@ -1,0 +1,47 @@
+{
+  "criterias": [
+    "Alternative"
+  ],
+  "tools": {
+    "instagram": {
+      "name": "Instagram",
+      "values": {
+        "Alternative": [
+          "[FxInstagram](https://www.xnstagram.com/)"
+        ]
+      }
+    },
+    "reddit": {
+      "name": "Reddit",
+      "values": {
+        "Alternative": [
+          "[Redlib](https://github.com/redlib-org/redlib)",
+          "[Eddrit](https://github.com/corenting/eddrit)"
+        ]
+      }
+    },
+    "twitter": {
+      "name": "Twitter",
+      "values": {
+        "Alternative": [
+          "[Nitter](https://github.com/zedeus/nitter/wiki/Instances)",
+          "[FxEmbed](https://github.com/FxEmbed/FxEmbed)",
+          "[vxTwitter/fixvx](https://github.com/dylanpdx/BetterTwitFix)"
+        ]
+      }
+    },
+    "youtube": {
+      "name": "YouTube",
+      "values": {
+        "Alternative": [
+          "[Invidios](https://redirect.invidious.io/) (Web)",
+          "[Conducte](https://github.com/TeamPiped/documentation/blob/main/content/docs/public-instances/index.md) (Web)",
+          "[FreeTube](https://freetubeapp.io/) Linux, Mac, Windows",
+          "[NewPipe](https://newpipe.net/) (Android)",
+          "[GrayJay](https://grayjay.app/) (Android, Linux, Mac, Windows)",
+          "[LibreTube](https://libretube.dev/) (Android)"
+        ]
+      }
+    }
+  }
+}

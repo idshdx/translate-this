@@ -1,0 +1,85 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Îți susțin datele\""
+topic: "\"Cum să păstrezi întăriri bune\""
+weight: 2
+draft: false
+---
+
+import ProsAndCons from "@components/charts/ProsAndCons.astro";
+import data from "@assets/data/pages/ro/guides/less-important/Backups.json";
+
+# Susține - ți datele
+
+În aceste zile, marea majoritate a serviciilor pe care le folosim sunt bazate pe cloud-uri și, prin urmare, susținute automat (chiar și în spațiul de confidențialitate). **Backup-urile sunt critice deoarece dispozitivele eșuează în mod regulat, rup, sau sunt furate, pierdute sau corupte.** Pentru a dezvolta bune obiceiuri de rezervă, **Mai întâi trebuie să decizi cât spațiu ai nevoie.** Acest lucru vine în trei părți: dimensiunea, frecvența, și gama de backup-uri.
+
+- **Dimensiune**: Dacă sunteți îngrijorat doar cu privire la backup fișiere text importante și documente financiare, dimensiunea va fi probabil mic. Dacă veți fi backup video și imagini, veți dori ceva mai mult în gama de sute de gigabytes sau puțini terabytes.
+- **Frecvență**: În mediile corporative, backup-urile sunt adesea efectuate zilnic sau de mai multe ori pe zi. Acasă, o dată pe săptămână sau chiar mai puțin poate fi adecvat. Depinde de tine. Păstrați backup-uri destul de des că, în cazul în care calculatorul prăbușit chiar înainte de următoarea copie de rezervă, nu ar fi o pierdere crippling, dar nu atât de des că este perturbator pentru rutinele tale.
+- **Gamă**: Într-un mediu de afaceri, s-ar putea să fie necesar pentru a păstra înregistrările certificate pentru o perioadă de timp stabilită, până la 10 ani sau mai mult în unele industrii. Acasă, asta e din nou o preferință personală. Vrei cel puțin 6 luni de rezervă? 12?
+
+Chiar dacă backup-ul o singură dată este mic, păstrarea de copii frecvente se pot adăuga rapid. **Vă recomandăm crearea primului fișier de rezervă sau dosar, uita la dimensiunea, apoi utilizați această informație pentru a calcula cât de mult spațiu de stocare aveți nevoie pe baza frecvenței de rezervă dorite și gama.**
+
+În general, backup-urile manuale sunt dezaprobate. E mult prea ușor să uiți să le faci. **Este recomandat să utilizați un fel de software de rezervă automată atunci când este posibil.** Windows și Mac au caracteristici care vă permit să automatizați procesul de backup inclusiv frecvența, care fișiere să includă, și unde să le stocheze. Dacă vă decideți să se ocupe manual de backup-uri pentru orice motiv, asigurați-vă că pentru a stabili memento-uri eficiente recurente, astfel încât să nu uitați.
+
+În sfârșit, **Testează-ți întăririle.** În industria IT, există o zicală: "Dacă nu ți-ai testat rezervările, nu ai copii de rezervă." După adoptarea strategiei de rezervă, testați o recuperare pentru a vă asigura că înțelegeți cum funcționează și că ați făcut atât backup-ul cât și recuperarea corectă. Fă un test de recuperare din când în când pentru a te asigura că nimic nu s-a schimbat sau a devenit corupt. Nimic nu e mai rău decât să suferi o pierdere de date și să afli că nu ai dat înapoi ceea ce credeai că ești sau că procesul de restaurare e mai confuz decât te așteptai și ai greșit.
+
+**Notă**: Asigurați-vă că pentru a cripta dispozitivele de rezervă - locale sau offsite - folosind instrucțiunile din [secțiunea anterioară](/guides/moderately-important/devices).
+
+## Regula 3-2-1
+
+Regula 3-2-1 este un ghid pentru a lua în considerare modul de organizare a backup-uri în mod eficient. Acesta precizează că trebuie să aveți 3 copii ale datelor dumneavoastră - 2 copii de rezervă plus copia în direct (zi în uz). Ar trebui să aveți 2 formate separate pentru copiile de rezervă - cum ar fi un hard disk extern și un DVD. În cele din urmă, ar trebui să aveți 1 dintre aceste copii offsite, cum ar fi în nor sau la casa unui prieten în caz de daune fizice sau dezastru la locație. Recomand cu tărie [criptare](/guides/moderately-important/devices) toate copiile de rezervă (și alte dispozitive), în special copiile de la distanță. Fie că este un prieten apropiat sau un furnizor de cloud, vă încredințează o mulțime de date sensibile la acea locație. Poate că prietenul tău este de încredere, dar cineva care vine peste și găsește accidental de rezervă nu este. În următoarea secțiune voi discuta despre niște opțiuni de cloud.
+
+## Backup-uri cloud care privesc confidențialitatea
+
+În general vorbind, **Vă sfătuiesc să nu utilizați Google Drive, Dropbox, iCloud sau servicii similare**, primar pentru că nu sunt [zero cunoștințe](/guides/prologue/encryption). Pentru cei care se întreabă despre setarea Advanced Data Protection iCloud, vezi [Aici.](/guides/less-important/backups#iclouds-advanced-data-protection-program). Dacă trebuie să utilizați unul dintre ceilalți furnizori principali, [vezi mai jos](/guides/less-important/backups#mainstream-cloud-providers).
+
+<img
+  src="/images/logos/nextcloud.png"
+  alt="Nextcloud logo"
+  class="float-right mx-6 w-24"
+/>
+Dacă decideți că soluția de rezervă offsite ar trebui să implice un serviciu cloud
+pentru orice motiv, **există mai multe soluții de rezervă securizate și private.**
+Cel mai bun scenariu este de a auto-host a [Următorul nor](https://nextcloud.com/)
+server astfel încât să aveți control complet și total al datelor pe un de încredere, deschis
+platforma sursă. Următorul cloud este un apartament de birou complet cu
+stocare, editarea online a documentelor, calendare, liste de făcut și multe, multe altele
+caracteristici prin module terțe. Cu toate acestea, acest lucru poate fi nerealist pentru mulți pentru o
+numărul de motive, astfel încât o opțiune este de a selecta un
+[furnizor](https://nextcloud.com/signup/). (Vă rugăm să rețineți că Nextcloud
+în esență [Nu pot.](https://nextcloud.com/blog/encryption-in-nextcloud/) fi
+Zero-cunoștințe în acest moment. Asigurați-vă că aveți încredere în furnizor sau utilizați Cryptomator
+(discutat mai jos) pentru protecție suplimentară.) Dacă această opțiune nu satisface nevoile dumneavoastră,
+Am selectat câteva sugestii de mai jos.
+
+_Listat în ordine alfabetică, nu în ordinea recomandării_
+
+<ProsAndCons data={data} headingLevel={4} />
+
+**[Click aici pentru a vedea criteriile mele pentru selectarea acestor servicii](/criteria#backup--cloud-storage)**
+
+### Furnizorii de cloud-uri principali
+
+<img
+  src="/images/logos/cryptomator.png"
+  alt="Cryptomator logo"
+  class="float-left mx-6 w-24"
+/>
+**Dacă nici una dintre aceste opțiuni funcționează pentru tine - sau dacă doriți să adăugați un
+strat suplimentar de securitate la una dintre opțiunile sugerate mai sus - apoi I
+recomandă utilizarea [Criptomator](https://cryptomator.org/).** Criptomatorul este un
+instrument open source care vă permite să creați cu ușurință un seif criptat în
+Dosarul de stocare în cloud trebuie sincronizat cu alte dispozitive. Cryptomator este liber de utilizat
+pe desktop, dar necesită o cheie de licență unică pentru a utiliza pe iOS sau Android (
+Licența nu este transferabilă între sistemele de operare, așa că, dacă ați mutat de la iOS
+Android, de exemplu, ar trebui să cumpere o nouă licență). În ciuda
+costul și faptul că există alte metode de a obține același rezultat;
+Criptomatorul este recomandarea mea principală pentru acest caz special de utilizare (crearea unei
+seif criptat în interiorul de stocare nor pentru a fi sincronizate pe dispozitive) deoarece
+de usurinta de utilizare si reputatia de lunga durata a Criptomatorului.
+
+### Programul avansat de protecție a datelor iCloud
+
+Cu lansarea Apples [Protecția avansată a datelor](https://support.apple.com/en-us/HT202303) program, există cu siguranță cei vor întreba dacă aceasta este o soluție acceptabilă de stocare a norilor. Răspunsul scurt este probabil, dar eu nu sunt un fan. În primul rând, programul Advanced Data Protection este de proprietate, ceea ce înseamnă că există foarte puțină transparență în securitatea sau implementarea securității. În timp ce eu personal nu cred că Apple ar introduce intenționat backdoors în program, am văzut din nou de timp că mare, cod complicat ca care poate conține cu ușurință bug-uri, vulnerabilități, și alte oportunități de îmbunătățire. Închiderea codului sursă înseamnă că va dura mai mult pentru cei care vor fi găsiți și reparați, și între timp băieții răi le-ar putea găsi și exploata. În plus, programul Advanced Data Protection vă blochează în ecosistemul Apple, ceea ce face mai greu pentru tine de a lua datele la o nouă platformă dacă vă decideți vreodată în viitor. Prefer soluții open source care sunt disponibile pe o gamă largă de sisteme de operare, oferindu-vă agilitatea de a pivota cu ușurință pentru orice motiv și asigurarea transparenței. Acestea fiind spuse, dacă ați încercat soluțiile de mai sus și ele nu funcționează pentru dvs., atunci pornirea protecției Advanced Data Protection este cu siguranță mai bună decât utilizarea acesteia. Asigurați-vă că pentru a citi pe el mai întâi și să cunoască limitările, în special importanța [nu uita parola sau cheile de criptare](/guides/prologue/encryption##dont-lose-your-password).
+
+**Dacă urmați pașii de pe această pagină, ar fi trebuit să creați copii de rezervă sigure și coerente** care vă va proteja în cazul unui dispozitiv pierdut, furat sau deteriorat, sau chiar temutul ransomware.

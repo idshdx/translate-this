@@ -1,0 +1,82 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Privacy: Cripted Texting/Calling\""
+topic: "Mesagerie criptată în timp real"
+weight: 8
+draft: false
+---
+
+import Highlighting from "@components/common/Highlighting.astro";
+import ProsAndCons from "@components/charts/ProsAndCons.astro";
+import data from "@assets/data/pages/ro/guides/moderately-important/Messaging.json";
+
+# Mesagerie criptată în timp real
+
+## Ce este criptat Messaging?
+
+**Înscrierea finală (E2EE) este o formă de comunicare în care mesajele sunt criptate astfel încât doar persoanele implicate în conversație să le poată citi.** Vezi? [Înțelegerea criptării](/guides/prologue/encryption) pentru mai multe informații cu privire la acest lucru.
+
+## De ce am nevoie de mesaje criptate?
+
+În aceste zile, toate mesajele sunt criptate (cu excepția mesajelor SMS), dar furnizorul de servicii (Google, Facebook, etc) are cheile pentru a decripta mesajele și le poate citi în cazul în care doresc sau li se ordonă un mandat. Acest lucru înseamnă că o companie poate scana mesajele la [Introduceți anunțuri nedorite](https://twitter.com/chrismlacy/status/1409727836093513729) sau [alterează sau blochează](https://www.theverge.com/2018/12/12/18137795/fcc-text-message-rule-classification-spam) mesaje în întregime, sau că o [angajat necinstiți](https://www.uscybersecurity.net/cyberNews/shopify-breach/) poate fura imaginile și informațiile pe care le transmite. E2EE Messaging face acest lucru imposibil.
+
+## Ce să caut într - un mesager criptat?
+
+**Cel mai important lucru e să te asiguri că persoana pe care o contactezi folosește același serviciu ca și tine.** Aceste servicii funcționează numai dacă ambele părți utilizează același sistem de criptare. Atunci când luați o decizie, trebuie să luați în considerare dacă oricare dintre contactele dumneavoastră utilizează deja pe scară largă un mesager criptat. Dacă niciunul dintre contactele dumneavoastră nu utilizează un mesager criptat sau dacă credeți că există loc pentru îmbunătățiri, luați în considerare unul din lista de mai jos.
+
+## Să evităm următoarele lucruri
+
+<Highlighting variant="warning">
+
+- **Telegramă** nu poate fi de încredere și nu este privat sau sigur. Pentru început, mesajele de pe Telegramă nu sunt criptate implicit. Mesajele de grup nu pot fi criptate de la un capăt la altul, iar mesajele de la unu la unu pot fi criptate doar pe telefoane și nu pe dispozitive de birou. Mai mult, Telegram are [Mințit în mod deschis](https://www.youtube.com/watch?v=mOHzG-Xp978) pentru utilizatori de ani de zile cu privire la practicile lor de informare a datelor. Nu am încredere în Telegramă, nici nu cred că cineva ar trebui. Dacă insiști să folosești Telegramă, consideră-o o platformă de socializare deschisă și nu un mesager criptat. Să nu ai încredere în ceva ce n-ai vrea să fie public pentru ca lumea să vadă.
+- **WhatsApp** este deținută de Meta (fostul Facebook), care este un cunoscut [inamicul vieții private](https://www.forbes.com/sites/thomasbrewster/2017/01/22/whatsapp-facebook-backdoor-government-data-request/#3be52f0c1030), și colectează cantități masive de [metadate](/guides/prologue/metadata) cu [Alte servicii Meta](https://www.wired.com/story/whatsapp-instagram-facebook-data/) pentru publicitate. În timp ce conținutul în sine poate fi criptat, există opțiuni mai bune care respectă metadatele.
+
+</Highlighting>
+
+_Listat în ordine alfabetică, nu în ordinea recomandării_
+
+<ProsAndCons data={data} headingLevel={4} />
+
+**[Click aici pentru a vedea criteriile mele pentru selectarea acestor servicii](/criteria#encrypted-messaging)**
+
+## Mențiuni onorabile
+
+### Briar
+
+<img
+  src="/images/logos/briar.png"
+  alt="Briar logo"
+  class="float-left mx-6 w-24"
+/>
+[Briar](https://briarproject.org/) este disponibil numai pe Android (și un Linux
+versiune încă în testare). De asemenea, aceasta nu sprijină o metodă de export a datelor de chat.
+Ca atare, aceasta nu îndeplinește cerințele pentru listarea pe acest site. Cu toate acestea,
+Androizii sunt mult mai mult
+[frecvente](https://www.statista.com/statistics/272698/global-market-share-held-by-mobile-operating-systems-since-2009/)
+decât iPhone-uri în cele mai multe părți ale lumii. În plus, Briar poate lucra chiar și în
+părți ale lumii în care infrastructura este nesigură sau a fost distrusă.
+Acest lucru se datorează faptului că Briar este un mesager peer-to-peer care nu se bazează pe orice
+servere - se poate conecta direct la alte dispozitive prin Bluetooth sau WiFi, făcând
+atât imposibil de cenzurat și viabil chiar și atunci când internetul sau turnurile de celule
+nu sunt funcționale. În plus, Briar este special conceput pentru jurnaliști,
+activiști și cei cu modele deosebit de periculoase. Traseul de date
+prin Tor atunci când este posibil să se dezbrace metadatele. Briar este considerat unul dintre cele mai
+opțiuni sigure disponibile pentru mesageria privată. Din nou, Briar nu este oficial
+recomandat aici pentru că nu este cross-platform și lipsește chat backup
+funcționalitate, dar dacă locuiți într-o zonă extrem de volatilă cu nesiguranță
+rețea și un număr mare de utilizatori Android în zona ta, Briar ar fi mea
+recomandare de top fără rezervare.
+
+### Molly.
+
+<img
+  src="/images/logos/molly.png"
+  alt="Briar logo"
+  class="float-left mx-6 w-24"
+/>
+
+[Molly.](https://molly.im/) este o furculiță de semnal care face îmbunătățiri suplimentare de confidențialitate și securitate la Semnal. Merită remarcat faptul că nu consider că există ceva "greșit" cu Semnalul, Molly pur și simplu decide să meargă mai sus și mai departe. Molly nu se califică pentru lista completă aici, deoarece este Android-numai, cu toate acestea, pentru utilizatorii Android, există o mulțime de motive pentru a lua în considerare utilizarea Molly. Pentru unul, Molly nu depinde de servicii Google în nici un fel, ceea ce face ideal pentru [OS personalizat](/guides/moderately-important/mobile-habits/) utilizatorii să primească notificări fiabile. Molly este capabil de auto-blocare după perioade de inactivitate (sau reboots dispozitiv), criptarea bazei de date pentru securitate suplimentară împotriva chiar și celor mai avansate amenințări. Acesta oferă, de asemenea, diferite caracteristici de rezitanță cenzură decât Semnal. Vă rugăm să rețineți, totuși, că, deoarece Molly nu este un client oficial de semnal, va exista întotdeauna o scurtă întârziere între actualizările de semnal și implementarea Molly a acestor actualizări. În timp ce Molly se străduiește să păstreze aceste întârzieri cât mai scurt posibil, utilizatorii care doresc cele mai recente actualizări cât mai repede posibil pot dori să ia în considerare șederea cu aplicația de semnal stoc.
+
+### Sfaturi și trucuri
+
+- Unele resurse suplimentare pentru a decide care mesaj securizat este potrivit pentru tine ar putea include [Graficul de comparare a aplicațiilor de mesagerie securizate](https://www.securemessagingapps.com/), [SecuChart](https://bkil.gitlab.io/secuchart/), și [Acest grafic](https://www.messenger-matrix.de/messenger-matrix-en.html).

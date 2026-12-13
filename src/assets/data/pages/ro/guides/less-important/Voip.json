@@ -1,0 +1,88 @@
+{
+  "hushed": {
+    "name": "Hushed",
+    "logo": "/images/logos/hushed.png",
+    "logo_alt": "Hushed logo",
+    "link": "https://hushed.com",
+    "use_cases": [],
+    "pros": [
+      "Numere nelimitate",
+      "Apeluri internaționale",
+      "Nu necesită numărul SIM"
+    ],
+    "cons": [
+      "Fără nivel liber",
+      "Numai numerele de telefon americane și canadiene",
+      "Nicio aplicație de birou"
+    ]
+  },
+  "google voice": {
+    "name": "Google Voice",
+    "logo": "/images/logos/google_voice.png",
+    "logo_alt": "Google Voice logo",
+    "link": "https://voice.google.com/about",
+    "use_cases": [],
+    "pros": [
+      "Un număr gratuit (număr nelimitat cu abonament la Workspace)",
+      "Client de birou disponibil",
+      "Nu este necesară nicio aplicație telefonică (derulează apeluri și mesaje către numărul SIM)"
+    ],
+    "cons": [
+      "Numai SUA și Canada",
+      "Necesită un cont Google (care necesită un număr SIM)"
+    ]
+  },
+  "mysudo": {
+    "name": "MySudo",
+    "logo": "/images/logos/mysudo.png",
+    "logo_alt": "MySudo logo",
+    "link": "https://mysudo.com/",
+    "use_cases": [],
+    "pros": [
+      "Până la 9 numere disponibile",
+      "Nu necesită numărul SIM",
+      "Include e-mail complet funcțional, browser web, și [carduri digitale mascate](/guides/moderately-important/payments) (numai iOS)",
+      "Zero-cunoștințe în repaus"
+    ],
+    "cons": [
+      "Numai numerele de telefon din SUA, Canada și Marea Britanie",
+      "Client de birou în beta, numai web-based, se poate sincroniza doar cu iOS"
+    ]
+  },
+  "tossable digits": {
+    "name": "Tossable Digits",
+    "logo": "/images/logos/tossable-digits.png",
+    "logo_alt": "Tossable Digits logo",
+    "link": "https://www.tossabledigits.com/",
+    "use_cases": [],
+    "pros": [
+      "Numere nelimitate",
+      "Apeluri internaționale",
+      "Disponibil în 72 de țări",
+      "Nicio aplicație telefonică necesară (poate opțional să trimită apeluri și mesaje către un alt număr)"
+    ],
+    "cons": [
+      "Fără nivel liber",
+      "Nicio aplicație de birou",
+      "Apelurile internaționale sunt facturate pe minut",
+      "SMS-uri acceptate numai pe numerele SUA și Canada"
+    ]
+  },
+  "viber": {
+    "name": "Viber",
+    "logo": "/images/logos/viber.png",
+    "logo_alt": "Viber logo",
+    "link": "https://www.viber.com/",
+    "use_cases": [],
+    "pros": [
+      "Client birou",
+      "Disponibil în 59 de țări",
+      "Apeluri internaționale",
+      "Nu necesită numărul SIM"
+    ],
+    "cons": [
+      "Apelurile sunt facturate de minut",
+      "Oferă doar un număr pe utilizator"
+    ]
+  }
+}

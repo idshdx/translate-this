@@ -1,0 +1,50 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Cybersecurity/Privacy: Encripted Email\""
+topic: "Email criptat"
+weight: 3
+draft: false
+---
+
+import ProsAndCons from "@components/charts/ProsAndCons.astro";
+import data from "@assets/data/pages/ro/guides/moderately-important/Email.json";
+
+# Email criptat
+
+## Ce este E-mail criptat?
+
+**E-mail-ul "End-to-end Encrited" (cunoscut și ca zero-cunoaștere sau zero-access) este o formă de comunicare în care mesajele sunt criptate în așa fel încât doar persoanele implicate în conversație să le poată citi. În plus, e-mailurile din inbox sunt stocate astfel încât furnizorul dumneavoastră nu le poate accesa și citi.** Vezi? [Înțelegerea criptării](/guides/prologue/encryption) pentru mai multe informații cu privire la acest lucru.
+
+## De ce am nevoie de e-mail criptat?
+
+Furnizorii de e-mail regulate, cum ar fi Google, Yahoo, și alții în mod regulat [citeste](https://www.maketecheasier.com/which-email-providers-scanning-emails/) e-mailuri pentru o varietate de scopuri, cum ar fi publicitatea și formarea AI lor. Faptul că aceste comunicări pot fi citite de angajați (chiar dacă doar de unii) înseamnă că orice informație sensibilă este [nu este sigur](https://thehackernews.com/2019/10/yahoo-email-hacking) și poate fi furat. Considerați că majoritatea oamenilor au informații sensibile în e-mailurile lor, cum ar fi extrasele de cont, amintirile medicale și altele. Prin utilizarea unui furnizor zero-cunoaștere vă oferiți inbox un alt strat de protecție împotriva încălcării datelor și angajații necinstiți.
+
+## Ce să caut la un furnizor de e-mail criptat?
+
+Asigurați-vă că pentru a vedea modul în care furnizorul face bani. Rularea unui server de e-mail este costisitoare și necesită resurse tehnice mari. "Dacă un produs este gratuit, tu ești produsul." Asigurați-vă că societatea are un plan de afaceri viabil sau altfel presupune că acestea sunt probabil accesarea și vânzarea datelor.
+
+Dacă doriți să profitați pe deplin de serviciile de e-mail criptate, **Asigurați-vă că pentru a alege un furnizor care este, de asemenea, utilizat de către persoanele pe care le e-mail în mod regulat.** Având un inbox criptat poate preveni căutările fără mandat și încălcarea datelor, dar odată ce e-mailul lasă inbox-ul va fi decriptat. Dacă doriți ca e-mailul să fie criptat de la început până la sfârșit, va trebui să utilizați același serviciu sau protocol.
+
+_Listat în ordine alfabetică, nu în ordinea recomandării_
+
+<ProsAndCons data={data} headingLevel={4} />
+
+**[Click aici pentru a vedea criteriile mele pentru selectarea acestor servicii](/criteria#encrypted-messaging)**
+
+## Mențiune onorabilă: PGP
+
+**PGP reprezintă [O intimitate destul de bună.](https://en.wikipedia.org/wiki/Pretty_Good_Privacy) și este un standard de criptare open-source.** În general, este folosit cel mai frecvent pentru e-mail criptate, dar poate fi folosit pentru a cripta alte fișiere, de asemenea.
+
+Explicarea modului în care funcționează PGP este mult mai complicat decât utilizarea de fapt. Când ai înființat PGP, doi [Chei](/guides/prologue/encryption) sunt create. Una se numește cheia de acces și una se numește cheia publică. Cheia privata este privata: ramane cu tine si nu trebuie niciodata impartita. Cheia publică poate fi împărtășită cât de mult dorești. Gândește-te la cheia publică ca la adresa ta și la cheia privată ca la cheia de la cutia poștală. Cu cât le dai mai multe persoane adresa ta, cu atât mai mulți oameni îți pot scrie, dar numai cheia ta privată poate debloca cutia poștală astfel încât să poți deschide scrisorile. Dacă ajută, puteți viziona explicația mea video aici (Notă că acesta este un videoclip mai vechi, astfel încât unele dintre secțiunea tutorial poate fi depășit):
+
+<iframe title="Introduction to PGP" width="560" height="315" src="https://apertatube.net/videos/embed/vnTcPVxuvCjCqCMtwhcUiq" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" style="border: 0px;"></iframe>
+
+Există multe programe și module care se ocupă de acest proces pentru tine. Deși nu este recomandat, **puteți utiliza PGP cu furnizorul de e-mail existent.** Există multe moduri de a face acest lucru, dar cele două pe care le recomand sunt prin Mailvelope și Enigmail. [Plic](https://www.mailvelope.com/) este o extensii de browser care va lucra, probabil, cel mai bun pentru majoritatea oamenilor în timp ce [Enigmail](https://www.enigmail.net/index.php/) este un modul pentru anumiți clienți de e-mail care permite PGP. Unii clienți de e-mail pot sprijini, de asemenea, PGP nativ, cum ar fi [Thunderbird](https://www.thunderbird.net).
+
+## Sfaturi și trucuri
+
+- **Încurajez cu tărie utilizarea domeniilor de e-mail personalizate.** Acesta este cel mai puternic mod de a asigura controlul asupra adresei de e-mail, indiferent de ceea ce se întâmplă cu furnizorul sau contul cu ei. Un domeniu personalizat este incredibil de ieftin - de obicei, oriunde de la 10-25 dolari pe an, în funcție de ceea ce selectați - și furnizorul de e-mail ar trebui să ofere instrucțiuni și asistență în modul în care să-l configurați pentru a fi utilizat cu adresa de e-mail. Dacă vreodată se întâmplă ceva cu contul sau furnizorul dvs., puteți pur și simplu indica domeniul la un nou furnizor de alegere și să continue să primească e-mailuri ca normal. Unii registratori de domenii recomandăm include [A găzdui 1984](https://www.1984hosting.com/), [NameCheap](https://www.namecheap.com/), și [OrangeWebsite](https://orangewebsite.com). Vă rugăm să rețineți că unii furnizori de e-mail poate necesita un cont plătit pentru a utiliza un domeniu personalizat ca o caracteristică premium și poate pune o limită pe cât de multe adrese de e-mail puteți avea. O portiță în jurul acestui lucru pentru a obține un cont premium cu unul dintre noastre recomandate [servicii de alias prin e-mail](/guides/moderately-important/email-aliasing), care oferă de obicei adrese nelimitate și domenii personalizate cu un cont premium, și este adesea semnificativ mai ieftin decât un cont premium cu un furnizor de e-mail.
+
+- **Niciodată nu presupune un e-mail este sigur.** Email-ul nu a fost niciodată proiectat pentru a fi o metodă de comunicare sigură, și chiar și cu PGP sau alte protocoale de criptare nu puteți garanta niciodată că un e-mail nu va fi filmat, tipărit sau în alt mod împărtășit cu persoane neautorizate. Niciodată să nu scrii ceva ce n-ai fi dispus să faci public.
+
+- **Unii furnizori de e-mail dezactivează conturile gratuite inactive.** Furnizorii precum Tuta și Proton își rezervă dreptul de a șterge conturi libere care nu au fost înregistrate mai mult de 6 luni, de exemplu. Multe dintre acestea au, de asemenea, Termeni de Serviciu care interzic utilizarea mai multor conturi gratuite în scopul evitării conturilor plătite. Asigurați-vă că pentru a verifica Termenii de utilizare a furnizorului și să fie conștienți de acest lucru și de alte limitări. Au un plan în loc pentru a asigura continuitatea datelor și adrese de e-mail.

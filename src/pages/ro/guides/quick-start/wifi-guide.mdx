@@ -1,0 +1,81 @@
+---
+layout: "@layouts/guides.astro"
+title: "Ghid Wi-Fi"
+draft: false
+---
+
+# Securizarea rețelei de origine
+
+Pentru mulți dintre noi, rețelele noastre de locuințe au devenit o parte vitală a casei noastre. De la relaxare și vizionarea Netflix la lucru de la domiciliu, este poarta noastră de acces la restul lumii. Dar poate fi, de asemenea, veriga noastră cea mai slabă în păstrarea noastră în condiții de siguranță și privat.
+
+Internetul este un loc mare, periculos, iar configurațiile noastre de rețea ne pot proteja de orice pericol sau îl pot invita.
+
+O rețea compromisă poate fi abuzat pentru a fura informațiile sensibile, malware plante, sau transforma dispozitivele în criptominers și boți, ceea ce duce la scăderea performanței și, eventual, chiar [probleme juridice](https://www.bbc.com/news/technology-57156799).
+
+În acest ghid, încerc să împărtășesc câteva modalități ușoare de a vă asigura rețeaua împotriva pericolelor și de a vă ține în siguranță indiferent dacă jucați, transmiteți sau lucrați.
+
+## Terminologie
+
+Nu trebuie neapărat să citiți fiecare cuvânt al acestei secțiuni, mai ales dacă știți deja acest termen, dar dacă vă aflați confuz de oricare dintre cuvintele utilizate în acest articol, nu ezitați să verificați aici și să le consultați.
+
+- **Flashing:** Procesul de instalare a unui firmware nou pe un dispozitiv, cum ar fi un ROM personalizat pe un telefon sau un nou sistem de operare pe un router.
+- **Gateway:** un router/modem dublu. În zilele noastre, majoritatea dispozitivelor sunt gateway-uri.
+- **ISP:** Furnizor de servicii de internet. Acest lucru ar putea fi Spectrum, AT&T, Google Fiber, sau poate o companie locală. Este oricine vă plătiți factura la astfel încât să aveți acces la internet.
+- **LAN:** Rețeaua locală. Acest lucru este totul în interiorul casei tale, totul înainte de a lovit WAN. În cazul în care internetul a ieșit brusc (dar puterea a rămas pe), v-ar fi încă în măsură să acceseze totul în interiorul LAN fără probleme. Acest lucru ar putea include lucruri precum imprimarea fără fir sau controlul dispozitivului Smart de pe telefon.
+- **Modem:** dispozitivul care leagă LAN-ul tău de WAN.
+- **ROM:** Memorie doar pentru citire. Majoritatea "ROM-urilor" - în acest context - ar putea fi mai bine descrise ca firmware sau un sistem de operare. Sistemul funcționează pe dispozitivul tău. Acesta gestionează rețeaua, diferitele caracteristici și funcționalități, precum firewall-uri, VLAN-uri și altele.
+- **Router:** dispozitivul care organizează și direcționează traficul în casa ta. Router-ul este ceea ce face sigur că motorul de căutare ați încercat să accesați pe smartphone-ul încărcat pe smartphone-ul în timp ce filmul pe care tocmai ați selectat pe sarcinile TV pe televizor. Aceste zile cele mai multe routere sunt de fapt dublu router / modemuri numite _portaluri_. (Nota Autorului: Voi folosi termenul "router" în acest articol, deoarece acesta este cuvântul pe care majoritatea oamenilor îl cunosc deja, dar dacă nu se specifică altfel mă refer la poartă.)
+- **SSID:** Set de date. Probabil știi asta mai bine ca "Wi-Fi." Este numele pe care îl da la rețeaua dumneavoastră astfel încât oamenii pot selecta rețeaua corectă, cum ar fi "SmithHousehold" sau "FBI Supraveghere Van." (Notă personală de la autor: _Te rog._ Nu mai folosi asta. Nu este original sau inteligent, văd la literalmente fiecare complex de apartamente mă duc la.)
+- **WAN:** Wide Area Network. Acesta este internetul, totul în afara casei tale. Acest lucru include lucruri, cum ar fi e-mail, streaming servicii, și mai mult.
+
+## Alegerea unui Router
+
+Cele mai multe ori (cel puțin în SUA), atunci când vă abonați la serviciul de internet ISP va oferi un router pentru tine. Vă sfătuiesc să nu folosiți acest router. În cele mai multe cazuri, este puternic blocat în jos și nu puteți face modificări semnificative la setările. Aceste setări implicite blocate permit ISP-ului să-ți spioneze traficul, ceea ce probabil fac. În unele cazuri, scopul este de a detecta descărcări ilegale sau trafic de rețea suspect, dar acest nivel de control poate fi, de asemenea, utilizat pentru a [vă servesc reclame](https://www.ghacks.net/2008/04/17/is-your-isp-injecting-ads-on-websites-you-visit/) sau [vinde istoricul de navigare](https://www.washingtonpost.com/news/the-switch/wp/2017/03/29/what-to-expect-now-that-internet-providers-can-collect-and-sell-your-web-browser-history/) brokerilor de date. Folosind propriul tău router, îți oferă o flexibilitate și instrumente mai clare pentru a-ți proteja confidențialitatea și securitatea în rețeaua ta de acasă, atât de ISP-uri cât și de aceleași amenințări de care încearcă să te protejeze. (Și ca un bonus pentru chiriași: face crearea rețelei atunci când mutați o briza.)
+
+Există o serie de opțiuni pentru routere (cele mai multe dintre ele [sursă deschisă](/guides/prologue/open-source)) care va lua chiar și un mic router de consum și îl va transforma într-un dispozitiv puternic cu capacități la nivel de întreprindere, cum ar fi și [DD- WRT](https://dd-wrt.com/), [Tomate proaspete](https://freshtomato.org/), și [OpenWrt](https://openwrt.org/). Puteți cumpăra dispozitive pre-flashed în unele cazuri ([FlashRouters](https://www.flashrouters.com/) pentru DD-WRT și [AliExpress](https://www.aliexpress.com/item/1005007795779282.html) pentru OpenWrt), dar toate acestea oferă capacitatea de a face singur cu un router de alegerea ta. Există multe tutoriale on-line pentru fiecare, și fiecare site are o listă a căror routere le susțin.
+
+Dacă nu sunteți sigur dacă un router open source este potrivit pentru tine pentru orice motiv, eu încă vă încurajează pentru a obține un router care nu a fost furnizat de ISP. Asigurați-vă că oferă capabilități VLAN și VPN, deoarece le vom folosi puternic pentru a vă proteja casa.
+
+## Cele mai bune practici în rețea
+
+Nu contează dacă alegi să-ți ascunzi SSID-ul sau nu. Chiar și un atacator relativ necalificat poate scana cu ușurință pentru și de a găsi rețele ascunse. Cu toate acestea, vă recomand să evitați un SSID cu orice informații de identificare precum "Smith House" sau "Apt23B." (Pentru înregistrare, acest lucru singur nu va opri un hărțuitor dedicat, dar nu este nevoie să dea doar că informațiile pentru toată lumea.)
+
+Dacă router-ul oferă mai multe opțiuni de criptare pentru SSID, asigurați-vă că alegeți "WPA3" cu "AES" și "TKIP" dacă sunt disponibile. WPA3 un protocol relativ nou, astfel încât router-ul nu poate oferi. Dacă nu, "WPA2" ar trebui să fie disponibil. Evitați WPA și WEP dacă este oferit.
+
+Vă recomandăm să utilizați un [fraza de pas](/guides/most-important/passwords) (cinci sau mai multe cuvinte alese aleator) în sezutul unei parole pentru SSID-urile, pur și simplu pentru comoditate, deoarece va fi mai ușor să tastați și să partajați. (_Sfat: utilizați un site de generare QR-code, cum ar fi [Acesta.](https://www.qr-code-generator.com/) pentru a genera un cod QR pe care oaspeții dvs. îl pot scana pur și simplu cu aparatul de fotografiat pentru a se conecta instantaneu și ușor la rețeaua de oaspeți._)
+
+Asigurați-vă că pentru a crea rețele izolate separate pentru diferite scopuri. În unele routere puteți verifica pur și simplu o cutie atunci când creați o nouă rețea Wi-Fi pentru a o izola de alte rețele, dar în unele routere mai avansate (sau pentru porturile fizice) s-ar putea să aveți nevoie pentru a configura VLAN-uri pentru a realiza acest lucru. Ar trebui să existe o mulțime de tutoriale sau documentație on-line despre cum să faci acest lucru. Caută-ți router-ul sau firmware-ul și "VLAN."
+
+La minmum gol, vă recomandăm o rețea / VLAN pentru [Dispozitive IO](/guides/less-important/iot), unul pentru oaspeți, și unul pentru toate dispozitivele principale "încredere" cum ar fi calculatoare și telefoane. Acest setup asigură că dacă un dispozitiv IoT este compromis, impactul va fi oprit. De asemenea, aceasta limitează invazia potențială de intimitate a IoT scurgeri sau dispozitive de oaspeți cu comportament vag, cum ar fi [Televizoare care scanează după alte dispozitive din rețea](https://www.theverge.com/2019/10/11/20908128/smart-tv-surveillence-data-collection-home-roku-amazon-fire-princeton-study). Dacă router-ul dvs. oferă doar două rețele Wi-Fi (de obicei unul principal și unul oaspete), vă recomandăm să puneți toate dispozitivele IoT pe rețeaua de invitați.
+
+Pentru un nivel suplimentar avansat de confidențialitate, puteți încheia SSID-ul cu `_nomap` (ex: `NSASurveillanceVan_nomap`) pentru a vă asigura că Apple, Google și Mozilla nu vor adăuga SSID-ul la al lor. [baze de date](https://krebsonsecurity.com/2024/05/why-your-wi-fi-router-doubles-as-an-apple-airtag/comment-page-1/) a rețelelor care includ localizarea fizică. Realist, probabil, aceasta nu este o amenințare cei mai mulți oameni trebuie să vă faceți griji, dar soluția este gratuit, rapid, și simplu.
+
+### Wi-Fi pentru oaspeți
+
+Asigurați-vă că pentru a configura o rețea Wi-Fi oaspete și cere orice oaspeți să utilizeze acea rețea în loc de cea normală. Este puțin probabil ca majoritatea oaspeților dvs. au "întărit" dispozitivele lor pentru maxima confidențialitate și securitate, astfel încât punerea lor într-o rețea separată va proteja confidențialitatea de orice comportament invaziv sau suspect de dispozitivele lor. Cele mai multe routere oferă un singur click "Comentarii Wi-Fi" setare, care poate fi ușor de activat și configurat pentru a configura o rețea izolată în acest scop exact.
+
+În cazul în care router-ul dvs. nu oferă un set Wi-Fi pentru oaspeți și nu puteți sau nu doriți să faceți upgrade router-uri pentru orice motiv, ați putea cumpăra un router ieftin, conectați-l la router-ul principal, și utilizați-l ca pentru clienți sau rețele IoT.
+
+Asigurați-vă că pentru a oferi o rețea Wi-Fi oaspete o parolă separată de rețeaua dvs. de internet Wi-Fi acasă regulat pentru a vă asigura că nimeni nu ajunge accidental pe rețeaua greșită.
+
+Unele routere vă permit să setați VPN-uri sau alte caracteristici de securitate pe Wi-Fi oaspete. Acest lucru nu poate fi o idee rea, dar oaspeții pot fi supărați de inconveniente neașteptate, cum ar fi semnarea bruscă din conturi sau având conturile lor blocate (și necesitatea de a re-verifica înainte de a le debloca), sau obținerea de CAPTCHA suplimentare atunci când utilizează internetul. Fiți atenți la acest lucru înainte de a adăuga un VPN la rețeaua de oaspeți.
+
+## Cele mai bune practici de configurare
+
+Asigurați-vă că pentru a modifica implicit [parolă](/guides/most-important/passwords) pentru a accesa panoul admin routerului unde puteți schimba setările.
+
+Asigurați-vă că pentru a păstra întotdeauna dispozitivul actualizat cu cele mai recente actualizări pentru a remedia orice probleme de securitate. Dacă dispozitivul oferă actualizări automate, permiteți-l. Dacă nu, setați un memento pentru a verifica cel puțin o dată pe lună.
+
+Vă recomandăm să puneți o [VPN](/guides/less-important/vpns) pe router. Acest lucru va oferi o cantitate mică de protecție pentru fiecare dispozitiv din casa dumneavoastră, inclusiv pentru cele care nu pot încărca nativ un VPN (cum ar fi dispozitive IoT) și servește, de asemenea, o portiță de scăpare pentru a eluda limitările "numărului de dispozitive" impuse de furnizorul dvs. VPN, deoarece router-ul contează doar ca un singur dispozitiv (de exemplu: o tabletă, două telefoane, un desktop, un laptop, un TV, o Alexa, și o sonerie toate trec prin VPN router-ul încă mai contează ca o singură conexiune la furnizorul VPN). Majoritatea routerilor vă permit să aplicați selectiv VPN pe rețelele specificate - cum ar fi rețeaua IoT. Acest lucru este util deoarece pot exista momente în care ați prefera să nu aveți un VPN sau să gestionați VPN local pe dispozitiv intead.
+
+Dacă nu utilizați un VPN pe router - sau dacă instrucțiunile de configurare VPN nu specifică o <dfn title="Domain Name Server, cartea de telefon sau harta internetului browser-ul sau aplicația utilizează pentru a găsi alte site-uri sau link-uri">Rezolvator DNS</dfn> pentru a utiliza - Sugerez adăugarea unui rezolver criptat de alegerea ta. [Ghiduri de confidențialitate](https://www.privacyguides.org/en/dns/) oferă o listă excelentă de opțiuni.
+
+Asigurați-vă că pentru a activa orice <dfn title="Un sistem de securitate a rețelei care monitorizează și controlează traficul de rețea de intrare și ieșire pe baza unor norme de securitate prestabilite.">firewall-uri</dfn> dacă nu sunt activate.
+
+Dezactivează Plug-and-Play Universal (uneori prescurtat "UPnP") deoarece acest cadru este frecvent abuzat de către actorii malware rău intenționate pentru a planta și compromite rețeaua.
+
+Dezactivează WPS (Wi-Fi Protected Setup) dacă este disponibil. Aceasta este caracteristica în cazul în care apăsați un buton pe router și se adaugă automat dispozitive noi. Această caracteristică poate fi tentantă și ușor de utilizat, dar este, de asemenea, extrem de ușor de abuzat. Dezactivarea va asigura dramatic rețeaua.
+
+Dezactivează opțiunea de acces la distanță, dacă există o astfel de opțiune și este activată.
+
+Yoou poate lua în considerare utilizarea MAC Adresa Filtrare în cazul în care router-ul oferă. Acesta este un set care permite numai dispozitivelor să se conecteze la rețeaua dumneavoastră dacă acestea sunt pre-aprobate pe baza adreselor lor MAC. Cu toate acestea, acest lucru ar putea fi complicat pentru a configura și eventual cere oaspeților să vă dea adresa lor MAC (care ar putea fi greu de găsit) înainte de a fi capabil să se alăture rețelei. Utilizați această caracteristică numai dacă aveți nevoie de un nivel ridicat de securitate sau aveți probleme cu dispozitivele neautorizate care se conectează cumva.

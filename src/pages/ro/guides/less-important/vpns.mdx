@@ -1,0 +1,78 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Privacy: VPNs\""
+topic: "Rețele virtuale private (VPN)"
+weight: 8
+draft: false
+---
+
+import Highlighting from "@components/common/Highlighting.astro";
+import ProsAndCons from "@components/charts/ProsAndCons.astro";
+import data from "@assets/data/pages/ro/guides/less-important/Vpns.json";
+
+# Rețele virtuale private (VPN)
+
+## Ce este o rețea virtuală privată (VPN)?
+
+**Un VPN este o conexiune criptată de la dispozitivul dvs. la serverul furnizorului VPN.** Toate traficul dvs. de internet este rutat prin acel server. În plus, traficul pare să vină prin acel server, care poate ajuta la obscurizarea adevărata adresă IP.
+
+## De ce am nevoie de un VPN?
+
+**De fapt, nu poți.** Spațiul de comercializare VPN este plin de ulei de șarpe și exagerare (a se vedea al doilea avertisment de mai jos). Pentru a obține o idee mai bună dacă un VPN poate ajuta la adresa dumneavoastră [model de amenințare](guides/prologue/threat-model/) și preocupări, a verifica afară IVPN "[Am nevoie de un VPN?](https://www.doineedavpn.com/)" website.
+
+Principalele motive pentru care recomand (și folosesc) un VPN este ca un strat adăugat de apărare. Un VPN poate oferi protecție împotriva unor tipuri de spionaj digital. Un exemplu comun (deși puțin probabil) este wifi public, care poate fi, teoretic, abuzat pentru a spiona traficul în cazul în care proprietarul router-ului este rău intenționat sau compromis. Chiar și acasă, Furnizorul de Servicii Internet vă poate vedea traficul și vă poate vinde legal datele de navigare către marketeri sau își pot injecta propriile reclame în unele țări.
+
+Un VPN poate proteja, de asemenea, confidențialitatea prin schimbarea adresei IP, care este o bucată de informații de identificare despre tine on-line (deși o piesă foarte minoră, ar trebui să fie remarcat).
+
+VPN-urile au, de asemenea, avantaje periferice, cum ar fi capacitatea de a ocoli restricțiile geografice privind conținutul sau (în unele cazuri) de a îmbunătăți vitezele internetului.
+
+## Ce ar trebui să caut la un furnizor VPN?
+
+**Cel mai important lucru este de a căuta un furnizor VPN care nu ține jurnale.** Un furnizor care vă înregistrează activitatea nu este mai bun decât furnizorul actual de internet în care traficul poate fi vândut, cenzurat sau spionat. Din păcate, "fără bușteni" este un cuvânt de buzzword în aceste zile, și numeroși furnizori au fost prinși mințind despre acest lucru. Cel mai bun mod în care am găsit pentru a verifica această afirmație este de a căuta "[furnizor VPN] jurnale" pe dvs. de confidențialitate-respectarea [motor de căutare](/guides/less-important/misc#search-engines) de alegere. Dacă furnizorul a fost în jurul valorii de orice perioadă de timp și are orice reputație pozitivă, veți găsi, probabil, articole sau posturi care confirmă sau neagă politica lor de exploatare forestieră într-un fel. Veți fi, de asemenea, alertat la orice potențiale acuzații de exploatare forestieră, discuții pe această afirmație, și alte informații pentru a vă ajuta să decideți dacă compania este gravă sau nu.
+
+## Avertismente
+
+<Highlighting variant="warning">
+
+- Rularea unui server VPN este costisitoare și necesită cunoștințe tehnice excelente. "Dacă un produs este gratuit, tu ești produsul." Asigurați-vă că societatea are un plan de afaceri viabil sau altfel presupune acestea sunt probabile [exploatare forestieră](https://www.howtogeek.com/342731/dont-use-facebooks-onavo-vpn-its-designed-to-spy-on-you/) și [vânzare](https://www.buzzfeednews.com/article/craigsilverman/vpn-and-ad-blocking-apps-sensor-tower) datele dumneavoastră sau [mai rău.](https://www.makeuseof.com/tag/biggest-risks-using-free-vpns/). Nu încredere într-un VPN gratuit cu excepția cazului în care este un proces, o ofertă limitată ca parte a unui model de afaceri freemium, sau în câteva cazuri extrem de rare și bine reputate (cum ar fi RiseUp, enumerate mai jos).
+
+- Mulți furnizori VPN se angajează în marketing extrem de lipsit de etică și înșelătoare. Ai grijă să nu fii luat de pretențiile fantastice de a fi "anonim" sau "proof hacker." Pentru mai multe informații, vă recomandăm Naomi Brockwell excelent video "[Partea DARK a VPN-urilor](https://www.youtube.com/watch?v=8MHBMdTBlok)."
+
+</Highlighting>
+
+_Listat în ordine alfabetică, nu în ordinea recomandării_
+
+<ProsAndCons data={data} headingLevel={4} />
+
+**[Click aici pentru a vedea criteriile mele pentru selectarea acestor servicii](/criteria/#virtual-private-networks-vpns)**
+
+## Mențiuni onorabile
+
+### Rețeaua privată Safing
+
+<img src="/images/logos/spn.png" alt="spn logo" class="float-left mx-6 w-24" />
+VPN-urile nu au fost niciodată concepute pentru intimitate. Acestea au fost concepute pentru a permite angajaților să se conecteze în mod sigur la rețeaua companiei pentru a accesa resursele companiei și proprietatea intelectuală în timp ce offsite. Doar în ultimele decenii, VPN-urile comerciale au devenit disponibile pe scară largă pentru cetățenii privați și au fost cooptate pentru utilizarea vieții private. Cu toate acestea, acest lucru a lăsat un număr semnificativ de inadecvari ale protecției lor actuale (a se vedea [Sfaturi și trucuri](/guides/less-important/vpns/#tips--tricks) mai jos). [Rețeaua privată Safing](https://safing.io/spn/) - din Safing, compania din spate [Portmaster](https://safing.io/) - are ca scop rezolvarea acestor probleme. SPN ia o abordare hibridă între un VPN și Tor pentru a obține la maximum confidențialitatea utilizatorului, menținând în același timp ușurința de utilizare, viteza și stabilitatea. Unele caracteristici includ acordarea fiecărei conexiuni o altă adresă IP, o arhitectură multi-hop nod, și capacitatea de a împărți cu ușurință aplicații tunnel cu click-ul unui comutator. SPN este disponibil doar pe Windows & Linux în acest moment.
+
+Safing a fost achiziționat de [IVPN](https://www.ivpn.net/) în 2024, iar SPN este inclus în planul de Pro Suite al IVPN.
+
+### Creștere VPN
+
+<img
+  src="/images/logos/riseupvpn.png"
+  alt="Riseup logo"
+  class="float-left mx-6 w-24"
+/>
+[Ridicare](https://riseup.net/en/vpn) este o ofertă gratuită din partea grupului activist nonprofit RiseUp Colectiv. Este liber, dar limitat în domeniul de aplicare: nu aveți nici o alegere de server, locație, protocol, sau orice alte caracteristici avansate, cum ar fi despărțire tunel, DNS responsor personalizat, sau tracker/malware/ad-blocare. RiseUp oferă un respectabil, de încredere și privat
+VPN care ar trebui să îndeplinească nevoile cele mai de bază pentru cei care nu își pot permite un abonament încă nevoie de un VPN.
+
+## DNS Leaks & Rezolvatoare personalizate
+
+Multe dintre serviciile pe care vi le recomand aici va ofer posibilitatea de a folosi o alta [Rezolvator DNS](https://www.privacyguides.org/en/advanced/dns-overview/) altele decât cele oferite de furnizor. În majoritatea cazurilor, nu recomand acest lucru. Acest lucru se datorează faptului că utilizarea unui DNS diferit poate provoca probleme cu funcționalitate. Folosind același DNS furnizat de furnizorul dvs. VPN reduce dramatic probabilitatea de acest lucru se întâmplă, în timp ce în experiența mea folosind un DNS alternativ cu un VPN crește dramatic probabilitatea. Majoritatea furnizorilor am lista aici utiliza propriile lor DNS rezolvatoare care pot bloca opțional know malware, trackere, anunțuri, și mai mult (în unele cazuri puteți configura chiar acest lucru într-o anumită măsură), prin urmare, aveți deja un nivel bun de protecție împotriva acestor amenințări. Nu recomand utilizarea unui DNS personalizat dacă nu sunteți un utilizator avansat care știe ce faceți.
+
+## Sfaturi și trucuri
+
+- Recomand utilizarea unui VPN pe toate dispozitivele ori de câte ori este posibil. **Pentru dispozitivele mobile, acest lucru nu va ascunde locația reală a transportatorului.** Cu toate acestea, vă va păcăli browserul și unele aplicații și permite o conexiune sigură, criptată - chiar și de la transportatorul dumneavoastră - în orice moment.
+
+- **Vă rugăm să rețineți că un VPN nu este anonim.** Multe companii vor face publicitate că utilizarea unui VPN vă va face invizibili pentru diferite snoop-uri potențiale, dar protecția VPN poate fi învinsă într-o varietate de moduri și nu proteja împotriva altor caracteristici avansate de urmărire, cum ar fi cookie-uri și amprentarea browser-ului. VPN-urile fac exact două lucruri: îți schimbă adresa IP și creează un tunel criptat. Ei nu vor bloca trackere sau malware (deși unii furnizori utilizează blocarea bazată pe DNS pentru a atenua unele - dar nu toate - dintre aceste riscuri), ei nu te vor face anonim, și nu vor accelera conexiunea (în cele mai multe cazuri). În unele cazuri, ele pot ajuta la deblocarea conținutului care este restricționat pe baza locației dumneavoastră din cauza adresei IP modificate, dar anonimatul adevărat este dificil și complicat pentru a realiza on-line, în funcție de activitățile și obiectivele dumneavoastră. Vă rugăm să consultați notele mele despre [Navigator Tor](/guides/most-important/browser#tor-browser) pentru mai multe informații cu privire la acest lucru.
+
+- Unele instrumente suplimentare pentru verificarea unui VPN sunteți în considerare sau de învățare mai multe despre VPN-uri, în general, includ Teclore [Kit de unelte VPN](https://techlore.tech/vpn) și Windscribe's [Hartă relație VPN](https://windscribe.com/vpnmap).

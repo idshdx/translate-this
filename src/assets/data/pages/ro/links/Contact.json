@@ -1,0 +1,14 @@
+[
+  {
+    "name": "thenewoil@proton.me",
+    "link": "mailto:thenewoil@proton.me",
+    "img": "/images/logos/protonmail.png",
+    "subtext": "Cheie PGP",
+    "sublink": "/en/pgp"
+  },
+  {
+    "name": "thenewoil@tuta.com",
+    "link": "mailto:thenewoil@tuta.com",
+    "img": "/images/logos/tuta.png"
+  }
+]

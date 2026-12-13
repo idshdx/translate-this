@@ -1,0 +1,62 @@
+{
+  "ivpn": {
+    "name": "IVPN",
+    "logo": "/images/logos/ivpn.png",
+    "logo_alt": "IVPN logo",
+    "link": "https://www.ivpn.net",
+    "use_cases": [
+      "Cel mai bun pentru cei care au nevoie de un DNS granular ei pot monitoriza și controla",
+      "Cel mai bun pentru cei care doresc să blocheze complet toate marii domieni Tech"
+    ],
+    "pros": [
+      "[Auditat recent](https://www.ivpn.net/blog/tags/audit/)",
+      "Oferte multiple pe toate planurile",
+      "[Mod hardcore](https://www.ivpn.net/blog/block-ads-and-beat-data-surveillance-with-ivpns-antitracker/) blochează toate domeniile Google și Facebook",
+      "[Rețele de încredere/neîncredere](https://www.ivpn.net/blog/new-trusted-wi-fi-networks-feature-for-ivpn-apps/) funcția permite VPN să activeze sau să dezactiveze automat pe anumite rețele",
+      "Oferte [Autentificare TOTP multifactor](/guides/most-important/mfa) pentru conturi",
+      "Oferte [dNS granular](https://www.ivpn.net/en/services/) care permite monitorizarea și controlul conexiunilor (Plus plan)",
+      "Oferte [aliasare email](/guides/moderately-important/email-aliasing) serviciu (plus plan)",
+      "Include Portmaster Pro (Plan Pro Suite)"
+    ],
+    "cons": [
+      "Fără nivel liber"
+    ]
+  },
+  "mullvad": {
+    "name": "Mullvad",
+    "logo": "/images/logos/mullvad.png",
+    "logo_alt": "Mullvad logo",
+    "link": "https://mullvad.net/",
+    "use_cases": [
+      "Cel mai bun pentru oamenii cu buget care încă mai doresc un VPN cu drepturi depline",
+      "Cel mai bun pentru persoanele care apreciază maximul de intimitate"
+    ],
+    "pros": [
+      "[Auditat recent](https://mullvad.net/en/blog/search/?q=audit)",
+      "Rata forfetară de 5 €/lună pentru toate serviciile și perioadele de plată",
+      "Se implică frecvent în [practici de adoptare timpurie](https://mullvad.net/en/blog/2025/12/30/mullvad-review-of-2025) îmbunătățirea vieții private și a securității utilizatorilor."
+    ],
+    "cons": [
+      "Nu oferă [autentificare multifactor](/guides/most-important/mfa) pentru conturi",
+      "Fără nivel liber"
+    ]
+  },
+  "protonvpn": {
+    "name": "Proton VPN",
+    "logo": "/images/logos/protonvpn.png",
+    "logo_alt": "Proton VPN logo",
+    "link": "https://go.getproton.me/aff_c?offer_id=26&aff_id=2187",
+    "use_cases": [
+      "Cel mai bun pentru oamenii care doresc un ecosistem",
+      "Cel mai bun pentru persoanele care folosesc servicii de streaming",
+      "Cel mai bun pentru cei care au nevoie de port de expediere"
+    ],
+    "pros": [
+      "[Auditat recent](https://protonvpn.com/blog/open-source/)",
+      "Oferă un număr limitat de servere gratuite",
+      "Reclamă să lucreze cu servicii de streaming precum Netflix și Disney+ (numai planuri plătite)",
+      "Oferte TOTP și jeton hardware [autentificare multifactor](/guides/most-important/mfa) pentru conturi"
+    ],
+    "cons": []
+  }
+}

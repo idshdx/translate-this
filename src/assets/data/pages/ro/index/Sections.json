@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Începem",
+    "description": "Nou aici? Nu sunt sigur de ce contează intimitatea, cum să construiască un model de amenințare, sau diferența dintre securitate și confidențialitate? Începe aici!",
+    "link": "/guides/prologue"
+  },
+  {
+    "title": "Cel mai important",
+    "description": "Ești gata să repari cele mai importante găuri din securitatea ta? Cauți cei mai ușor de făcut cu impactul maxim? Citește această secțiune!",
+    "link": "/guides/most-important"
+  },
+  {
+    "title": "Moderat important",
+    "description": "Deja am acoperit elementele de bază dar gata să ia intimitatea și securitatea la pasul următor? Citește această secțiune!",
+    "link": "/guides/moderately-important"
+  },
+  {
+    "title": "Mai puțin important",
+    "description": "Gata pentru subiecte mai avansate? Ești gata să începi să lucrezi la ultimele mici scurgeri pe care le-ai lăsat în viața ta digitală? Secțiunea asta e pentru tine!",
+    "link": "/guides/less-important"
+  }
+]

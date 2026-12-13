@@ -1,0 +1,53 @@
+---
+layout: "@layouts/guides.astro"
+title: "Înțelegerea metadatelor"
+topic: "Ce este Metadate și de ce contează?"
+weight: 7
+draft: false
+---
+
+import Highlighting from "@components/common/Highlighting.astro";
+
+# Înțelegerea metadatelor
+
+95% din web este [criptat](https://twitter.com/jlivingood/status/1389584630299385856). Asta înseamnă că dacă mă vizitezi [Proton](https://proton.me/), Furnizorul dvs. de Servicii Internet (ISP) poate vedea că ați vizitat și cât timp ați rămas, dar nu vă pot vedea acreditările de autentificare (numele de utilizator și parola) sau la care pagini exacte ați fost. Acest lucru se face cu utilizarea [Securitatea straturilor de transport](https://en.wikipedia.org/wiki/Transport_Layer_Security) (TLS), un protocol de criptare puternic și popular utilizat online.
+
+Există două probleme în a se baza strict pe modelul actual TLS al internetului.
+
+Primul este că protejează doar "**date în tranzit**." Când vă conectați la Amazon, ISP dvs. poate vedea doar că ați vizitat Amazon, dar Amazon ei înșiși pot vedea în continuare fiecare pagină, faceți clic, și de cumpărare fără restricții. Acest lucru deschide riscul de încălcări ale datelor, amenințări răutăcioase din interior, și mai mult.
+
+În al doilea rând, totuși, **adesea nu trebuie să vezi conținutul însuși pentru a începe să faci presupuneri puternice și exacte.**
+
+## Ce este Metadate?
+
+Metadatele sunt adesea descrise ca date despre date. De exemplu, conținutul unui e-mail nu este metadate, ci cine a trimis e-mail, ce oră, subiectul, și dimensiunea de e-mail sunt. La suprafață nu pare prea revelator. Cu toate acestea, să ne uităm la unele exemple offline de la [Fundația Frontierei Electronice](https://www.eff.org/deeplinks/2013/06/why-metadata-matters):
+
+<Highlighting>
+
+- Ei știu că ai sunat un ginecolog, a vorbit timp de o jumătate de oră, și apoi numit numărul local Planned Parenthood mai târziu în acea zi. Dar nimeni nu știe despre ce ai vorbit.
+- Ei știu că ai primit un e-mail de la un serviciu de testare HIV, apoi l-ai sunat pe medicul tău, apoi ai vizitat un website al grupului de suport HIV în aceeași oră. Dar ei nu știu ce era în e-mail sau despre ce ai vorbit la telefon.
+- Știu că ai sunat la linia telefonică de prevenire a sinuciderilor de pe podul Golden Gate. Dar subiectul apelului rămâne un secret.
+
+</Highlighting>
+
+**Metadate are potențialul de a fi la fel de revelatoare ca și conținutul în sine,** și, prin urmare, ar trebui să fie protejate la fel de mult ca și datele reale. Acestea nu sunt abuzuri ipotetice sau situații. Un fost șef NSA a spus odată "[[Guvernul SUA] ucide oameni pe baza metadatelor,](https://abcnews.go.com/blogs/headlines/2014/05/ex-nsa-chief-we-kill-people-based-on-metadata)" referindu-se la modul în care metadatele pot dezvălui atât de multe informații încât pot fi folosite pentru a justifica grevele militare. Într-un alt caz, poliția a putut determina un om. [Și-a ucis soția.](https://web.archive.org/web/20211206180512/https://www.reuters.com/article/us-greece-robbers-murder-idUKKCN2DT2IP) bazat pe metadatele de la smartwatch și camerele sale CCTV. Am putea lista mai multe povești ca acestea. Metadatele contează.
+
+<img
+  src="/images/graphics/quote-metadata.png"
+  alt="Metadata is extraordinarily intrusive"
+  class="mx-auto w-80"
+/>
+
+## Cum de a face cu Metadate
+
+Din păcate, **orice acțiune digitală creează metadate.** Cel mai bun lucru pe care îl puteți face atunci când încercați să vă protejați confidențialitatea este să vă gândiți ce metadate pot fi create prin acțiunea pe care o veți lua și apoi să determinați cum să o reduceți sau să o atenuați cel mai bine:
+
+- Reputabil [VPN](/guides/less-important/vpns/) nu vă înregistrați activitatea.
+- Sigur. [mesageri](https://thenewoil.org/en/guides/moderately-important/messaging/) Utilizați diferite tehnici pentru a face astfel de exploatare forestieră imposibilă.
+- Utilizarea [browserul Tor](https://www.torproject.org/) accesarea unui site web face site-ul incapabil să vă identifice în mod unic pe baza metadatelor, cum ar fi adresa IP sau amprenta browser-ului.
+
+Acestea sunt doar câteva exemple ale modului în care anumite instrumente pot ajuta la problema metadatelor.
+
+Cantitatea de metadate create și înregistrate poate fi destul de extinsă. Un televizor inteligent [producător](https://www.scmp.com/tech/policy/article/3132091/chinese-tv-maker-skyworth-under-fire-excessive-data-collection-users) a fost prins scanând numele rețelelor WiFi din apropiere, precum și detectând fiecare dispozitiv din rețeaua locală și informații detaliate despre acestea.
+
+Din fericire, majoritatea dintre noi nu trebuie să fie 100% anonim, și situații ca acestea se încadrează în mare parte în afara [model de amenințare](/guides/prologue/threat-model/) dintre majoritatea oamenilor care citesc asta. Cu toate acestea, **Este întotdeauna o idee bună pentru a proteja sau elimina metadatele dvs. ori de câte ori este posibil.** Întrebați ce metadate ar putea fi scurgeri și cum puteți preveni asta. Amintiți-vă să echilibreze întotdeauna acest model amenințare.

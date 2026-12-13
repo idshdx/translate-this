@@ -21,6 +21,12 @@
       "weight": 1,
       "image": "/images/languages/en.svg",
       "isDefault": true
+    },
+    {
+      "code": "ro",
+      "name": "Română",
+      "weight": 2,
+      "image": "/images/languages/ro.svg"
     }
   ]
 }

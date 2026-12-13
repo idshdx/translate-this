@@ -1,0 +1,193 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Privacy: Securing Your Browser\""
+topic: "Navigare privată și securizată pe internet"
+weight: 10
+draft: false
+---
+
+import Highlighting from "@components/common/Highlighting.astro";
+
+# Securizarea navigatorului
+
+## De ce mi-aș schimba browserul?
+
+Google Chrome este în prezent cel mai popular browser de pe piață, cu un aproape [Cota de piață de 70%](https://www.demandsage.com/browser-market-share/). De asemenea. [Practic spyware](https://www.washingtonpost.com/technology/2019/06/21/google-chrome-has-become-surveillance-software-its-time-switch/), merge chiar atât de departe încât să [porniți microfonul și trageți cu urechea în timp ce navigați](https://www.hackread.com/google-chromium-browser-listens-conversations/). Chrome lipsește un număr semnificativ de caracteristici de bază de protecție a vieții private care au devenit standard în aproape toate celelalte browsere, cum ar fi blocarea cookie-uri terțe părți, [amprentă](https://apertatube.net/w/fdszTYBKzeoE3ySQUGTzmo) rezistență și blocante ad/tracker. Aceste caracteristici sunt disponibile în Chrome, dar trebuie să fie activate sau necesare extensii terțe, în timp ce alte browsere au unele sau cele mai multe dintre aceste caracteristici pe implicit la diferite grade. Mai mult, merită remarcat faptul că Chrome are de fapt [a împiedicat eficacitatea ad-blocantelor](https://www.eff.org/deeplinks/2021/12/chrome-users-beware-manifest-v3-deceitful-and-threatening), erodarea în continuare cantitatea de protecție a vieții private pe care le pot oferi la toate. Pe o notă mai vizibilă, Chrome este cunoscut [utilizați mai multe resurse ale dispozitivului dumneavoastră](https://www.techtarget.com/searchenterprisedesktop/tip/Comparing-RAM-usage-across-common-web-browsers) comparativ cu alte browsere, care va face și dispozitivul mai lent prin comparație.
+
+<Highlighting>
+**Puteți obține o performanță mai bună și securitate identică cu o îmbunătățire masivă a vieții private prin trecerea la [Curajos.](https://brave.com/) sau [Firefox](https://www.firefox.com/en-US/).**
+</Highlighting>
+
+Schimbarea browser-ului este adesea o experiență fără probleme, deoarece toate întreabă pe prima instalare dacă doriți să importați date din browser-ul anterior. Acest lucru face trecerea browsere o experiență nedureroasă, rapidă, care ar trebui să ia cel mult câteva minute și să devină rapid noul normal pentru fluxul de lucru.
+
+Alte browsere populare, cum ar fi Vivaldi și Opera sunt mai bune decât Chrome, dar încă mult inferior cu Brave și Firefox (cu [configurări](#settings) incluse pe această pagină) în ceea ce privește confidențialitatea. Safari este, probabil, cel mai bun concurent, dar încă cade scurt. Edge este, fără îndoială, o mică îmbunătățire față de Chrome în unele moduri și un pas înapoi în altele. Nu recomand niciunul dintre aceste browsere.
+
+## Curaj vs Firefox
+
+Navigatorii sunt foarte controversati. Indiferent de browserele pe care le sugerez, oamenii vor spune mereu că ar fi trebuit să mă gândesc la una diferită sau că nu ar fi trebuit să o trec pe lista mea. Pentru a vedea criteriile mele de ce am selectat aceste browsere pentru a lista, verifica [Aici.](/criteria#web-browsers).
+
+Recunosc că **Brave și Mozilla au luat decizii îndoielnice.** în afaceri și dezvoltare în momente diferite.
+
+Criticile lui Brave se învârt în principal în jurul utilizării BAT, o criptomonedă pe care au dezvoltat-o pentru a permite proprietarilor de site-uri și creatorilor de conținut să fie plătiți pe baza vizitelor și timpului petrecut pe site-ul lor. Puteți citi mai multe despre asta [Aici.](https://brave.com/brave-rewards/). Astfel de critici includ [colectarea plăților în numele creatorilor fără consimțământul acestora](https://www.altcoinbuzz.io/cryptocurrency-news/spotlight/famous-youtuber-tom-scott-frustrated-with-brave/), [injectare link-uri de afiliere în trafic browser astfel Brave a făcut mai mulți bani](https://www.cpomagazine.com/data-privacy/brave-privacy-browser-caught-automatically-adding-affiliate-links-to-cryptocurrency-urls/), și [instalarea software-ului fără transparență](https://www.theverge.com/2023/10/20/23925192/brave-browser-vpn-windows-11). Aceste situații au fost corectate de atunci.
+
+Pentru deficiențele Mozilla, ei atrag cu regularitate critici pentru că au [configurări implicite slabe](https://www.zdnet.com/article/googles-back-its-firefoxs-default-search-engine-again-after-mozilla-ends-yahoo-deal/), având un [atitudine ostilă față de utilizatori](https://blog.privacyguides.org/2024/07/14/mozilla-disappoints-us-yet-again-2/#lack-of-consent) și [feedback-ul utilizatorului](https://www.techradar.com/computing/firefox-responds-to-ai-backlash-by-promising-a-kill-switch-for-turning-off-controversial-new-features), plata CEO-ul lor peste 3 milioane dolari pe an în timp ce [lupta pentru a fi solvent financiar](https://www.zdnet.com/article/endangered-firefox-the-state-of-mozilla/), și doar o lipsă generală de direcție clară ca o companie.
+
+Deși nu cred că există o soluție perfectă în acest spațiu, **Recomand personal curaj pentru majoritatea oamenilor.** Acesta este cel mai Chrome-ca astfel încât majoritatea utilizatorilor vor găsi tranziția ușor și au cele mai puține probleme cu spargerea site-ului. Este, de asemenea, extrem de intimitate-friendly "out of the box" fără a avea de a face o mulțime de ajustări, inclusiv built-in ad-blocant. După ce a spus că, o mulțime de oameni se simt foarte puternic despre Brave ca o companie, jetonul BAT, și ideea de a da Google prea multă putere de a avea prea mulți utilizatori dependenți de motorul crom. Prin urmare, voi lăsa la latitudinea cititorilor mei să decidă care companie consideră că este mai etică și care browser este potrivit pentru nevoile lor.
+
+## Extensii
+
+<img
+  src="/images/logos/ublock.png"
+  alt="ublock logo alt"
+  class="float-left mx-6 w-24"
+/>
+**Dacă vă decideți să meargă cu Brave, nu aveți nevoie pentru a adăuga orice extensii suplimentare** (cu excepția, opțional, Fulg de Nea. A se vedea următorul paragraf pentru mai multe informații). **Dacă vă decideți să mergeți cu Firefox, ar trebui să instalați [Originea uBlock](https://ublockorigin.com/)**, un puternic, ușor ad- și tracker-blocante. Reclame rele, false menite să te înșele sau să te păcălească să descarci malware-ul (numit "malvertising") au devenit o problemă atât de serioasă încât chiar și FBI-ul [recomandă](https://techcrunch.com/2022/12/22/fbi-ad-blocker/) că utilizați un ad-blocante. În plus, modelul de publicitate online a devenit unul dintre cele mai [prolific](https://www.eff.org/deeplinks/2025/01/online-behavioral-ads-fuel-surveillance-industry-heres-how) și amenințări de confidențialitate invizibile acolo.
+
+Oficial, UBlock Origin este gata pentru a utiliza "out of the box." Puteți alege să activați mai multe filtre dacă doriți, dar fiți conștienți de faptul că acest lucru ar putea face să stea la trackere on-line.
+
+<Highlighting variant="warning">
+[Conform dezvoltatorului](https://github.com/gorhill/uBlock), uBlock Origine ar trebui **nu** să fie utilizat în conjuncție cu orice alte substanțe care blochează conținutul, cum ar fi Badger de confidențialitate, Ghostery, AdBlock Plus sau altele.
+
+</Highlighting>
+
+<img
+  src="/images/logos/snowflake.png"
+  alt="snowflake logo"
+  class="float-left mx-6 w-24"
+/>
+Există două extensii suplimentare care cred că merită adăugate dacă te simți atât de înclinat. Primul este [Fulg de zăpadă](https://snowflake.torproject.org/) (acesta este inclus opțional în Brave, vezi setările recomandate mai jos). Acesta este un proiect pentru a ajuta anumiți utilizatori de internet din țări străine, represive, să treacă de cenzură. Acest lucru nu ar trebui să provoace nici un fel de risc legal pentru tine. (Dacă doriți să ajutați această cauză, dar nu doriți să instalați Fulg de Nea, puteți folosi a noastră prin plecarea [Această pagină](https://thenewoil.org/snowflake/) deschis.)
+
+Celălalt e al tău. [managerul de parole](/guides/most-important/passwords) extensia oficială. Mulți manageri de parole oferă extensii de browser pentru a ajuta la logarea în ușor și sigur. Există numeroase avantaje la acestea, cum ar fi protecția împotriva phishing și keyloggers, și, ca atare, consider aceste bine pentru a instala, dacă doriți să.
+
+Ambele extensii sunt opționale, dar cred că sunt sigure de utilizat.
+
+**Vă sfătuiesc să nu instalați alte extensii decât dacă este absolut necesar.** Cu cât instalați mai multe extensii, cu atât mai ușor poate fi amprentat browser-ul dvs., făcând mai ușor să vă urmăriți pe web în ciuda oricăror alte schimbări de confidențialitate pe care le faceți la browser sau obiceiurile de navigare. Ele prezintă, de asemenea, un grav [riscul de securitate](https://techxplore.com/news/2023-09-issue-chrome-extensions-access-private.html) ca extensii de obicei au privilegii avansate care le permit să modifice pagina web, să citească datele și alte funcții necesare care ar putea fi abuzate în scopuri rău intenționate.
+
+## Configurări
+
+Aceste recomandări sunt o soluție generală "unu-size-fits-most" pentru colectarea datelor de masă. Situația dumneavoastră poate necesita activarea sau dezactivarea setărilor, caracteristicilor și aplicațiilor contrare a ceea ce recomandăm. Orice setări care nu sunt menționate în mod explicit sunt probabil "preferință personală" și prezintă un risc redus pentru intimitatea/securitatea dumneavoastră, fie un fel.
+
+<div>
+
+### [Curajos.](https://brave.com/)
+
+<img
+  src="/images/logos/brave.png"
+  alt="brave logo"
+  class="float-right mx-6 w-24"
+/>
+
+- Aspect:
+  - Arată automat complet în bara de adrese: "On-device sugestions" sau dezactivat în întregime
+  - Arată întotdeauna URL-uri complete: activate <sup>(1)</sup>
+- Scuturi:
+  - Upgrade conexiuni la HTTPS: Strict
+  - Blocarea rețelelor sociale: dezactivați toate
+- Confidențialitate și securitate:
+  - Șterge datele de navigare: La ieșire: verifică toate <sup>(2)</sup>
+  - **(Schimbați această setare dacă utilizați o [VPN](/guides/less-important/vpns))** Securitate: Utilizați DNS securizat: Cu un furnizor DNS de la [Această listă](https://www.privacyguides.org/en/dns/).
+  - Securitate: Gestionați optimizarea și securitatea JavaScript: Nu permiteți site-urilor să utilizeze optimizarea JavaScript
+  - Utilizați serviciile Google pentru a împinge mesageria: dezactivat
+  - Pagini AMP redirecționate automat: activate
+  - URL-uri de urmărire automate: activate
+  - Previne site-urile de la amprentarea mine Baed pe preferințele mele lingvistice: activat
+  - Blochează MIcrosoft Recall: activat
+  - Permiteți analiza produsului care păstrează confidențialitatea (P3A): dezactivat
+  - Trimite automat ping de utilizare zilnică la Brave: dezactivat
+  - Fereastra privata cu Tor: dezactivat
+  - Voluntar pentru a ajuta pe alții conectați la rețeaua Tor: activat (_Aceasta este o integrare integrată a extinderii Fulgului de Nea discutată mai sus._)
+- Leo:
+  - Păstrați istoricul conversației mele: dezactivat
+- Motor de căutare:
+  - Schimbă motorul de căutare cu un [opțiunea de respectare a vieții private](/guides/less-important/misc/#search-engines)
+  - Îmbunătățirea sugestiilor de căutare: dezactivat
+  - Web Discovery Project: dezactivat
+- Setări suplimentare:
+  - Umplere automată: dezactivează toate <sup>(2)</sup>
+  - Descărcări: Întrebați unde să salvați fiecare fișier înainte de a descărca: activat
+
+_1: Acest lucru vă permite să vedeți URL-ul complet și ajuta la apărarea împotriva atacurilor de phishing._
+\
+_2: Există programe malware capabile să introducă date stocate în browser, inclusiv istoricul și parolele salvate, cardurile de credit și chiar cookie-urile de autentificare multifactor. Puteți alege să lăsați cookie-uri și alte date de sign-in și istorie, dacă doriți, dar știu că este un risc de securitate._
+
+</div>
+
+<div>
+  
+### [Firefox](https://www.firefox.com/)
+
+<img
+  src="/images/logos/firefox.png"
+  alt="firefox logo"
+  class="float-right mx-6 w-24"
+/>
+
+_Notă: Mozilla are [au fost găsite](https://www.ghacks.net/2022/03/17/each-firefox-download-has-a-unique-identifier/) să emită un tracker temporar, o singură dată, care partajează unele date cu Google atunci când descărcați și instalați programul pentru prima dată pe Windows sau Mac. Puteți evita acest lucru prin descărcarea celei mai recente versiuni (156) direct de pe site-ul lor FTP [Aici.](https://ftp.mozilla.org/pub/firefox/releases/)._
+
+- Generale:
+  - Fișiere și aplicații: Întotdeauna întrebați unde să salvați fișierele: activate
+  - Navigare: Recomandă extensii pe măsură ce navigați: dezactivat
+  - General: Navigare: Recomandă caracteristicile pe măsură ce navigați: dezactivat
+- Acasă:
+  - Firefox Home Content: Suport Firefox: dezactivat
+- Caută:
+  - Motor de căutare implicit: Alege un [motor de căutare care respectă confidențialitatea](/guides/less-important/misc#search-engines).
+  - Bar de adrese - Firefox Sugestie: Sugestii de la Firefox: dezactivat
+  - Bar de adrese - Firefox Sugerez: Sugestii de la sponsori: dezactivat
+- Confidențialitate și securitate:
+  - Protecție sporită de urmărire: Strict<sup>1</sup>
+  - Site-ul Preferințe de confidențialitate: Spune site-urilor web să nu împărtășească datele mele: activat
+  - Cookie-uri & Date site: Ștergeți cookie-urile și datele site-ului atunci când Firefox este închis: activat<sup>3</sup>
+  - Parolele: dezactivați toate<sup>2</sup>
+  - Metode de plată: Salvare și auotfill Informații de plată: dezactivat<sup>2</sup>
+  - Adrese și altele: Salvare și automatizare adrese: dezactivat<sup>2</sup>
+  - Istorie: Nu-ți amintești niciodată istoria
+  - Permisiuni: Blochează pop-up-urile și redirecționările terților: activat
+  - Permisiuni: Vă avertizez când site-urile web încearcă să instaleze add-on-uri: activat
+  - Firefox Colectarea și utilizarea datelor: Debifați toate
+  - Securitate: Conținut deceptiv și protecție software periculos: permite tuturor
+  - Security: HTTPS-Numai Mod: Enabble HTTPS-Numai Mode în toate ferestrele
+  - **(Schimbați această setare dacă utilizați o [VPN](/guides/less-important/vpns).)** Confidențialitate și securitate: Activați DNS peste HTTPS: Protecție maximă: Selectați un furnizor DNS de la [Această listă](https://www.privacyguides.org/en/dns/).
+- Controlul AI
+  - Furnizorii de chatbot AI din bara laterală: Blocați (Dacă doriți să utilizați AI, consultați recomandările mele [Aici.](/guides/less-important/misc/#ai))
+
+_1: Nu am cunoscut această setare pentru a provoca orice spargere site-ul, cu toate acestea, puteți schimba întotdeauna înapoi la Standard sau personalizat, dacă o faci._
+\
+_2: Există programe malware capabile să introducă date stocate în browser, inclusiv istoricul și parolele salvate, cardurile de credit și chiar cookie-urile de autentificare multifactor. Puteți alege să lăsați cookie-uri și alte date de sign-in și istorie, dacă doriți, dar știu că este un risc de securitate._
+
+</div>
+
+## Mențiuni onorabile
+
+### Navigator Mullvad
+
+<img
+  src="/images/logos/mullvad-browser.png"
+  alt="mullvad browser logo"
+  class="float-left mx-6 w-24"
+/>
+În timp ce [Navigator Mullvad](https://mullvad.net/en/browser) Punct de vedere tehnic îndeplinește criteriile pentru a fi enumerate ca o recomandare oficială aici, am lista ca o "mențiune onorabilă" pentru un singur motiv: usabilitate. Browser-ul Mullvad este rezultatul unei colaborări între [Mullvad VPN](/guides/less-important/vpns) și [Proiectul Tor](###Tor-Browser) și se bazează în cele din urmă pe Firefox. Browser-ul Mullvad este practic "[browser-ul Tor](###tor-browser) fără Tor." Acesta încearcă să facă toți utilizatorii să arate la fel prin aplicarea aceleași setări pentru fiecare utilizator, astfel învingend amprentarea browser-ului (vă rugăm să rețineți că este recomandat să utilizați Mullvad Browser cu un [VPN](/guides/less-important/vpns/)). În plus, Mullvad Browser oferă o serie de "întărire" [caracteristici](https://mullvad.net/en/browser/hard-facts) care face mai privat și sigur decât Firefox regulat. Cu toate acestea, aceste modificări pot veni la costul unor posibile pauza site-ului din când în când, inclusiv ruperea anumitor caracteristici de securitate pe care le încurajez (cum ar fi utilizarea [jetoane de securitate hardware](/guides/most-important/mfa/), de exemplu). Mullvad Browser este de asemenea proiectat pentru a nu salva datele site-ului, asa ca va trebui sa te loghezi pe site-uri de fiecare data ca si cum ar fi pentru prima data. Vă recomand cu tărie Mullvad Browser ca un browser de zi cu zi, dacă nu vă deranjează logare în fiecare sesiune proaspătă și ruperea ocazional site-ul, cu toate acestea sfatul meu pentru a păstra un browser de rezervă (la partea de jos a acestei pagini) este deosebit de bine dacă alegeți să faceți acest lucru.
+
+### Navigator Tor
+
+<img src="/images/logos/tor.png" alt="tor logo" class="float-left mx-6 w-24" />
+Între extensii și modificările de setări sugerate pe această pagină, veți
+reduce foarte mult capacitatea de site-uri web pentru a vă urmări ca te duci de la site-ul la site-ul.
+Cu toate acestea, trebuie remarcat faptul că amprentarea browser-ului - una dintre cele mai frecvente
+forme de urmărire online - este incredibil de complex și în continuă evoluție. În timp ce acestea
+modificări au redus dramatic amprenta, nu ar trebui să presupunem - ca
+cu oricare dintre sfaturile pe care le dau pe acest site - că sunteți total invizibil sau
+De nedetectat. Dacă doriți să obțineți maximul de intimitate și/sau anonimitate, luați în considerare
+utilizând [Navigator Tor](https://www.torproject.org/download).
+
+Browserul Tor este un browser de zi cu zi oarecum comun printre entuziaști de confidențialitate pentru câteva motive. Dacă nu-l cunoști pe Tor, uite un videoclip mai vechi pe care l-am făcut explicând:
+
+<iframe title="Tor Crash Course" width="560" height="315" src="https://apertatube.net/videos/embed/84BiWbkzvDFHfv4QkaiTSu" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" style="border: 0px;"></iframe>
+
+Pe scurt, browserul Tor este o versiune întărită a Firefox cu o serie de modificări care îl fac foarte rezistent la urmărire. Incearca sa-i faca pe toti sa arate la fel, facand astfel urmarirea mai grea. Acesta realizează în continuare acest lucru prin rutarea tot traficul prin mai multe relee înainte de a ajunge la site-ul de destinație. Toate aceste schimbări se adaugă până la a face utilizatorii Tor cât mai anonim posibil în epoca modernă, cu câteva contestații. **Utilizarea browser Tor ca browser principal este o idee mare,** dar țineți cont de faptul că multe site-uri legale, cum ar fi bancare și site-uri de comerț electronic bloc cunoscute Adresele Tor pentru a preveni abuzul și frauda, așa **va dori să păstreze un browser de rezervă instalat** pentru când se va întâmpla asta. Rețineți că utilizarea browser-ului Tor într-un mod cu adevărat, 100% anonim este incredibil de dificil și necesită obiceiuri foarte intenționate de navigare, așa că nu faceți nimic ilegal. În cele din urmă, pentru că toate nodurile sunt voluntare-run și, prin urmare, lucrează la un "sistem de onoare," asigurați-vă că pentru a verifica dacă orice site pe care vă conectați sau transferați date cu caracter personal peste este folosind HTTPS (iconul de blocare la începutul barei de adrese) și este site-ul real și nu un site de phishing fals conceput pentru a arăta ca un lucru real.
+
+## Sfaturi și trucuri
+
+- Dacă încă nu sunteți sigur ce browser este potrivit pentru tine, [Teste de confidențialitate](https://privacytests.org/) și [Stare Cookie](https://www.cookiestatus.com/) să compare câteva dintre cele mai populare alegeri.
+
+- **Vă recomandăm păstrarea atât browsere recomandate și folosind opusul ca o copie de rezervă.** De exemplu, dacă vă decideți să utilizați Brave, aș păstra Firefox ca o rezervă și invers. În multe cazuri, un site web care experimentează probleme într-un browser este probabil să funcționeze în celălalt deoarece folosesc diferite motoare de redare. Chiar dacă nu-ți place compania din spatele celuilalt browser și nu intenționezi să o folosești ca "șofer zilnic," e încă înțelept din experiența mea să o ai disponibilă ca rezervă. De cele mai multe ori, funcționează.

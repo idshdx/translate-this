@@ -1,0 +1,194 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Privacy/Cybersecurity: Securing Desktop\""
+topic: "\"Setări recomandate de birou/laptop\""
+weight: 2
+draft: false
+---
+
+import Highlighting from "@components/common/Highlighting.astro";
+
+# Setări recomandate pentru dispozitivele de birou/laptop
+
+### Cuprins
+
+- [Linux](#linux)
+  - [Recomandari](#recommended-distros)
+  - [Instalarea Linux, Dispozitive preinstalate, & Dual-Booting](#installing-linux-pre-installed-devices--dual-booting)
+- [Mac vs Windows](#mac-vs-windows)
+- [macOS Tahoe 26 Setări recomandate](#macos-tahoe-26-recommended-settings)
+- [Configurări recomandate Windows 11](#windows-11-recommended-settings)
+- [Cele mai bune practici](#best-practices)
+
+## Linux
+
+La fel ca telefoanele mobile, <dfn title="Calculatoare de birou și laptop - în comparație cu dispozitive mobile precum telefoane sau tablete">birou</dfn> sisteme de operare precum Windows și Mac își urmăresc utilizatorii într-o măsură excesivă. Windows este de departe cel mai rău infractor și obtinerea mai rău cu lucruri ca [analiză excesivă](https://www.extremetech.com/computing/342941-windows-11-collects-an-awful-lot-of-telemetry-about-your-pc), [AI invazivă](https://www.bleepingcomputer.com/news/microsoft/microsofts-new-windows-11-recall-is-a-privacy-nightmare/), și aplicarea agresiv Microsoft [conturi online](https://www.tomshardware.com/software/windows/microsoft-clamping-down-on-windows-11-local-account-setup-latest-insider-build-removes-local-only-commands-skipping-microsoft-account-sign-in-will-crash-setup-process) care permit colectarea ulterioară a datelor. Cu toate acestea, utilizatorii Apple ar trebui să fie conștienți că Mac nu este 100% privat, deoarece acestea aplică, de asemenea, un cont online și colectează analize (deși mult mai puțin decât face Windows).
+
+**Într-o lume perfectă, cea mai bună opțiune pentru un sistem de operare desktop este [Linux](https://io9.gizmodo.com/getting-started-with-linux-the-complete-guide-5778882).** Linux este un sistem de operare open-source cu zeci de variante (numite "distros," prescurtare pentru "distribuții"), fiecare oferind propriul set unic de caracteristici și publicul țintă. Cele mai multe distribuții linux sunt considerabil mai private în comparație cu Windows și Mac, deși unele pune un accent suplimentar pe confidențialitate sau securitate.
+
+Cel mai privat și sigur de care știu de departe este [Qubes](https://www.qubes-os.org/), Totuși, Qubes are o curbă de învățare imensă, mai ales dacă nu ai mai folosit Linux până acum. Sincer, pentru majoritatea oamenilor, Qubes va fi mai multă durere de cap decât merită: majoritatea utilizatorilor vor trebui să facă sacrificii semnificative, iar intimitatea și securitatea câștigată în schimb sunt mai mult decât au nevoie cu adevărat. Majoritatea utilizatorilor vor fi în regulă cu una dintre celelalte recomandări ale mele enumerate aici și vor întâlni o experiență mult mai plăcută de utilizator și o tranziție mai lină, cu aproape toate aceleași aplicații, programe, jocuri, și caracteristici care sunt utilizate pentru a fi disponibile sau ușor de replicat. Acestea fiind spuse, pentru cei care doresc intimitate maximă și securitate, Qubes este greu de învins.
+
+### Recomandari
+
+Pentru majoritatea cititorilor, distribuția mea recomandată depinde de planurile tale. Dacă vrei ceva care "doar funcționează" din cutie și nu aveți nici o dorință de a stăpâni cu adevărat <dfn title="aka 'terminal', un program bazat pe text care permite utilizatorilor să injecteze mai multe comenzi tehnice pentru a executa funcții mai avansate pe dispozitiv">linie de comandă</dfn>, să devină un expert Linux, sau avansa pe la mai multe subiecte bazate pe Linux (cum ar fi auto-hosting), atunci vă recomandăm cu tărie [Fedora Silverblue](https://silverblue.fedoraproject.org/). Silverblue este o variantă oficială a Fedora care oferă o "<dfn title="o operațiune care execută ca unitate de lucru unică, indivizibilă, fără întrerupere de la orice alt proces în timpul fazei de execuție. Aceasta garantează că niciun alt proces nu poate citi sau modifica datele utilizate de funcționarea atomică în timpul executării. Acest lucru asigură o mai bună integritate a datelor, prevenind corupția în timpul actualizărilor sau instalării">atomic</dfn>" sistem de operare, făcându-l destul de rezistent (deși nu impermeabil) împotriva malware-ului și a altor schimbări nedorite. Utilizatorii pot găsi cele mai comune programe ca o [Flatpak](https://flathub.org/home) sau [Snap](https://snapcraft.io/) pachet, care este similar cu aplicațiile. (Aceasta este o simplificare excesivă, dar ar trebui să vă ofere o idee generală a avantajelor Silverblue.)
+
+Pentru cei care doresc să devină într-o zi experți Linux sau trece la lucruri cum ar fi auto-hosting (sau care nu sunt dispuși să instaleze Linux manual pentru orice număr de motive, care voi discuta în secțiunea următoare), vă recomandăm începând cu [Tată! OS](https://pop.system76.com/). Se bazeaza pe Ubuntu, asa ca veti gasi cel mai abundent si usor de inteles suport dintr-o multitudine de resurse online, si are o interfata foarte usor de utilizat la care majoritatea utilizatorilor se vor adapta usor in timp ce invata abilitati mai avansate precum terminalul. Pop! ar putea fi, de asemenea, mai bine pentru jucători sau creatorii de conținut, deși asigurați-vă că pentru a verifica compatibilitatea programului mai întâi.
+
+Indiferent de distribuția pe care o alegeți, vă rugăm să rețineți că în timp ce Linux este de obicei semnificativ mai bine pentru intimitate, aceasta nu este neapărat o îmbunătățire uriașă a securității și, în unele cazuri, poate fi de fapt [mai rău.](https://madaidans-insecurities.github.io/linux.html). Cu toate acestea, ca și cu [browsere web](/guides/most-important/browser), Cred că acest comerț este nesemnificativ pentru majoritatea utilizatorilor, cu condiția să utilizați bun [obiceiuri online](/guides/less-important/misc) și sunt destul de precauți.
+
+<Highlighting>
+Pentru cei care doresc să afle mai multe despre Linux, vă recomand foarte mult [Experimentul Linux](https://www.youtube.com/@thelinuxexp). Nick produce un conținut excelent, de înaltă calitate despre diferite distros și toate celelalte subiecte din jurul Linux, care va răspunde probabil la fiecare întrebare vă puteți imagina și vă învață tot ce doriți să știți despre ceea ce Linux este capabil de, trebuie să ofere, și ce Distro ar trebui să ia în considerare.
+</Highlighting>
+
+Puteți testa, de asemenea, un număr de distros populare chiar în browser-ul dvs. fără a instala nimic folosind [DistroSea](https://distrosea.com/).
+
+### Instalarea Linux, Dispozitive preinstalate, & Dual-Booting
+
+Instalarea Linux este foarte ușor (există tone de ghiduri online, inclusiv de la [Al tău cu adevărat](https://youtu.be/0g1my4TtxTs)), și cele mai multe distros va lucra pe aproape orice dispozitiv. Cu toate acestea, dacă sunteți incomod și ar prefera să cumpere dispozitive pre-instalate, cea mai bună opțiune va fi de a cumpăra un dispozitiv de la [Sistem76](https://system76.com/), Care vine pre-instalat cu Pop! În acest moment, nu sunt conștient de niciun vânzător care vinde dispozitive preinstalate cu Fedora Silverblue.
+
+**Nu toată lumea are luxul de a trece la Linux** din mai multe motive, cum ar fi necesitatea unui program specializat care rulează doar pe Mac/Windows sau fiind în posesia unui dispozitiv care nu este tehnic a ta și, prin urmare, nu puteți face astfel de modificări. Pentru cei care pot face modificări la dispozitivele lor, dar încă necesită cel puțin acces ocazional la Mac sau Windows, vă recomandăm având în vedere [boot dublu](https://www.lenovo.com/us/en/glossary/what-is-dual-boot/). Asigurați-vă că pentru a face un bun [backup](/guides/less-important/backups) de date înainte de a încerca acest lucru, și de a face o mulțime de cercetare atât cu privire la procesul și Distro pe care intenționați să dualboot, deoarece pot exista o mulțime de considerente, cum ar fi securitatea și compatibilitatea hardware. Acesta poate fi un pic confuz sau intiming la început, dar odată ce te agățat de ea nu este teribil de dificil de a face sau gestiona.
+
+## Mac vs Windows
+
+Pentru cei care doresc să mențină accesul la un dispozitiv principal pentru orice motiv (fie prin intermediul [dual-boot](/guides/moderately-important/desktop-settings#installing-linux-pre-installed-devices--dual-booting) sau o configurare tipică pentru un singur boot), probabil că ați decis deja care v-ar prefera și de ce. Pentru cei care sunt pe gard, permiteți-mi să cântărească în. Din fericire aceasta este o zonă foarte alb-negru care poate fi rezumat în câteva puncte de glonț ușor:
+
+- **Macs au o mai bună intimitate și securitate decât [Ferestre](https://www.privacyguides.org/en/os/windows/#privacy-notes)** (deși încă colectează unele telemetrii, care pot fi reduse prin recomandările de pe această pagină).
+- **Este mult mai ușor să dualboot Linux cu Windows** Deoarece Linux suport pe dispozitive Apple este extrem de limitat.
+- **Ferestrele sunt mai bune pentru jocuri decât Mac, dar Linux recuperează rapid.** Gaming pe Linux are [a progresat substanțial](https://www.xda-developers.com/linux-runs-most-pc-games-now-and-you-dont-need-steamos-to-do-it/) în ultimii ani și puteți găsi cele mai multe sau toate dintre jocurile preferate rula cu puține sau nu probleme pe Linux. Puteți folosi resurse ca [ProtonDB](https://www.protondb.com/), [Experimentul Linux](https://www.youtube.com/@TheLinuxEXP/search?query=gaming), și [Jocuri de noroc OnLinux](https://www.gamingonlinux.com/) pentru mai multe informații despre ce jocuri funcționează și starea actuală de joc pe Linux.
+
+Pentru o nouă defalcare a vieții private Mac vs Windows, vezi [Acest articol (și video de însoțire) din Proton](https://proton.me/blog/mac-vs-pc-privacy).
+
+Pentru cei care trebuie să folosească Mac sau Windows - dublu boot sau altfel - am listat un set de setări recomandate pentru ambele sisteme de operare pe care vă încurajez să le modificați (dacă puteți) pentru a face dispozitivul un pic mai privat și mai sigur. Puteți vedea criteriile mele pentru această pagină și de ce am recomandat aceste setări [Aici.](/criteria#desktop-settings--apps).
+
+## macOS Tahoe 26 Setări recomandate
+**_NOTĂ:_**  _Diferite dispozitive Mac pot avea opțiuni suplimentare sau ușor diferite. Aceste setări se bazează pe Macbook Air din 2025._
+
+<Highlighting>
+**În timpul configurației:**
+- Dacă setați un nou dispozitiv de la zero, ar trebui să puteți continua prin configurare fără a introduce un ID Apple. Puteți obține toate programele pe care le recomand fără a utiliza App Store, iar actualizările majore ale sistemului vor fi aplicate în continuare chiar și fără a semna. Cu toate acestea, aplicațiile dumneavoastră nu vor actualiza automat în această situație.
+</Highlighting>
+- Wi-Fi > Detalii (următoarele rețelei curente) > Adresa Wi-Fi privată: Rotire
+- Wi-Fi > Detalii (următoarele rețelei curente) > Limit de urmărire adrese IP: permite
+- Wi-Fi > Detalii (următoarele rețelei curente) > DNS: Stabilește un respect de confidențialitate <dfn title="Domain Name Server, cartea de telefon sau harta internetului browser-ul sau aplicația utilizează pentru a găsi alte site-uri sau link-uri">DNS</dfn> (ignorați acest lucru dacă intenționați să utilizați [VPN](/guides/less-important/vpns))
+- Wi-Fi > Cere să se alăture rețelelor: oprit 
+- Wi-Fi > Cere să se alăture hotspot-uri: niciodată
+- Wi-Fi > Avansat (în partea de jos) > Eliminați vechile "rețele cunoscute" pe care nu le mai utilizați în mod regulat
+- Bluetooth: Închideți oricând nu este utilizat
+- Rețea > Firewall > Firewall: Activați (Notă avertizarea cu privire la modul în care, în mod implicit, firewall block-urile de partajare a serviciilor și ajustați în consecință, dacă este necesar)
+- Baterie > Opțiuni > Wake pentru acces la rețea: Niciodată
+- General > Actualizări automate: Activați toate (click-ul "i")
+- General > AirDrop: No One)
+- General > AirPlay > AirPlay Receptioner: dezactivat
+- General > AirPlay > Permite Airplay pentru: Utilizator curent
+- General > AirPlay > Necesită parolă: Activat
+- General > AutoFill & Parola: Selectați una dintre cele recomandate [manageri de parole](/guides/most-important/passwords)
+- Generale > Data și ora > Sursa > Set: pool.ntp.org
+- Generale > Partajare: Dezactivează toate
+- Generale > Masina Timpului: Vezi [Această pagină](/guides/less-important/backups) pentru mai multe informații despre cum să păstreze backup-uri bune
+- Accesibilitate > Siri > Tip la Siri: dezactivat
+- Accesibilitate > Siri > Ascultă discursul atipic: dezactivat
+- Apple Intelligence & Siri > Apple Intelligence: Apple susține că a implementat acest lucru într-un mod care este respectarea vieții private, dar asigurați-vă că pentru a dezactiva extensia ChatGPT. Folosind ChatGPT vei transmite o parte din datele tale către OpenAI și nu este acoperită de garanțiile de confidențialitate ale Apple. (Dacă aveți nevoie de un LLM independent, vă încurajez să ia în considerare unul de la [Această listă](/guides/less-important/misc#ai) în schimb.)
+- Apple Intelligence & Siri > Siri: dezactivați
+- Apple Intelligence & Siri > Siri > Șterge istoricul Siri & Dictation
+- Apple Intelligence & Siri > Siri Sugestii & Privacy: Dezactivați toate
+- Afișează conținutul asociat: dezactivează
+- Spotlight > Spotlight Search History: Șterge istoricul căutării
+- Spotlight > Ajutor Apple îmbunătăți căutarea: dezactivat
+- Spotlight > Rezultate din aplicații: Dezactivează toate
+- Spotlight > Rezultate din sistem: Dezactivează toate
+- Spotlight > Rezultate din clipboard: dezactivați
+- Notificatoine > Arată previzualizare: "Când deblocat" sau "Niciodată"
+- Notificări > Afișează notificări > Când ecranul doarme: oprit
+- Notificări > Afișează notificări > Când ecranul este blocat: oprit
+- Notificări > Afișează notificări > Atunci când oglindirea sau partajarea ecranului: Notificări oprite
+- Notificari > Notificari aplicatii: Dezactivati orice nu aveti nevoie sau doriti
+- Concentrare > Partajați dispozitive: dezactivate
+- Concentrare > Stare focalizare > Off
+- Blochează ecranul > Setează "Închide ecranul atunci când este inactiv" pe o durată mai scurtă cu care ești confortabil
+- Blocare ecran > Necesită parola după ce screen saver începe sau afișarea este oprită: Imediat
+- Blocare ecran > Arată indiciile parolei: dezactivat
+- Blocare ecran > Arată mesajul când este blocat: dezactivat
+- Privacy & Security > Servicii de localizare: Dezactivați orice nu aveți nevoie
+- Privacy & Security: Examinați toate celelalte aplicații pentru a vă asigura că acestea au doar permisiunile necesare
+- Confidențialitate și securitate > Analize și îmbunătățiri: Dezactivați toate
+- Privacy & Security > Apple Advertising > Publicitate personalizată: Dezactivare
+- Confidențialitate și securitate > Securitate > Permite aplicațiilor descărcate de la: App Store și dezvoltatori identificați
+- Privacy & Security > FileVault: Porniți FileVault (sau utilizați [Veracrypt](/guides/moderately-important/devices))
+- Confidențialitate și securitate > Permite accesorii pentru a conecta: Cere noi
+- Modul de confidențialitate și securitate > Lockdown: pornit (Acest lucru va [dezactivează](https://support.apple.com/en-us/HT212650) un număr semnificativ de caracteristici, cu toate acestea, dacă sunteți în măsură să trăiască fără ele, va ajuta la protejarea altor utilizatori care au nevoie de această caracteristică de a fi [ușor de identificat](https://www.techspot.com/news/95767-apple-upcoming-lockdown-mode-make-devices-easier-fingerprint.html).)
+- Confidențialitate și securitate > Îmbunătățiri de securitate a fundalului > Instalare automată: Activat
+- Confidențialitate și securitate > Avansat > Necesită o parolă de administrator pentru a accesa setările la nivel de systyem: Activat
+- Confidențialitate și securitate > Avansat > Deconectează automat după inactivitate: Activat
+- Atingeți ID & Parolă: O amprentă este acceptabilă dacă dispozitivul permite acest lucru. Trebuie evitată identificarea feței.
+- iCloud: Am descuraja puternic utilizarea iCloud, deoarece cred că cele mai multe dintre beneficiile sale pot fi replicate într-un mod mai respectabil de confidențialitate folosind alte servicii enumerate pe acest site. Totuși, dacă doriți să utilizați iCloud, activați [Protecția avansată a datelor](/guides/less-important/backups/#iclouds-advanced-data-protection-program).
+- Portofel și Apple Pay: A se vedea [Aici.](/guides/moderately-important/payments/)
+- Tastatură > Dictație: dezactivată
+- Utilizatorii avansați care doresc un control mai granular și se simt confortabil făcând schimbări extreme pot dori să se uite în [Little Snitch](https://www.obdev.at/products/littlesnitch/index.html) sau [LuLu](https://objective-see.com/products/lulu.html). Acestea sunt firewall-uri pentru a ajuta la controlul traficului lăsând dispozitivul și de a reduce colectarea de date de către Apple și altele. Un alt instrument util pentru a controla telemetria este [Intimitate. sexy](https://privacy.sexy/).
+- Utilizatorii avansați care se simt confortabil pot rula, de asemenea, [Elimină MacAI](https://github.com/omlahore/RemoveMacAI) instrument de comandă-line pentru a elimina mai departe caracteristici AI dacă nu crezi că vei avea nevoie de ele.
+
+## Configurări recomandate Windows 11
+
+<Highlighting>
+**Înainte de instalare:**
+- Dacă instalați Windows 11 de la zero, fiți conștienți de faptul că versiunea Home vă va oferi cea mai mică cantitate de control în ceea ce privește setările și dezactivarea telemetriei și analizelor. Dacă este posibil, ar trebui să încercați să obțineți ediții Pro, Educație sau Enterprise. Cu toate acestea, acestea costă frecvent mai mult decât versiunea Home (care este, de obicei, inclus gratuit la achiziționarea dispozitivului), uneori câteva sute de dolari pentru o singură licență. Ca atare, acest ghid este scris pentru versiunea Home.
+- Dacă instalați Windows 11 de la zero, puteți (și ar trebui) să-l instalați fără un cont Microsoft. Am găsit [Asta](https://www.tomshardware.com/how-to/install-windows-11-without-microsoft-account) metodă eficientă în experiența mea cea mai recentă instala. Veți primi un avertisment că veți pierde pe caracteristici, dar aceste caracteristici nu sunt relevante pentru securitate și evitarea unui cont online va îmbunătăți confidențialitatea.
+- În cele din urmă, dacă instalați Windows 11 de la zero, ar trebui să selectați "English (World) " ca o limbă în timpul configurației, dacă este posibil. Mai multe surse susțin că acest lucru va reduce dramatic (dacă nu elimină în totalitate) numărul de aplicații și software preinstalate de terțe părți (cunoscut și sub denumirea de "bloatware") cum ar fi Candy Crush și Spotify. Nu am testat-o eu, dar nu e nimic rău în a încerca.
+</Highlighting>
+- Sistem > Notificări: dezactivate
+- Sistem > Stocare > Senzație de stocare: pornit
+- Sistem > Partajare în apropiere: oprit
+- Dispozitive Bluetooth > Bluetooth: oprit ori de câte ori nu este utilizat
+- Bluetooth & dispozitive > Link telefon: Nu conecta telefonul
+- Bluetooth & dispozitive > AutoPlay: Off
+- Rețea și internet > Wi-Fi > Adrese hardware aleatorii: On
+- Rețea și internet > Ethernet > Tip profil rețea: Rețea publică
+- Personalizare > Ecranul de blocare: Lăsați imaginea implicită, sau selectați ceva care nu dezvăluie informații personale (ex, nu pune o fotografie de familie ca ecran de blocare)
+- Personalizare > Utilizarea dispozitivului: Opriți totul
+- Aplicații > Aplicații instalate: Dezinstalați orice nu utilizați
+- Aplicații > Configurări avansate ale aplicației > Alege au fost pentru a obține aplicații: instalarea de aplicații de la Microsoft Store oferă o mai bună securitate din cauza sandboxing, dar poate afecta, de asemenea, confidențialitatea prin introducerea de analize suplimentare și telemetrie. Alege acest set în consecință.
+- Conturi: Dați un nume de utilizator nedescriere, cum ar fi "utilizator" sau "admin" în loc de "Bob" sau "bsmith" (acest lucru se poate face în Panoul de control > Conturi de utilizator > Conturi de utilizator)
+- Conturi > Informațiile dvs.: alegeți o imagine de profil care nu dezvăluie nici o informație personală.
+- Conturi > Opțiuni de sign-in > Modalități de semnare: (în ordinea recomandării) Cheie de securitate, recunoaștere amprente, parolă (ideal a [fraza de pas](/guides/most-important/passwords)), PIN, Picture Parola, sau recunoaștere facială.
+- Conturi > Opțiuni sign-in > Setări suplimentare > Dacă ai fost plecat...: "Când calculatorul se trezește din somn."
+- Conturi > Opțiuni de conectare > Setări suplimentare > Salvează automat aplicațiile repornibile...
+- Conturi > Opțiuni sign-in > Setări suplimentare > Afișează detaliile contului...: Off
+- Conturi > Acces la muncă sau școală: Nu conectați un cont de muncă sau școală. Legal, în Statele Unite, angajatorul sau școala nu te pot obliga să folosești un dispozitiv personal. Trebuie să furnizeze un dispozitiv. Oferindu-le acces le va da unele acces la datele și unele control asupra dispozitivului. (Notă: Eu nu sunt un avocat, acest lucru nu este un sfat juridic, consulta un avocat real dacă sunteți presat să utilizați acest cadru.)
+- Timp și limbă > Tastarea > Arată sugestii text...: Off
+- Ora și limba > Tastare > Sugestii de text multilingv: oprit
+- Ora și limba > Tastare > Cuvinte scrise greșite Autocorecte: Off
+- Ora și limba > Tastarea > Evidențiază cuvintele greșite: Off
+- Timp și limbă > Tastarea > Intuiții de tastare: oprit
+- Privacy & security > Windows Security: Asigurați-vă că aveți controale verzi pe "Virus & amenințare de protecție," "Account protection," "Firewall & Network protection," "App & browser control," și "Device security."
+- Confidențialitate și securitate > Recomandări și oferte: Opriți totul.
+- Confidențialitate și securitate > Discurs: închis
+- Confidențialitate și securitate > Inking & dactilografiere personalizaton > Dicționar personal de inking și dactilografiere: oprit
+- Privacy & security > Diagnostics & feedback: Opriți totul.
+- Privacy & security > Diagnostics & feedback > Șterge datele de diagnostic: Ștergere
+- Confidențialitate și securitate > Căutare > Istoric căutare: oprit
+- Confidențialitate și securitate > Căutare > Caută-mi pizdele:
+- Confidențialitate și securitate > Istoricul activității: Opriți totul
+- Confidențialitate și securitate > Istoricul activității > Istoric clar de activitate pentru acest cont: Clear history
+- Confidențialitate și securitate > Permisiuni de căutare > Istoric: închis
+- Confidențialitate și securitate > Permisiuni de căutare > Istoric: Clear dispozitiv de căutare istoric
+- Confidențialitate și securitate > Permise de căutare > Mai multe setări: dezactivate
+- Privacy & security > App permissions: Evaluați fiecare dintre aceste categorii, dezactivați complet orice setările pe care nu le utilizați. Pentru categoriile pe care le utilizați, examinați care aplicații au permisiunea și revocați orice aplicații care nu au nevoie de ele.
+- Actualizare Windows: În mod implicit, Windows 11 actualizări automate sunt activate. Încă recomand verificarea periodică a acestei file pentru a se asigura că nu există erori de actualizare (în special după a doua zi de marți a fiecărei luni, deoarece acest lucru este atunci când Microsoft împinge majoritatea actualizărilor lor).
+- Actualizare ferestre > Opțiuni avansate > Actualizări opționale: Vă recomandăm verificarea acestei setări în timp ce verificați alte actualizări ale sistemului. Aceste actualizări includ lucruri cum ar fi drivere, care va ajuta la menținerea sistemului de funcționare cât mai ușor posibil.
+- Dacă nu intenționați să utilizați [VPN](/guides/less-important/vpns), atunci te incurajez sa folosesti [Rezolvator DNS criptat](https://www.privacyguides.org/en/dns/). Urmați [aceste instrucțiuni](https://www.bleepingcomputer.com/news/microsoft/how-to-enable-dns-over-https-doh-in-windows-10/) pentru a schimba DNS. Selectați "Criptat preferat, necriptat permis" dacă opțiunea este disponibilă. Dacă opțiunea nu este disponibilă, restul etapelor ar trebui să se aplice în continuare.
+- Utilizatorii avansați care doresc un control mai granular și se simt confortabil făcând schimbări extreme pot dori să se uite în [W10Privacy](https://www.w10privacy.de/english-home/), [O&O Taci 10++](https://www.oo-software.com/en/shutup10), și/sau [Intimitate. sexy](https://privacy.sexy/) pentru a ajuta la reducerea telemetriei Windows, [Bulk Crap Uninstaller](https://www.bcuninstaller.com/) eliminarea programelor preinstalate și [Portmaster](https://safing.io/portmaster/) sau [Simplewall](https://www.henrypp.org/product/simplewall) pentru controale suplimentare firewall pentru a bloca conexiunile de ieșire și pentru a reduce în continuare colectarea datelor de către Microsoft și alte părți terțe.
+
+Prin activarea tuturor acestor setări, reduceți semnificativ cantitatea de urmărire și colectare de date pe care aceste dispozitive o efectuează.
+
+## Cele mai bune practici
+
+- În mod implicit, Mac și Windows vor crea un cont de administrator atunci când vă înscrieți. După semnarea, **creați un al doilea cont non-admin și utilizați-l ca cont principal.** Acest lucru face mai greu pentru programe să fie instalate fără cunoștințe și reduce riscul de <dfn title="software rău intenționat; viruși alias">malware</dfn> Noțiuni de bază instalate.
+
+- **Software antivirus terț a devenit inutil** în majoritatea cazurilor. Folosind un bun [blocant ad](/guides/most-important/browser) și bun [obiceiuri online](/guides/less-important/misc) este suficient în general pentru a păstra malware-ul comun de pe dispozitiv. Atât Windows cât și Mac ambele vin cu built-in de protecție malware pe care vă încurajez să facă uz de. Pe Windows se numește [Apărător](https://www.microsoft.com/en-us/windows/comprehensive-security). Macs vin cu [XProtect](https://www.howtogeek.com/217043/xprotect-explained-how-your-macs-built-in-anti-malware-works/). Linux nu se îmbarcă cu programe antivirus stoc, dar [Clam AV](https://www.clamav.net/) este cel mai frecvent recomandat.
+
+- Chiar și cu toate software-ul de terțe părți, tweaks, și modificări le-am făcut la sistemul de operare și browser-ul, uneori urmărire și alte fișiere inutile încă mai trece. **Curățarea fișierelor inutile, temporare nu va proteja doar confidențialitatea și securitatea, ci va îmbunătăți performanța computerului.** Vă recomandăm utilizarea [ÎnălbitorBit](https://www.bleachbit.org/) pentru asta. Acesta este un program puternic care șterge în siguranță fișierele neutilizate, elimină erorile din registru, și repară comenzi rapide rupte printre alte lucruri. BleachBit nu poate fi programat, și, prin urmare, trebuie să-l rulați manual. Recomand cel puțin o dată pe săptămână.
+
+- La fel ca cu [telefoane](/guides/moderately-important/mobile-habits), **Vă încurajez să aveți cât mai puține aplicații, programe și fișiere pe computer.** Uneori acest lucru este fie imposibil sau pur și simplu nu o cerere rezonabilă, dar, de exemplu, puteți utiliza browser-ul în loc de o aplicație pentru a accesa servicii precum Netflix sau Discord. Acest lucru va conține software-ul mult mai eficient și va reduce cantitatea de urmărire și invazii de confidențialitate pe care le pot efectua (în special în cazul în care cuplat cu utilizarea unui bun, axat pe confidențialitate [browser](/guides/most-important/browser)). De asemenea, vă încurajez să căutați și să scăpați în mod regulat de fișierele pe care nu le mai doriți sau de care aveți nevoie, cum ar fi fotografiile foștilor sau documentelor pe care le-ați descărcat o dată pentru a le putea imprima. Acest lucru ar putea fi potențial periculos dacă dispozitivul cade în mâini greșite.
+
+- Ține minte că software-ul medico-legale poate recupera încă de multe ori elemente "eliminate" astfel încât, dacă aveți ceva ce doriți plecat pentru totdeauna, asigurați-vă că pentru a efectua o ștergere disc, care este oferit de Bleachbit. **Nu face șervețele pe disc [Motoare de stat solide](https://www.wikihow.com/Check-if-a-Hard-Drive-Is-SSD-or-HDD-on-Windows) Asta le va scurta durata de viață.** În schimb, [criptare completă a discului](/guides/moderately-important/devices/) este cea mai bună apărare a dumneavoastră (aceasta înseamnă că va trebui să activați de fapt jos dispozitivul în loc de pur și simplu închiderea capacului sau oprirea monitorului atunci când ați terminat folosind-o).
+
+- Deși am recomandat unele scripturi terțe și instrumente pentru Windows pentru a ajuta la îmbunătățirea confidențialității și eliminarea programelor preinstalate (cum ar fi W10 Privacy, O&O Taci 10++, și altele), există alte oferte similare. Orice ați folosi, asigurați-vă că-l verificați cu atenție și asigurați-vă că este trusworthy. Multe scripturi de modificare și variații terțe părți ale Windows-ului pot include vulnerabilități de securitate de care nu aveți cunoștință, cum ar fi [AtlasOS](https://www.vice.com/en/article/m7bv4b/windows-for-gamers-rolls-dice-with-your-security-atlasos), care pretinde a îmbunătăți performanța Windows pentru jucători, dar face acest lucru cu costul de numeroase caracteristici de securitate.

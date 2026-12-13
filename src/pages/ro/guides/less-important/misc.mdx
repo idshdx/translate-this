@@ -1,0 +1,126 @@
+---
+layout: "@layouts/guides.astro"
+title: "Obiceiuri online diverse"
+topic: "Obiceiuri online diverse"
+weight: 4
+draft: false
+---
+
+import Criterias from "@components/charts/Criterias.astro";
+import chart1Data from "@assets/data/pages/ro/guides/less-important/SearchEngines.json";
+import chart2Data from "@assets/data/pages/ro/guides/less-important/SocialMedia.json";
+import chart3Data from "@assets/data/pages/ro/guides/less-important/AI.json";
+import chart4Data from "@assets/data/pages/ro/guides/less-important/FrontEnds.json";
+
+# Obiceiuri online diverse
+
+Această secțiune este o colecție de sfaturi generale și diverse sfaturi care nu au sens pe nici o altă pagină.
+
+### Cuprins
+
+- [Actualizări automate](#automatic-updates)
+- [Legături phishing și click](#phishing--clicking-links)
+- [Schimbul de informații](#sharing-information)
+- [Media socială](#social-media)
+  - [Finaluri frontale](#front-ends)
+  - [Fediversul](#the-fediverse)
+- [Motoare de căutare](#search-engines)
+- [AI](#ai)
+- [Igienă de cont](#account-hygiene)
+- [Unelte de rotire](#vetting-tools)
+
+## Actualizări automate
+
+Activează actualizări automate pentru toate dispozitivele și magazinele de aplicații. În trecut, acest lucru a fost nepopular deoarece actualizările au fost cunoscute pentru a sparge frecvent lucruri. În prezent, majoritatea aplicațiilor și actualizărilor sunt puternic testate înainte de a fi împinse la mase. Asta nu înseamnă că nu mai există probleme ocazionale, dar sunt rare și de obicei reparate rapid. Pentru marea majoritate a oamenilor, actualizările automate vor oferi actualizări critice de securitate într-un mod oportun și convenabil, iar beneficiile vor depăși riscurile sau mici rupturi ocazionale. (Poate că singura excepție ar fi pentru eliberări majore - de exemplu, merge de la Android 15 la 16. S-ar putea să doriți să așteptați o săptămână sau două sau așteptați pentru prima "X.01" pentru primele câteva versiuni de fixare bug să iasă înainte de actualizarea în aceste cazuri.)
+
+## Legături phishing și click
+
+**[Phishing](https://en.wikipedia.org/wiki/Phishing) a fost și rămâne una dintre modalitățile de acces neautorizat la un anumit dispozitiv, cont sau rețea.** Phishing apare atunci când un atacator încearcă să păcălească o persoană fie în predarea acreditărilor lor, fie pentru a descărca un program rău intenționat (numit "malware"), care permite unui atacator să acceseze datele de pe acel dispozitiv sau rețeaua la care dispozitivul este conectat (cum ar fi alte calculatoare sau dispozitive "inteligente").
+
+O formă comună de phishing este prin e-mail, cum ar fi un e-mail care pare să vină de la banca dumneavoastră cerându-vă să confirmați detaliile contului. Link-ul poate merge în schimb la un site fals care arată exact ca site-ul băncii, dar atunci când încercați să vă conectați într-o copie a numelui de utilizator și parola va fi trimis la atacatori. Un alt exemplu comun este că e-mail-ul poate conține un atașament - de exemplu, "aici e chitanța pentru un iPad Pro" - dar când deschizi atașamentul de fapt descarcă malware.
+
+Phishing ar putea veni, de asemenea, sub formă de anunțuri malițioase, false (numite "malvertising") care a devenit atât de răspândită încât chiar și FBI-ul acum [recomandă](https://techcrunch.com/2022/12/22/fbi-ad-blocker/) că utilizați un ad-blocante. Acesta este motivul [blocante ad](/guides/most-important/browser/#extensions) sunt atât de importante. Malvertizarea apare cel mai adesea pe motoarele de căutare - în special motoarele de căutare care nu fac evident care link-uri sunt anunțuri și care sunt rezultate de căutare legitime. Reclame rele vor încerca să [mascaradă](https://www.darkreading.com/threat-intelligence/convincing-malicious-google-ads-password-managers) ca un produs real pe care îl puteți căuta - cum ar fi [administrator parole](/guides/most-important/passwords/) - dar în secret duce la un site fals care oferă o versiune malware malware malware rău intenționată, compromisă a spus.
+
+O altă tehnică comună de phishing este atunci când un atacator vă contactează - de obicei prin telefon - care pretinde a fi într-o poziție de autoritate sau expertiză și vă cere informații sensibile despre tine (de exemplu, un apel telefonic de la cineva care pretinde a fi un agent IRS care are nevoie pentru a verifica informațiile dumneavoastră în scopuri fiscale sau tipul IT care are nevoie să se teleporteze în dispozitivul de lucru pentru un anumit motiv).
+
+**Cel mai bun mod de a evita phishing este de a fi prea precaut.** Dacă ceva nu pare în caracter, contactați persoana pe un alt canal și întrebați despre el. De exemplu, dacă banca dumneavoastră trimite un e-mail care necesită confirmarea a ceva, ignorați e-mail și du-te direct la site-ul lor. Dacă este legitim, va apărea același avertisment atunci când vă conectați sau așteptați în mesajele dumneavoastră. Dacă nu sunteți încă sigur, contactați echipa lor de sprijin și întrebați. În cazul unui apel telefonic, închideți și sunați înapoi prin numărul oficial de telefon principal și luați legătura cu persoana care v-a sunat.
+
+## Schimbul de informații
+
+**Gândiți - vă cu atenție ce informații împărtășiți și ce dezvăluie ea.** În primele zile ale social media, era obișnuit ca oamenii să împărtășească public că pleacă în vacanță pentru o săptămână, astfel încât infractorii din zonă să găsească casa și [Jefuiește-l.](https://www.zdnet.com/article/infographic-80-of-robbers-check-twitter-facebook-google-street-view/) cât au fost plecați. Această crimă exactă poate trăi sau nu, dar principiul încă există. O femeie avea un hărțuitor. [Găsește-o.](https://www.bbc.com/news/world-asia-50000234) Pentru că ea a luat un selfie în cazul în care semnul strada a fost vizibil. Nu spun să nu împărtășesc nimic online, pur și simplu pentru a fi atent la ce informații sunt vizibile în fotografie, cum ar fi un logo al companiei pe tricou sau informații financiare în captura de ecran.
+
+În plus, aceasta se extinde în spații non-publice de internet. De exemplu, data viitoare când vă înscrieți pentru un site sau plătiți pentru ceva online, încercați să nu trimiteți nicio informație. Probabil va relaod pagina și marca câmpurile obligatorii, dar s-ar putea fi surprins ce informații este opțional. **Ar trebui să vedeți fiecare site ca o încălcare a datelor așteaptă să se întâmple,** și orice nu este o parolă sau un număr de card nu este probabil criptat (și uneori [chiar și cele care nu sunt](https://techcrunch.com/2024/09/27/meta-fined-101-5m-for-2019-breach-that-exposed-hundreds-of-millions-of-facebook-passwords/)), astfel încât informațiile mai puțin personale vă predați mai bine. În cazul în care sunt necesare pentru a preda informații, dar site-ul sau serviciul solicitant nu are nevoie de ea, ia în considerare utilizarea [dezinformare](/guides/less-important/disinformation).
+
+## Media socială
+
+Recomand trei abordări ale social media. Primul este minimalismul, folosind cât mai puține platforme cu care vă simțiți confortabil. Dacă simți nevoia de social media, îți sugerez să explorezi [Fedivers](#the-fediverse) - o colecție de servicii sociale descentralizate, interopabile, care respectă intimitatea. În cele din urmă, dacă trebuie să se refere la mass-media de masă, dar nu trebuie să posteze, vă recomandăm să utilizați un [capătul din față](#front-ends).
+
+În timp ce descurajez serviciile mass-media de masă din mai multe motive, înțeleg că uneori nu aveți de ales în utilizarea acestora și un front-end nu poate fi întotdeauna fezabil. Recomandarea mea în aceste cazuri ar fi să nu folosiți aplicațiile, să postați cât mai puțin posibil și să vă faceți profilul cât mai privat posibil.
+
+Fie că rămâneți cu media socială de masă sau utilizați o alternativă axată pe confidențialitate, **Te descurajez să folosești același nume de utilizator sau să te ocupi de toate conturile tale de social media** Doar dacă nu construiești un brand profesionist. Vă sugerez să utilizați managerul de parole pentru a genera o două sau trei fraze de cuvânt aleatoare și apoi utilizați ca mâner. ([Bitwarden](/guides/most-important/passwords/) oferă de asemenea gratuit [generator nume utilizator](https://bitwarden.com/username-generator/).) De asemenea, asigurați-vă că pentru a utiliza un unic [e-mail alias](/guides/moderately-important/email-aliasing) pentru fiecare cont. Se repetă după cum este necesar pentru fiecare site și cont. Dacă cineva decide să te cibertalk, acest lucru poate face mai greu pentru ei pentru a găsi toate conturile. Acest lucru protejează, de asemenea, împotriva [umplutură credibilă](https://owasp.org/www-community/attacks/Credential_stuffing).
+
+### Finaluri frontale
+
+Dacă sunteți strict un "lurker," - cineva căruia îi place să vizualizeze conținut, dar nu comentarii - există un număr de front-end-uri disponibile pentru diferite platforme de social media de masă care vă permit să vizualizați conținutul în timp ce reduce sau elimină numărul de trackere pe un site web, la fel ca un proxy.
+
+<Criterias data={chart4Data} />
+
+Există o extensie numită [LibRedirect](https://github.com/libredirect/LibRedirect) pe care le puteți utiliza pentru a redirecționa automat orice link-uri pe care le faceți clic pe partea din față a alegerii. (Rețineți că, odată cu creșterea AI, multe companii necesită acum un login sau "rata-limitare" numărul de posturi pe care le puteți vedea fără un cont într-un efort de a combate răzuirea conținutului. Acest lucru poate afecta front-ends și le face nesigure în unele cazuri.)
+
+### Fediversul
+
+Dacă simți nevoia să ai social media, încearcă să verifici așa-numitul "fedivers," care recent a ajuns la o atenție mai mare cu creșterea lui Mastodont ca alternativă X. Fediversul este o alergare voluntară, sistem de socializare descentralizat, care tinde să respecte mai mult intimitatea. Imaginați-vă dacă ați avea un cont Instagram dar a vrut să urmeze pe cineva pe YouTube sau X. În media socială principală, trebuie să vă înscrieți pentru una dintre aceste platforme. Pe Fediverse, totuși, le puteți urmări din contul dvs. unul fără a semna pe o a doua platformă și tot conținutul lor va fi livrat la tine ca normal. Mai jos sunt unele dintre cele mai populare platforme Federated și unele servere recomandate. Vă rugăm să rețineți că aceasta nu este o listă cuprinzătoare. Puteți obține mai multe informații despre diferitele platforme și situații care alcătuiesc Fediverse [Aici.](https://fediverse.party/).
+
+_Listat în ordine alfabetică, nu în ordinea recomandării_
+
+<Criterias data={chart2Data} />
+
+_Note:_
+
+- _Ghost, WordPress, și WriteFreely sunt toate diferite platforme de blogging cu caracteristici unice, cazuri de utilizare, și usabilitate. Cu toate acestea, toate pot fi hrănite, fie nativ, în beta, sau prin plug-in-uri suplimentare. Asigurați-vă că pentru a explora fiecare pentru a vedea care este potrivit pentru nevoile dumneavoastră._
+- _Matrix nu face parte din "Fedivers," nu comunică direct cu celelalte platforme enumerate pe această hartă. Cu toate acestea, o recomand în continuare ca o platformă alternativă de social media, deoarece este mult mai respectabilă decât serviciile precum Discord și Slack._
+
+## Motoare de căutare
+
+Google urmărește toate căutările și le înregistrează, și toate acestea sunt adăugate la un profil de tine pentru a crea o imagine mai completă de tine ca persoană. Nu există soluții perfecte în acest spațiu, dar există multe opțiuni. Cele mai multe motoare de căutare cu respectarea vieții private sunt de fapt motoare "metasearch," ceea ce înseamnă că acestea nu trage de fapt propriile lor rezultate, dar proxy mai degrabă rezultatele altor motoare de căutare, cum ar fi Google, Bing, sau Yandex. Acest lucru poate prezenta probleme în cazul în care motorul aceste servicii trage de la decide să [cenzor](https://www.theguardian.com/technology/2021/jun/04/microsoft-bing-tiananmen-tank-man-results) Conținut. Mai jos am listat unele dintre opțiunile de acolo împreună cu ceea ce deservesc rezultatele. Din nou, nu există soluții perfecte aici. Fiecare serviciu are dezavantaje sau controverse. Vă rugăm să faceți cercetări și selectați cel care se potrivește cel mai bine [model de amenințare](/guides/prologue/threat-model) și priorități.
+
+Entuziaști de confidențialitate veterani poate observa că două dintre cele mai populare enggings metasearch, DuckDuckGo și Startpage, nu sunt enumerate pe acest site. Ambele motoare de căutare mi-au pierdut încrederea în mod spectaculos și nu le pot recomanda cu conștiința curată publicului meu. DuckDuckGo mi-a pierdut încrederea când au fost prinși în flagrant [permite listarea trackerelor Microsoft](https://www.bleepingcomputer.com/news/security/duckduckgo-browser-allows-microsoft-trackers-due-to-search-agreement/) în browser-ul lor, fără a dezvălui utilizatorilor lor. Apoi au încercat să minimalizeze incidentul. Acest incident mă face foarte suspicios în legătură cu ce altceva ar putea ascunde că noi pur și simplu nu i-am prins încă și, prin urmare, nu au deținut până la.
+
+Startpage pierdut încrederea mea după ce a anunțat au intrat într-un parteneriat cu [Sistem 1](https://restoreprivacy.com/startpage-system1-privacy-one-group/), o companie de publicitate, și oferind absolut nici o explicație în jurul naturii acestei relații, cum au promis să continue să asigure confidențialitatea utilizatorilor, sau orice altceva. Atunci când comunitatea de confidențialitate a cerut în mod rezonabil mai multe informații în jurul acestui parteneriat, Startpage a fost tăcut, ignorând toate întrebările sau oferind răspunsuri de PR conservate. Întregul incident a fost manipulat prost atunci când ar fi trebuit să fie evident că s-ar fi confruntat cu astfel de întrebări. Această neîncredere a fost exacerbată doar pentru mine personal când au fost intervievați. [Out Podcast](https://optoutpod.com/episodes/s2e08-startpage/) în cazul în care reprezentantul a făcut referire la faptul că CEO-ul lor a avut un "acord special" cu Google, care le-a permis să opereze, dar nu a reușit să ofere mai multă înțelegere asupra naturii acordului respectiv. Lipsa extremă de transparență a Startpage nu a reușit să inspire orice fel de încredere în mine și nu le recomand.
+
+Înainte ca cititorii să mă contacteze în legătură cu aceste ultime două paragrafe, vă încurajez să vă referiți la noi [Despre](/about#disclaimers) pagina și amintiți-vă că sunteți binevenit să utilizați orice doriți, eu sunt doar oferind sugestiile mele.
+
+_Listat în ordine alfabetică, nu în ordinea recomandării_
+
+<Criterias data={chart1Data} />
+
+## AI
+
+Ascensiunea modelelor de limbi mari (LLM) a fost revoluționară, dar nu este lipsită de preocupări semnificative. Printre ei se numără lucruri asemănătoare [încălcarea drepturilor de autor](https://arstechnica.com/features/2025/06/study-metas-llama-3-1-can-recall-42-percent-of-the-first-harry-potter-book/), [compensații](https://www.wired.com/story/ai-needs-data-you-should-get-paid/) pentru datele privind formarea profesională și [impactul asupra mediului](https://arstechnica.com/ai/2025/07/mistrals-new-environmental-audit-shows-how-much-ai-is-hurting-the-planet/). Aceste preocupări nu intră în domeniul de aplicare al acestui site web și, prin urmare, nu le voi discuta, dar îi încurajez pe cititori să citească pe aceste teme și să facă alegeri educate.
+
+Din perspectiva intimității, ofertele principale precum ChatGPT și Claude sunt un [Coșmar](https://medium.com/@NiceMachine/how-safe-is-your-data-chatgpt-bard-and-claude-c535312bb8c8). Din fericire, există un număr semnificativ de oferte care au apărut în ultimele luni pentru a ajuta utilizatorii să profite de LLM într-un mod mai intim-friendly.
+
+Vă rugăm să rețineți că nu sunt încurajarea utilizării AI. Dacă nu crezi că ai nevoie de un instrument AI, nu ezita să-l folosească. Cu toate acestea, dacă aveți nevoie de un LLM - sau sunteți pur și simplu curios să experimentați și să vedeți dacă AI vă poate ajuta - aș recomanda explorarea acestor instrumente mai întâi.
+
+_Listat în ordine alfabetică, nu în ordinea recomandării_
+
+<Criterias data={chart3Data} />
+
+## Igienă de cont
+
+Șterge toate conturile neutilizate. Aceasta include conturi de social media vechi, conturi de bibliotecă, conturi de lucru, servicii pe care le-ați semnat pentru o dată și nu a mai folosit din nou, etc. Puteți găsi site-urile web [Doar Delete Me](https://justdeleteme.xyz/) și [Șterge contul](https://www.justdeleteaccount.com/) util ca multe site-uri face dificil de a șterge contul. Multi experti in confidentialitate recomanda solicitarea datelor dumneavoastra din serviciu inainte de a va sterge contul.
+
+Dacă nu puteți șterge un cont pentru orice motiv, asigurați-vă că pentru a stabili un [parolă securizată](/guides/most-important/passwords) și țineți-l undeva în siguranță (cum ar fi un dosar dedicat în managerul parolei). Încercați să eliminați orice date pe care le puteți de pe site sau să modificați orice date pe care nu le puteți lăsa goale. Puteți solicita ștergerea la o dată viitoare, pe măsură ce legile și politicile se schimbă, dar cel puțin puteți reduce șansele ca datele să fie abuzate până atunci.
+
+Există două excepții la această sugestie de minimalism:
+
+- În primul rând, țineți la conturile de e-mail vechi, deoarece este posibil să fi uitat ceva important care va necesita acces la ea o zi.
+
+- În al doilea rând,"[plantează steagul](https://krebsonsecurity.com/2020/08/why-where-you-should-you-plant-your-flag/)" cu privire la servicii importante, cum ar fi serviciile care sunt adesea abuzate de fraudă sau de orice platformă în care vă temeți că ați putea fi imitați într - un mod care ar putea aduce prejudicii grave sănătății, finanțelor sau reputației dumneavoastră. Vă recomandăm - cel puțin - [Administrația securității sociale](https://www.ssa.gov/myaccount/), [IRS](https://www.irs.gov/payments/your-online-account), companii de utilități pe care le utilizați (inclusiv <dfn title="Furnizor de servicii de internet">ISP</dfn> &Transportor de telefoane mobile și orice bănci sau societăți de investiții pe care le utilizați. Ai putea face, de asemenea, șomaj, orice portal de asistență medicală.
+
+## Unelte de rotire
+
+Există o serie de servicii pe care le puteți utiliza pentru aplicații veteran și site-uri pentru a verifica pentru orice potențiale probleme de confidențialitate. Rețineți că aceste instrumente nu sunt cuprinzătoare, dar ele pot fi de ajutor puncte de pornire.
+
+- [Exodul de confidențialitate](https://reports.exodus-privacy.eu.org/en/): Verificați aplicațiile Android pentru trackere cunoscute
+- [Blacklight from The Markup](https://themarkup.org/blacklight): Verificați site-urile web pentru trackere cunoscute

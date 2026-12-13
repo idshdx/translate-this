@@ -1,0 +1,90 @@
+{
+  "criterias": [
+    "Similar cu",
+    "Recomandate"
+  ],
+  "tools": {
+    "friendica": {
+      "name": "Friendica",
+      "logo": "/images/logos/friendica.png",
+      "link": "https://friendi.ca/",
+      "values": {
+        "Platform": "Friendica",
+        "Similar cu": "Facebook",
+        "Recomandate": "[Niciun Tribunal specific](https://dir.friendica.social/servers)"
+      }
+    },
+    "funkwhale": {
+      "name": "Funkwhale",
+      "logo": "/images/logos/funkwhale.png",
+      "link": "https://funkwhale.audio/",
+      "values": {
+        "Similar cu": "Cloud sonor, Spotify, Apple Music etc",
+        "Recomandate": "[Niciun Tribunal specific](https://www.funkwhale.audio/join/)"
+      }
+    },
+    "lemmy": {
+      "name": "Lemmy",
+      "logo": "/images/logos/lemmy.png",
+      "link": "https://join-lemmy.org/",
+      "values": {
+        "Similar cu": "Reddit",
+        "Recomandate": "[Niciun caz specific](https://join-lemmy.org/)"
+      }
+    },
+    "loops": {
+      "name": "Loops",
+      "logo": "/images/logos/loops.png",
+      "link": "https://loops.video/",
+      "values": {
+        "Similar cu": "TikTok",
+        "Recomandate": "[Niciun Tribunal specific](https://loops.video)"
+      }
+    },
+    "mastodon": {
+      "name": "Mastodon",
+      "logo": "/images/logos/mastodon.png",
+      "link": "https://joinmastodon.org/",
+      "values": {
+        "Similar cu": "Twitter, Threads, Bluesky",
+        "Recomandate": "[Mastodont. The NewOil.org](https://mastodon.thenewoil.org/home) de la noul ulei"
+      }
+    },
+    "peertube": {
+      "name": "PeerTube",
+      "logo": "/images/logos/peertube.png",
+      "link": "https://joinpeertube.org/en",
+      "values": {
+        "Similar cu": "YouTube, Vimeo",
+        "Recomandate": "[Apertatube](https://apertatube.net/) de la noul ulei"
+      }
+    },
+    "pixelfed": {
+      "name": "PixelFed",
+      "logo": "/images/logos/pixelfed.png",
+      "link": "https://pixelfed.org/",
+      "values": {
+        "Similar cu": "Instagram",
+        "Recomandate": "[Niciun Tribunal specific](https://pixelfed.org/servers)"
+      }
+    },
+    "blogging": {
+      "name": "Ghost, WordPress, WriteFreely",
+      "logo": "/images/logos/blogging.png",
+      "link": "#",
+      "values": {
+        "Similar cu": "Tumblr, Substack, Wordpress",
+        "Recomandate": "[Ghost.org](https://ghost.org/), [Niciun Tribunal specific](https://wordpress.org/), [Scrie. Ca](https://write.as/) (Respectiv)"
+      }
+    },
+    "matrix": {
+      "name": "Matrix",
+      "logo": "/images/logos/matrix.png",
+      "link": "https://matrix.org/",
+      "values": {
+        "Similar cu": "Discord, Slack",
+        "Recomandate": "[Niciun Tribunal specific](https://servers.joinmatrix.org/)"
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Cybersecurity: Multifactor Autentification\""
+topic: "Autentificare multifactor"
+weight: 4
+draft: false
+---
+
+import ProsAndCons from "@components/charts/ProsAndCons.astro";
+import data from "@assets/data/pages/ro/guides/most-important/Mfa.json";
+
+# Autentificare multifactor
+
+## Ce este Autentificare Multifactor?
+
+Autentificare multifactor (MFA) este atunci când un serviciu requires metode suplimentare pentru a vă autentifica în timpul logării în afară de pur și simplu numele de utilizator și parola. Acest lucru ar putea lua forma unui mesaj text, a unui cod generat de o aplicație (numită uneori cu numele său tehnic "TOTP," sau "Timed One-Time Password"), o notificare de împingere, un dispozitiv hardware sau chiar autentificare biometrică.
+
+**Există mai multe tipuri de MAE**, dar acest site se adresează celor două cele mai frecvente: ceva ce știi și ceva ce ai. **Ceva ce știi** este numele de utilizator și parola, în timp ce **Ceva ce ai** este de obicei codul de șase cifre pe care îl aveți pe dispozitiv sau un [jeton de securitate](#honorable-mention-security-tokens).
+
+Atunci când sunt necesare doar două forme de autentificare, se consideră _autentificarea a doi factori_ (adesea prescurtat ca 2FA). Atunci când sunt necesare mai mult de două forme de autentificare, este _autentificare multifactor_, sau MAE. Prin urmare, toate 2FA este MFA, dar nu tot MFA este 2FA.
+
+## De ce am nevoie de autentificare multifactor?
+
+Potrivit [Microsoft](https://www.microsoft.com/security/blog/2019/08/20/one-simple-action-you-can-take-to-prevent-99-9-percent-of-account-attacks/), Această tehnică poate opri până la 99,9% din accesul neautorizat la cont. Cu MAE activate, chiar dacă un atacator devine numele de utilizator și parola ei ar fi încă în imposibilitatea de a se conecta fără al doilea factor. Din păcate, chiar și astăzi, unele companii încă mai fac erori de securitate cibernetică, cum ar fi stocarea parolelor în [text simplu](https://www.bleepingcomputer.com/news/security/misconfigured-firebase-instances-leaked-19-million-plaintext-passwords/) sau utilizarea [algoritmi depășiti](https://www.vice.com/en/article/one-of-the-largest-hacks-yet-exposes-data-on-hundreds-of-thousands-of-kids/) pentru a vă proteja parolele. Prin urmare, este crucial să avem un [a doua linie de apărare](/guides/prologue/threat-model#additional-strategies) pentru a vă proteja conturile.
+
+## Ce ar trebui să caut într - o soluție de autentificare multifactor?
+
+Atunci când se alege o soluție MAE, **Asigurați-vă că pentru a alege ceva ce va utiliza în mod constant.** De exemplu, dacă aveți nevoie de capacitatea de a vă conecta în cont de la orice calculator la orice moment dat, o cheie hardware nu poate fi convenabil pentru tine.
+
+Ar trebui să evite SMS 2FA ori de câte ori este posibil, deoarece este [relativ ușor](https://us.norton.com/blog/mobile/sim-swap-fraud) pentru ca un atacator să-ți fure numărul de telefon și să primească mesajul 2FA. Utilizați SMS dacă nimic altceva nu este disponibil, dar utilizați ceva mai bun dacă aveți opțiunea.
+
+Notificările de împingere au devenit, de asemenea, un risc de atac cunoscut sub numele de "[oboseală MAE](https://portswigger.net/daily-swig/mfa-fatigue-attacks-users-tricked-into-allowing-device-access-due-to-overload-of-push-notifications)" în care atacatorul va spam utilizatorul cu cereri până când utilizatorul acceptă fie login-ul pentru a face cererile opri, sau acceptă accidental unul.
+
+Ordinea metodelor 2FA recomandate de la cele mai puternice la cele mai slabe sunt tastele hardware, TOTP, notificări de împingere, e-mail (în special dacă sunt securizate cu TOTP sau mai bine), și în cele din urmă SMS. TOTP va fi locul dulce pentru majoritatea oamenilor.
+
+_Listat în ordine alfabetică, nu în ordinea recomandării_
+
+<ProsAndCons data={data} headingLevel={4} />
+
+**[Click aici pentru a vedea criteriile mele pentru selectarea acestor servicii](/criteria#multifactor-authentication)**
+
+## Mențiune onorabilă: jetoane de securitate
+
+Pentru majoritatea oamenilor TOTP va oferi cel mai bun amestec de securitate și confort. Cu toate acestea, pentru cei care necesită protecție suplimentară există numeroase jetoane de securitate care oferă protecție maximă la costuri și eforturi foarte puțin suplimentare. Jetoanele de securitate (uneori numite "chei de securitate") sunt dispozitive fizice care se conectează la computer prin intermediul USB. Dacă un cont este configurat să utilizeze un jeton de securitate, dispozitivul trebuie conectat mai degrabă decât să introducă un cod. Ele sunt aproape perfect de securitate suplimentară pentru că nu pot fi deturnate de la distanță sau phished modul în care alte chei pot, dar sunt susceptibile la pierderi și daune în moduri în care alte chei nu sunt. Unele dintre jetoanele de securitate mai frecvent recomandate includ [Doar Key](https://onlykey.io/) și [Yubikey](https://www.yubico.com/). Mai puțin frecvente, dar [sursă disponibilă](/guides/prologue/open-source/) opțiunile includ [Nitrocheie](https://shop.nitrokey.com/shop?aff_ref=14) și [SoloKey](https://solokeys.com/).
+
+## Alte forme de autentificare
+
+După cum s-a menționat mai sus, există multe forme suplimentare de autentificare, inclusiv **_Ceva ce ești_** (identificarea biometrică a amprentelor digitale sau a irisului scanează) și **_undeva esti_** (un site care necesită adresa IP pentru a se potrivi cu zona de reședință sau de muncă, de exemplu). Personal, nu recomand utilizarea acestora atunci când există alte opțiuni din diferite motive.
+
+Factori ca **_undeva esti_** poate fi extrem de intimitate-invaziv și poate contracara alte strategii de confidențialitate vă recomandăm, cum ar fi utilizarea unei [VPN](/guides/less-important/vpns).
+
+**_Ceva ce ești_** este considerată pe scară largă sigură deoarece resursele necesare pentru a ascunde identitatea biometrică a unei persoane sunt de obicei intense și rezervate doar pentru amenințări la nivel înalt. Cu toate acestea, merită remarcat faptul că din punct de vedere istoric aceste tipuri de lucruri devin mai puțin dificile în timp și dacă informațiile biometrice devine [scurgeri](/guides/prologue/data-breaches) atunci nu le poți schimba la fel cum poți schimba o parolă sau 2FA seminte.
+
+Așa cum am spus mai înainte, cel mai important lucru este că veți găsi o soluție 2FA pe care le va utiliza în mod constant, așa că dacă acestea sunt singurele soluții care funcționează pentru tine, atunci le-ar recomanda, cu toate acestea aș încuraja să rămâneți la **_Ceva ce ai_** ori de câte ori este posibil. (Este cel mai susținut oricum.)
+
+## Începem
+
+MFA poate fi activat de obicei sub setarile "Securitate" ale contului dvs., desi poate fi uneori sub un set similar, dar diferit, cum ar fi "Login" sau "Account." De asemenea, uneori merge cu alte nume, cum ar fi "doi pași de conectare" sau "Autenticator App." Unele site-uri vor lista în mod explicit Google Autentificator, dar orice aplicație cu doi factori menționată aici va funcționa.
+
+**Vă sugerez să vă opriți imediat și să activați MAE pentru conturile cele mai critice** cum ar fi banca, e-mail, și alte conturi nu vă puteți permite să trăiască fără.
+
+Pentru restul conturilor dumneavoastră, vă recomandăm să activați MFA "în timp ce mergeți," sau să îl activați în fiecare cont data viitoare când vă conectați sau utilizați. De exemplu, data viitoare când vă conectați în eBay, activați MFA. Apoi, data viitoare când vă conectați în discordie, activați MAE. În timp, fiecare cont va avea MFA activat acolo unde este disponibil.
+
+## Sfaturi și trucuri
+
+- Cele mai multe site-uri au o opțiune în timpul celui de-al doilea ecran de conectare pentru a "aminti acest dispozitiv timp de 30 de zile" sau ceva similar. Acest lucru vă va ține conectat fără a necesita codul MAE pentru cantitatea de timp indicată. Nu recomand acest lucru din cauza unei creșteri a malware-ului care poate fura dvs. [Module cookie de autentificare](https://eclypses.com/news/cyber-criminals-defeating-2fa-security/), permițând un atacator să ocolească procesul de conectare în întregime. Autentificarea de fiecare dată nu vă va proteja complet împotriva acestui tip de atac, dar poate împiedica un atacator să fure fiecare cookie cont în loc de doar cele pe care le conectat în timp ce dispozitivul a fost infectat.
+
+- Când vă înscrieți pentru MAE, cele mai multe site-uri vă va emite coduri de rezervă. Asigurați-vă că pentru a scrie aceste undeva în condiții de siguranță în cazul în care pierdeți dispozitivul MAE. Vă recomandăm să le salvați în secțiunea note de dvs. [administrator parole](/guides/most-important/passwords), dar ai grijă că acest lucru nu creează un singur punct de eșec. Aveți grijă să luați măsuri de precauție suplimentare dacă faceți acest lucru.
+
+- Unii manageri de parole oferă capacitatea de a stoca tasta MFA pentru a face procesul de autentificare mai convenabil. Acest lucru poate fi de ajutor, dar la fel ca și cu salvarea codurilor de rezervă, Sunteți crearea unui singur punct de eșec. Asigurați-vă că luați măsuri de precauție suplimentare dacă aceasta este calea pe care decideți să o luați.
+
+- Dacă folosiți un jeton hardware, vă recomand să cumpărați două copii și să păstrați al doilea într-un loc sigur ca rezervă în cazul în care primul se sparge. La fel ca în cazul altor tipuri de backup-uri de date, asigurați-vă că-l păstrați actualizat în mod regulat.
+
+- [Director 2FA](https://2fa.directory/) este un site web util pentru a vedea dacă serviciile pe care le utilizați sau sunt în considerare utilizarea permite autentificarea doi-factor și ce fel.

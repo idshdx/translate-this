@@ -1,0 +1,80 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Privacy: Email Aliasing\""
+topic: "Email Aliasing"
+weight: 4
+draft: false
+---
+
+import ProsAndCons from "@components/charts/ProsAndCons.astro";
+import data from "@assets/data/pages/ro/guides/moderately-important/EmailAliasing.json";
+
+# Email Aliasing
+
+## Ce este Email Aliasing?
+
+Serviciile de e-mail aliasing vă permit să creați o adresă de e-mail unică, aleatorie, pentru fiecare situație în care aveți nevoie de o adresă de e-mail funcțională - să vă înscrieți pentru un site web, să vă abonați la un newsletter, etc - și să le transmiteți la inboxul dvs. adevărat.
+
+## De ce am nevoie de e-mail Aliasing?
+
+Luați în considerare următoarele: un cont online aleator al dumneavoastră este prins într-o încălcare a datelor. Când v-ați înregistrat pentru acest cont, v-ați înregistrat pe emailul principal, yourname@example.com. Există acum o varietate de moduri în care pot căuta această adresă de e-mail pentru a vedea unde altundeva aveți conturi, cum ar fi Twitter, Facebook, chiar conturi bancare.
+
+În plus, pot vedea de la adresa de e-mail ce furnizor utilizați și am deja o jumătate din login. Acum trebuie doar să ghicesc parola. **Dacă preiau e-mail-ul principal, pot prelua cu ușurință toate celelalte conturi prin opțiunea de resetare a parolei.**
+
+Desigur, chiar și fără a prelua contul primar, este destul de comun pentru oameni să reutilizeze același nume de utilizator (care, în multe cazuri, este adresa ta de e-mail, sau puteți utiliza adresa de e-mail în loc de un nume de utilizator la login) în mai multe conturi, așa că acum am deja jumătate din login pe multe site-uri (acest lucru este cunoscut sub numele de [umplutură credibilă](https://owasp.org/www-community/attacks/Credential_stuffing).)
+
+Un alt beneficiu periferic este capacitatea de a controla spam. Dacă una dintre adresele tale de e-mail este vândută sau încălcată (sau serviciul pe care l-ai dat doar e de rahat) și începi să primești spam, pur și simplu îl poți dezactiva și nu mai primești acel spam.
+
+În cele din urmă, dacă vreodată comutați furnizorii de e-mail, aceste servicii oferă o modalitate simplă de a schimba inbox-ul de e-mail destinatar fără a fi nevoie să se logheze la zeci (sau sute) de servicii și să schimbe adresa de e-mail.
+
+_Listat în ordine alfabetică, nu în ordinea recomandării_
+
+<ProsAndCons data={data} />
+
+## Mențiuni onorabile
+
+Următoarele servicii oferă, de asemenea, servicii de e-mail aliasing, dar mi se pare caracteristicile lor să fie mult inferior Addy.io, SimpleLogin, și MailX. Totuși, dacă veți constata că niciuna dintre recomandările mele primare nu vă ajută, puteți lua în considerare una dintre acestea.
+
+### AdGuard Mail
+
+<img
+  src="/images/logos/adguardmail.png"
+  alt="AdGuard Mail logo"
+  class="float-left mx-6 w-24"
+/>
+[AdGuard Mail](https://adguard-mail.com/) este o nouă ofertă de la serviciul ad-blocking AdGuard. AdGuard Mail este încă devreme în dezvoltare și nivelul liber este probabil lipsește o mulțime de caracteristici care ar face utilizabil în modul în care am recomanda utilizarea aliasing e-mail, dar planul complet este accesibil și noi caracteristici sunt adăugate în mod regulat.
+
+### E-mail curajos Alias
+
+<img
+  src="/images/logos/brave.png"
+  alt="Brave logo"
+  class="float-left mx-6 w-24"
+/>
+Curajos este cea mai recentă companie pentru a sari în spațiul de e-mail aliasing cu [Brave e-mail Aliases](https://support.brave.app/hc/en-us/articles/45530506862349-What-is-a-Brave-Email-Alias). Produsul este încă la începutul testului, ca un beta public. Este nevoie de utilizarea browser-ului curajos și a unui Cont curajos. În timp ce în eliberarea inițială, acestea oferă cinci pseudonime gratuite. Cu timpul, acestea intenționează să adauge un plan premium și un acces mobil. Puteți citi mai multe despre modul în care Brave încearcă să protejeze confidențialitatea conturilor și confidențialitatea în jurul pseudonimelor lor [Aici.](https://brave.com/privacy-updates/39-email-aliases/).
+
+### DuckDuckGo E-mail de protecție
+
+<img
+  src="/images/logos/ddg.png"
+  alt="DuckDuckGo logo"
+  class="float-left mx-6 w-24"
+/>
+[DuckDuckGo E-mail de protecție](https://duckduckgo.com/email/) este un serviciu gratuit care oferă pseudonime nelimitate, tracker remover, upgrade-uri HTTPS automate, și mai mult. Vă puteți înscrie și gestiona pseudonimele de la orice browser de pe orice sistem de operare (cu excepția celui mobil, unde va trebui să utilizați browserul lor), deși necesită utilizarea extensiei DuckDuckGo. Puteți răspunde la e-mailuri pe care le primiți, deși nu apare puteți începe un mesaj nou de la un alias. Ar trebui să fie. [notat](/guides/less-important/misc/#search-engines) că am pierdut aproape toată încrederea în DuckDuckGo, cel puțin ca un motor de căutare și un browser. În acest moment recomand cu prudență aliasarea lor prin e-mail și ștergerea datelor.
+
+### Firefox Relay
+
+<img
+  src="/images/logos/ffrelay.png"
+  alt="Firefox Relay logo"
+  class="float-left mx-6 w-24"
+/>
+[Firefox Relay](https://relay.firefox.com/) este un libermium servivce. Pe toate planurile se va benzi e-mail trackere, dar sunt limitate la cinci pseudonime pe planul gratuit. Pe planuri plătite, puteți răspunde la e-mailuri primite (deși nu puteți iniția o nouă conversație) și vi se dau pseudonime nelimitate. La nivelul Premium, Relay oferă, de asemenea, un număr de telefon pe care îl puteți utiliza care transmite la numărul de telefon existent, cu toate acestea Im a spus că puteți răspunde doar la ultimul mesaj pe care l-ați primit și, prin urmare, nu l-aș recomanda ca o [Voce-over-IP](/guides/less-important/voip/) service.
+
+## Noțiuni de bază + Sfaturi și trucuri
+
+- **Încurajez cu tărie utilizarea domeniilor de e-mail personalizate.** Acesta este cel mai puternic mod de a asigura controlul asupra adresei de e-mail, indiferent de ceea ce se întâmplă cu furnizorul sau contul cu ei. Un domeniu personalizat este incredibil de ieftin - de obicei oriunde de la 10-25 USD pe an în funcție de domeniu - și furnizorul de e-mail ar trebui să ofere instrucțiuni și asistență în modul în care să-l configurați pentru a fi utilizat cu adresa ta de e-mail. Dacă vreodată se întâmplă ceva cu contul sau furnizorul dvs., puteți pur și simplu indica domeniul la un nou furnizor de alegere și să continue să primească e-mailuri ca normal. Unii registratori de domenii recomandăm include [A găzdui 1984](https://www.1984hosting.com/), [NameCheap](https://www.namecheap.com/), și [OrangeWebsite](https://affiliate.orangewebsite.com/idevaffiliate.php?id=14853). Vă rugăm să rețineți că toate serviciile de e-mail aliasing recomandăm nevoie de un cont plătit pentru a utiliza un domeniu personalizat, iar unele dintre Mentiunile de onoare lipsesc în întregime această caracteristică.
+
+- Ca și celelalte instrumente pe care le-am sugerat pe acest site, vă încurajez să faceți schimbările unul câte unul. De fiecare dată când utilizați un site web, luați un moment pentru a schimba adresa de e-mail la o adresă de e-mail alias. Apoi te încurajez să folosești adresele tale de email care merg mai departe.
+
+- Cu unii dintre acești furnizori, puteți utiliza "Wildcard" (sau "creează pe zbor") adrese de e-mail. Acest lucru poate fi un instrument mare pentru atunci când sunteți prins cu garda jos cu o cerere pentru o adresă de e-mail și trebuie să vină cu unul pe loc. Doar alcătuiți o adresă de e-mail cu un domeniu în contul dvs. (custom sau altfel, atâta timp cât serviciul susține funcționalitatea) și va fi creat automat de îndată ce cineva vă trimite e-mailuri.

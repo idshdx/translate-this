@@ -1,0 +1,55 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Cybersecurity: The Internet of Things\""
+topic: "Internetul obiectelor (cunoscut și sub numele de dispozitive inteligente)"
+weight: 7
+draft: false
+---
+
+import Highlighting from "@components/common/Highlighting.astro";
+
+# Internetul obiectelor
+
+Dacă citești asta, s-ar putea să ai un dispozitiv inteligent în posesia ta. Poate e un televizor inteligent, termostat, sonerie sau difuzor. A fost odată ca niciodată, aș fi spus că ar trebui să eviți aceste dispozitive. Cu toate acestea, cred că ne îndreptăm într-o epocă în care acest sfat este învechit. Este din ce în ce mai greu să scapi de "Internet of Things," astfel încât această secțiune va oferi unele sfaturi generale privind confidențialitatea de bază și securitatea pentru dispozitivele IoT.
+
+## Evitarea
+
+Spunând asta, încă îi încurajez pe toți să transmită aceste dispozitive dacă poți. Nici unul dintre noi într-adevăr **necesități** oricare dintre "comfortul creatură" moderne pentru a supraviețui, și care include lucruri precum HVAC, mașini, sucuri și jocuri video - toate lucrurile pe care le folosesc cu bucurie. De aceea nu voi fi ipocritul bătrân care deplânge copii zilele astea și gadget-urile lor noi.
+
+<div class="flex justify-center">
+<img
+  src="/images/graphics/OldManClouds.png"
+  alt="Old Man Yells At Cloud meme"
+  class="mx-6 w-[500px]"
+/>
+</div>
+
+Totuși, este important să ne dăm seama că fiecare dintre aceste dispozitive pe care le aducem în viața noastră pun în pericol intimitatea și securitatea noastră. Televiziunea inteligentă pe care o cumperi nu numai că raportează invazive [informații privind rețeaua](https://www.theverge.com/2019/10/11/20908128/smart-tv-surveillence-data-collection-home-roku-amazon-fire-princeton-study), dar aceste dispozitive oferă, de asemenea, atacatori o cale în casa ta cu microfoanele și camerele lor. Crezi sau nu, un atacator ar putea folosi chiar [un bec](https://www.trendmicro.com/vinfo/in/security/news/cybercrime-and-digital-threats/researchers-use-smart-light-bulbs-to-infiltrate-networks) să acceseze toate celelalte dispozitive din rețea.
+
+Merită riscul? Chiar trebuie să știi al doilea un pachet ajunge la ușa ta? (Spun că ar trebui să utilizați un [Box](/guides/less-important/disinformation) oricum). Chiar ai nevoie de un frigider care să-ți spună că laptele a mers prost? Aceste răspunsuri variază de la o persoană la alta. Pot trăi bine fără televizor, deci un televizor inteligent este cu siguranță ceva ce nu am nevoie. Altcineva ar putea fi un bun de film și ar putea găsi o mulțime de valoare într-un televizor de înaltă calitate, care poate curge de la zeci de servicii cu ușurință. Nu există răspunsuri greșite aici, dar vă încurajez să vă întrebați mai întâi dacă valoarea unui dispozitiv inteligent vă aduce merită invadarea vieții private și riscul de securitate care vine odată cu el.
+
+## Dacă trebuie
+
+Dacă decideți că un dispozitiv inteligent este pentru voi există mai multe piese cheie de înțelepciune convențională, care va ajuta la creșterea dramatică a confidențialității și securității în timp ce utilizați dispozitivele menționate.
+
+<Highlighting>
+
+- Asigurați-vă că modificați toate parolele implicite și informațiile de autentificare. Cele mai multe dispozitive vin cu un nume de utilizator implicit și parolă care pot fi descoperite gratuit online prin căutarea manualului. Infractorii pot folosi aceste informații pentru a accesa privilegiile de administrator ale acestor dispozitive și abuza de dispozitiv sau accesa restul rețelei. (Acest lucru este valabil în special pentru [routere](/guides/quick-start/wifi-guide).)
+- Verificați fiecare setare de pe dispozitiv și asigurați-vă că ați dezactivat toate setările care partajează date și analize. (La televizor, în special, ai grijă "[Recunoașterea automată a conținutului](https://themarkup.org/privacy/2023/12/12/your-smart-tv-knows-what-youre-watching).")
+- Asigurați-vă că pentru a face cercetare și de a cumpăra dispozitive care se actualizează de către producător în mod regulat. Setați dispozitivele pentru a actualiza automat dacă opțiunea există. Dacă nu există o opțiune de actualizare automată, setați un memento pentru a verifica periodic actualizările și a le instala atunci când acestea devin disponibile.
+- Cumpara un router care suporta "VLANs," care sunt retele segmentate virtual. Punerea două dispozitive pe VLAN-uri separate face dispozitivele să acționeze și să gândească ca și cum ar fi în rețele complet separate. Dacă unul e compromis, celălalt e în siguranță. În mod ideal, veți dori să aveți toate dispozitivele IoT pe un VLAN, apoi toate dispozitivele principale (telefoane, laptopuri, etc) pe altul. Dispozitivele IO care necesită conectivitate la rețea (cum ar fi televizoarele inteligente) pot fi în continuare accesate la rețea.
+- Asigurați-vă că pentru a combina toate aceste sfaturi cu alte sfaturi pe acest site, astfel folosind un [e-mail alias](/guides/moderately-important/email-aliasing) să vă configurați conturile și să utilizați [parole puternice](/guides/most-important/passwords).
+
+</Highlighting>
+
+Recomand cu tărie utilizarea Mozilla "[\*Privacy Nu este inclusă](https://foundation.mozilla.org/en/privacynotincluded/)" ca punct de plecare pentru cercetarea diverselor dispozitive și oferte IoT populare. Personal, nu sunt de acord cu unele dintre concluziile lor, dar cel puțin va oferi un punct de plecare pentru unele produse să ignore și să ofere alternative la cercetare.
+
+## Vehicule
+
+Vehiculele moderne sunt o [coșmar de intimitate](https://foundation.mozilla.org/en/privacynotincluded/articles/its-official-cars-are-the-worst-product-category-we-have-ever-reviewed-for-privacy/). Ele colectează mult mai multe date decât este necesar, apoi le vând unei varietăți de cumpărători (inclusiv societăți de asigurări) și niciunul dintre ei nu este transparent în legătură cu aceste practici. Pentru a înrăutăți lucrurile, există foarte puțini proprietari care pot controla aceste date sau vânzarea lor.
+
+O sugestie comună este de a cumpăra mașini mai vechi care nu vin cu modemuri sau conectivitate. Acest lucru poate fi o soluție bună pentru oamenii care sunt înclinate mecanic, dar pentru restul dintre noi este deja obtinerea greu de a sursa chiar și piese simple, ieftine pentru astfel de mașini mai vechi și va primi doar mai greu și mai scump pe măsură ce timpul merge mai departe.
+
+În unele cazuri, poate fi capabil de a obține modemul eliminat de către dealer sau printr-un mecanic calificat, dar succesul cu acest lucru poate varia. Acest lucru poate, de asemenea, anula garanții sau au alte efecte knock-on.
+
+În acest moment, cea mai bună soluție disponibilă pentru persoana medie este să prezentați cereri de excludere voluntară producătorului vehiculului și să sperați că acesta va fi respectat. Cele mai bune două resurse pe care le cunosc pentru acest lucru sunt [Confidențialitate4Cars](https://privacy4cars.com/) și [Raportul de confidențialitate al vehiculului](https://vehicleprivacyreport.com/). Dacă aveți timp, aș scrie, de asemenea, politicienii dumneavoastră despre această situație și cer legi mai bune de confidențialitate care vor forța companiile să fie transparente și să ofere controale simple, semnificative de date.

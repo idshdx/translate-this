@@ -1,0 +1,45 @@
+---
+layout: "@layouts/default.astro"
+title: Sprijin
+draft: false
+center_content: true
+---
+
+import LinkGrid from "@components/common/LinkGrid.astro";
+
+import affiliateLinks from "@assets/data/pages/ro/support/Affiliate.json";
+import secondaryAffiliateLinks from "@assets/data/pages/ro/support/SecondaryAffiliate.json";
+import donations from "@assets/data/pages/ro/support/Donations.json";
+
+import translate from "@assets/data/pages/ro/links/Translate.json";
+import source from "@assets/data/pages/ro/links/Source.json";
+
+# Metode de sprijin
+
+**[A se vedea foaia de parcurs](/roadmap) pentru a afla unde va merge sprijinul tău.**
+
+## Donații
+
+<LinkGrid items={donations} />
+
+## Legături afiliate
+
+<LinkGrid items={affiliateLinks} />
+
+## Legături secundare de afiliere
+
+_Următorii sunt partenerii cu care am convenit să lucrăm pentru a ne sprijini activitatea. Motivul pentru care acești parteneri nu sunt enumerați pe site este declarat. Deși acești parteneri nu se califică pentru listarea completă, i-am verificat îndeaproape și credem că misiunea lor generală este în conformitate cu a noastră. Puteți vedea mai multe informații despre criteriile noastre pentru parteneriatele de marcă [Aici.](/sponsorships)._
+
+<LinkGrid items={secondaryAffiliateLinks} />
+
+## Traduceri
+
+Dacă vorbești o altă limbă, unul dintre cele mai mari moduri în care ne poți ajuta este să traduci Noul Ulei în limba ta și să ne ajuți să răspândim mesajul vieții private. Și e gratis!
+
+<LinkGrid items={translate} />
+
+## Cod sursă, sugestii și probleme
+
+Dacă vedeți ceva care ar putea fi îmbunătățit - de la o scriere la o sugestie depășită sau lipsă - vă rugăm să deschideți o problemă și să ajute la menținerea site-ul curent și util pentru alți cititori.
+
+<LinkGrid items={source} />

@@ -1,0 +1,137 @@
+{
+  "criterias": [
+    "Alternative",
+    "Motivul"
+  ],
+  "tools": {
+    "calendar": {
+      "name": "Calendar",
+      "values": {
+        "Alternative": [
+          "[Următorul nor](https://nextcloud.com/)",
+          "[Calendarul proton](https://proton.me/calendar)",
+          "[Calendar TutaComment](https://tuta.com/calendar/?t-src=the-new-oil)"
+        ],
+        "Motivul": [
+          "Calendarul dvs. conține toate planurile și locațiile: datele viitoare, schimburi la locul de muncă, evenimente la care intenționați să participați și multe altele. Utilizarea unui calendar criptat poate ajuta la protejarea acestor informații de la Google, Apple sau alte părți terțe."
+        ]
+      }
+    },
+    "e-mail": {
+      "name": "E-Mail",
+      "values": {
+        "Alternative": [
+          "[Furnizor de e-mail criptat de alegerea ta](/guides/moderately-important/email)"
+        ],
+        "Motivul": [
+          "Vă rugăm să vedeți [E-mail criptat](/guides/moderately-important/email) pagina pentru mai multe informații pe acest subiect."
+        ]
+      }
+    },
+    "firewall & content blocker(none included by default)": {
+      "name": "Firewall/Blocker",
+      "values": {
+        "Alternative": [
+          "[Adguard](https://adguard.com/)",
+          "[Blokada](https://blokada.org/) * (Nici o versiune gratuită pentru iOS) *",
+          "[NextDNS](https://nextdns.io/)",
+          "[RethinkDNS](https://rethinkdns.com/) (Numai Android)",
+          "[Închidere](https://lockdownprivacy.com/) (doar iOS)"
+        ],
+        "Motivul": [
+          "Firewall-urile telefonice opresc aplicațiile să contacteze serverele inutile, cum ar fi anunțurile și analizele.",
+          "**Notă:** Nu puteți utiliza un VPN și Firewall/Content Blocker în același timp. Vă recomandăm utilizarea unui VPN ca prima alegere în cazul în care se potrivește [model de amenințare](/guides/prologue/threat-model)."
+        ]
+      }
+    },
+    "text messenger": {
+      "name": "Messaging",
+      "values": {
+        "Alternative": [
+          "[Furnizor de mesagerie criptat de alegerea ta](/guides/moderately-important/messaging)"
+        ],
+        "Motivul": [
+          "Vă rugăm să vedeți \"[Mesaj criptat](/guides/moderately-important/messaging)\" pagina pentru mai multe informații despre acest subiect."
+        ]
+      }
+    },
+    "navigation": {
+      "name": "Navigation",
+      "values": {
+        "Alternative": [
+          "[CoMaps](https://www.comaps.app/)",
+          "[Hărți organice](https://organicmaps.app/)",
+          "[Osmand](https://osmand.net/)"
+        ],
+        "Motivul": [
+          "Google Maps, Apple Maps, și altele înregistra oriunde te duci și adăugați că istoricul locației la profilul dumneavoastră. Folosind un navigator alternativ nu va opri transportatorul de urmărire locația, dar poate ajuta la reducerea datelor specifice locației care este stocat pe tine și care le poate colecta."
+        ]
+      }
+    },
+    "notes": {
+      "name": "Notes",
+      "values": {
+        "Alternative": [
+          "[Criptee](https://crypt.ee/)",
+          "[Filen](https://filen.io/r/834a3bd235bca0caa53141f2ebc30438)",
+          "[Joplin](https://joplinapp.org/)",
+          "[Următorul nor](https://nextcloud.com/)",
+          "[Notenook](https://notesnook.com/)",
+          "[Note standard](https://standardnotes.com/)"
+        ],
+        "Motivul": [
+          "Google și Apple au acces în mod implicit la fișierele din cadrul aplicației de luare a notelor de stoc. Aceste servicii vă protejează notele în așa fel încât numai dvs. le puteți vedea în timp ce oferiți funcționalitate de sincronizare a norilor."
+        ]
+      }
+    },
+    "passwords": {
+      "name": "Password Manager",
+      "values": {
+        "Alternative": [
+          "[Managerul parolei ales de tine](/guides/most-important/passwords/)"
+        ],
+        "Motivul": [
+          "Apple Keychain și Google Manager de parole - deși probabil sigur - vă blocați în ecocystem lor și face mai greu pentru a comuta dispozitive în viitor dacă doriți vreodată sau trebuie să. În plus, nu sunt [sursă disponibilă](/guides/prologue/open-source/) și, prin urmare, poate fi dificil să știm exact ce se întâmplă în spatele scenei. Acești manageri de parole nu te vor bloca într-un singur dispozitiv."
+        ]
+      }
+    },
+    "photos": {
+      "name": "Photos",
+      "values": {
+        "Alternative": [
+          "[Criptee](https://crypt.ee/)",
+          "[Ente](https://ente.io/)",
+          "[Filen](https://filen.io/r/834a3bd235bca0caa53141f2ebc30438)",
+          "[Următorul nor](https://nextcloud.com/)",
+          "[Unitate Proton](https://go.getproton.me/aff_c?offer_id=43&aff_id=2187)"
+        ],
+        "Motivul": [
+          "Google, Apple și alte opțiuni de stocare foto necriptate pot vedea toate fotografiile. Aceste servicii oferă o modalitate de a stoca în condiții de siguranță, gestiona, și de a sprijini fotografiile între mai multe dispozitive sigure de la ochii curioși ai furnizorului."
+        ]
+      }
+    },
+    "web browser": {
+      "name": "Web Browser",
+      "values": {
+        "Alternative": [
+          "Android: [Curajos](https://play.google.com/store/apps/details?id=com.brave.browser&hl=en&gl=US) sau [Firefox](https://www.mozilla.org/en-US/firefox/) cu [originea uBlock](https://ublockorigin.com/)",
+          "iOS: [Curajos](https://apps.apple.com/us/app/brave-private-browser/id1052879175), [Firefox Focus](https://www.mozilla.org/en-US/firefox/browsers/mobile/focus/), sau [safari întărit](https://www.privacyguides.org/en/mobile-browsers/#safari)"
+        ],
+        "Motivul": [
+          "În timp ce aplicațiile au înlocuit mai ales browserul pe mobil, unele lucruri sunt încă făcute prin browser. În timp ce mai puțin revelatoare în comparație cu alte aplicații de telefon, utilizarea browser-ului încă dezvăluie o mulțime de date despre tine și ar trebui să fie minimizate."
+        ]
+      }
+    },
+    "miscellaneous": {
+      "name": "Miscellaneous",
+      "values": {
+        "Alternative": [
+          "Android & iOS: [iVerifică baza](https://iverify.io/products/basic) (detecție de malware, setări sugestii)"
+        ],
+        "Motivul": [
+          "Acestea sunt aplicații care pot ajuta la îmbunătățirea vieții private și a securității în diferite moduri. Ca întotdeauna, asigurați-vă că pentru a evalua modelul de amenințare și să ia în considerare dacă aveți nevoie de ele sau nu."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+---
+layout: "@layouts/default.astro"
+title: Despre
+draft: false
+---
+
+import TeamList from "@components/pages/about/TeamList.astro";
+import teamMembersList from "@assets/data/pages/ro/about/Team.json";
+
+# Despre acest site
+
+În timp ce există o mulțime de resurse uimitoare pentru confidențialitate și securitate acolo, multe dintre ele sunt orientate către oameni care sunt moderat "tech savvy" și înțeleg deja de ce contează confidențialitatea și / sau cum funcționează aceste lucruri. Acest site este destinat persoanelor care sunt noi la intimitate și/sau nu se consideră "tech savvy." Acest site este conceput pentru a trece peste elementele de bază ale diferitelor idei, subiecte, și concepte pentru a ajuta cititorii să se simtă educați și capabili de a lua decizii care sunt potrivite pentru ei fără a merge prea adânc până la punctul în care se simt copleșiți. De asemenea, acesta are ca scop să facă câteva recomandări pentru a-l porni pe cititor în fiecare domeniu.
+
+Pe [pagina finală](/links) cititorii vor găsi o serie de resurse pe care le recomandăm pentru a le ajuta să continue să învețe mai mult, precum și modalități de a contacta editorul și de a găsi alte lucrări de la The New Oil, cum ar fi bloguri, feed-uri de știri, și videoclipuri pe care lucrăm. 
+
+## Declarație de misiune
+
+- La **educare** cititori cu privire la motivul pentru care problema de confidențialitate și securitate, precum și diferitele instrumente și tehnici disponibile pentru a le ajuta să recupereze și să protejeze propria confidențialitate și securitate
+- La **împuternicire** cititorii să creadă că intimitatea și securitatea sunt realizabile pentru toată lumea și să facă tot posibilul pentru a revendica și proteja propria lor confidențialitate și securitate cât mai mult posibil
+- La **creștere** viața cititorilor cu instrumente care le vor îmbunătăți confidențialitatea și securitatea fără a avea un impact negativ asupra sănătății lor mentale sau emoționale sau asupra vieții profesionale sau sociale
+
+## Filozofie
+
+Există câteva idei fundamentale despre cum abordăm intimitatea la The New Oil:
+
+- **Intimitatea este pentru toată lumea.** Respingem atitudinea de a ține poarta și de a da vina pe victime că oamenii care nu-și iau în serios intimitatea merită orice ghinion care vine la ei. Confidențialitatea este un [drept al omului](https://www.un.org/en/about-us/universal-declaration-of-human-rights/#Article-12), Chiar dacă oamenii fac greșeli.
+- **Nu există nici un "un-size-fits-toate."** Deși există unele instrumente și servicii care sunt cele mai bune pentru majoritatea oamenilor, vor exista întotdeauna situații mai mari în care o altă alegere ar putea fi adecvată. Nu îi salutăm pe extremiști, pe paznicii porții și pe gânditorii albi și negri care își forțează modelul de amenințare, valorile și alegerile asupra altora.
+- **Fă cât de mult poți.** Încurajăm oamenii să meargă mai sus și mai departe - acolo unde este posibil și adecvat - pentru a le proteja confidențialitatea. Atâta timp cât nu provoacă un stres nejustificat și nu-ți afectează negativ viața, nu e nimic rău în a face mai mult decât minimul.
+- **Confidențialitatea este un [spectru](/about#the-privacy-spectrum) și o călătorie.** Nimeni nu este vreodată total privat sau sigur, și nici unul dintre noi va ajunge vreodată la sfârșitul călătoriei noastre. Instrumente sau tehnici de conservare a confidențialității care s-ar putea să nu fi fost o opțiune pentru tine înainte - indiferent de motiv - ar putea fi astăzi sau mâine. Autoîmbunătățirea se aplică în cazul vieții private.
+- **[Model de amenințare](/guides/prologue/threat-model/) are ultimul cuvânt.** Dacă abordați în mod corespunzător modelul amenințare, atunci puteți decide unde să "opriți." Dacă găsiți că o anumită unealtă sau tehnică cauzează mai mult rău decât bine (sau pur și simplu nu vă simțiți în stare să faceți mai mult), este în regulă să-l formați înapoi sau să-l numiți bun atâta timp cât sunteți încă protejat în mod adecvat în conformitate cu modelul de amenințare.
+
+## Format
+
+Site-ul este destul de Wordy. Asta e intenționat. Cititorii ar trebui să ia în considerare site-ul mai mult de un ebook în mod constant actualizat decât un site web tipic. Scopul nu este de a fi sclipitoare și de a atrage atenția (deși, evident, sper să o fac atrăgătoare vizual și nu dureroasă pentru a citi), ci mai degrabă de a oferi cititorilor o înțelegere puternică a bazelor vieții private a datelor și securității cibernetice. Prin urmare, în timp ce am încercat să fie succint, există doar atât de mult tundere pot face fără a pierde informații critice.
+
+În timp ce site-ul este mai mult de un ebook în spirit, fiecare pagină este conceput pentru a fi independent. Cititorii ar trebui să se simtă liberi să sară peste orice pagini dacă simt că au citit sau știu deja despre un anumit subiect sau dacă doresc doar să învețe despre un anumit subiect. Am încercat, de asemenea, să fiu meticulos în a face termeni sau cuvinte potențial necunoscute legătura înapoi la alte pagini - de exemplu, dacă vorbesc despre [manageri de parole](/guides/most-important/passwords) pe orice altă pagină, încerc să mă conectez la acea pagină astfel încât cititorii să poată obține cu ușurință mai multe informații dacă doresc și nu lipsesc niciun context critic.
+
+Orice abrevieri sau cuvinte și fraze care pot fi necunoscute unui cititor novice este subliniat și italizat. Puteți pluti peste aceste cuvinte cu mouse-ul și o definiție va apărea. <dfn title="Așa!">Încearcă acum această propoziție.</dfn> Lucrez să port această funcționalitate la telefoane. Dacă găsiți cuvinte care credeți că merită acest tratament, vă rog [Lasă-mă să știu](/links#source-code-suggestions--issues).
+
+## Dezavantajele
+
+### Spectrul de confidențialitate
+
+Confidențialitatea și securitatea nu sunt concepte binare, ci mai degrabă un spectru. De exemplu, se poate avea unele intimitate în timp ce ține un cont Facebook în cazul în care elimina aplicația de pe telefonul lor și numai pândesc fără a place vreodată sau posta conținut, dar nu la fel de mult ca în cazul în care au șters contul lor cu totul și a luat măsuri pentru a bloca trackere Meta în jurul valorii de web.
+
+Scopul acestui site nu este de a învăța cititorii să renunțe la grila și să trăiască într-o cabină în pădure cu nici un fel de riscuri. Mai degrabă, acest site își propune să ajute cititorii să învețe despre [supraveghere](/guides/prologue/surveillance) și de urmărire, cum funcționează, cum să opteze din ea, și cum să determine care este nivelul corect de confidențialitate și securitate este pentru propria lor situație unică. Nu totul se va aplica tuturor. Chiar și să ia unele dintre pașii care mută un cititor mai departe de-a lungul scalei este mai bine decât nimic. Niciun instrument nu este potrivit pentru situația fiecăruia, de aceea oferim mai multe recomandări și lăsăm cititorii să decidă ce este mai bine pentru ei.
+
+### Securitatea
+
+Nici un instrument de pe acest site este 100% privat sau sigur împotriva tuturor adversarilor. De exemplu, [Numere VoIP](/guides/less-important/voip/) nu va oferi un scop final [criptare](/guides/prologue/encryption/) și nu ar trebui să fie utilizate pentru comunicații sensibile. [model de amenințare](/guides/prologue/threat-model/) al acestui site web este de a ajuta oamenii de modele de amenințare "tipic" evita capitalismul de supraveghere în masă. Alternativele oferite pe acest site oferă mai multă intimitate decât omologii lor Big Tech, dar nimic nu este perfect și nu toate instrumentele sunt la fel de sigure. Dacă aveți un model de amenințare ridicată, vă rugăm să faceți cercetări suplimentare înainte de a lua decizii.
+
+### Domeniul de aplicare
+
+Acest site nu este conceput pentru a fi o resursă cuprinzătoare. Acest site este conceput pentru a fi ghidul începătorului. Sperăm că oamenii vor folosi acest site pentru a ajunge la viteza și pentru a trece la subiecte mai avansate pe măsură ce continuă să crească.
+
+### Aprobare
+
+Vă rugăm să rețineți că doar pentru că un produs sau serviciu nu este listat pe acest site nu face neapărat rău. Amintiți-vă că acest site nu este menit să fie cuprinzătoare. Serviciile și produsele pe care le enumerăm pe acest site sunt ceea ce credem că sunt unele dintre cele mai importante opțiuni pentru marea majoritate a cititorilor și pentru cazurile de utilizare. Dacă aveți o nevoie specifică că un alt produs sau serviciu umple - și ați cercetat în mod corespunzător și verificat serviciul - mai multă putere pentru tine. Dacă credeți că produsul sau serviciul merită să fie enumerate aici, vă rugăm să verificați [criterii](/criteria) și nu ezitați să [deschide o problemă](/links#source-code-suggestions--issues) dacă se califică.
+
+### Bună credință
+
+Am făcut acest site cu bună credință. Nu vom recomanda niciodată un produs sau serviciu pe acest site în care nu avem încredere. Avem [criterii](/criteria) în mod specific, astfel încât să putem avea cerințe obiective și nu doar sentimente intestinale sau "vibe." Toate serviciile enumerate aici trebuie să îndeplinească criteriile obiective.
+
+Nu pretindem că suntem experți în securitatea cibernetică, dar am investit mii de ore în aceste subiecte pe acest site. Petrecem mult timp citind cărți, articole, posturi de blog și mai mult din surse și experți credibili. Petrecem o mulțime de timp ascultând interviuri și podcast-uri, și citind discuțiile în curs în comunitățile din care facem parte și avem încredere că vom rămâne deasupra tuturor. Investigăm fiecare cerere înainte de a o sugera publicului nostru. Suntem întotdeauna dispuși să recunoaștem în mod deschis greșelile noastre și să corectăm informațiile atunci când suntem informați despre ele, așa că dacă sunteți expert și vedeți orice greșeli, vă rog [depune o corecție](/links#source-code-suggestions--issues).
+
+### Interes financiar
+
+Nathan - fondatorul și editorul nostru - este un angajat cu normă întreagă de [Ghiduri de confidențialitate](https://www.privacyguides.org/). Nate este lor Digital Content Producator, în principal axat pe crearea de conținut video, găzduind "This Week in Privacy" știri săptămânale podcast livestream, și contribuind la rezumatele de știri. Nate păstrează 100% independența editorială asupra noilor ghiduri de confidențialitate nu exercită în niciun fel, formă sau formă niciun control asupra conținutului de aici. Până în prezent, niciun membru al Ghidurilor de confidențialitate nu a solicitat vreodată modificări la Noul Petrol în afara canalelor publice normale sau a exercitat vreo influență necorespunzătoare asupra conținutului.
+
+În afară de angajarea lui Nate în Ghidul de confidențialitate, nu avem niciun interes financiar legitim în oricare dintre serviciile, produsele sau companiile pe care le-am listat (cum ar fi anumite participații pe acțiuni, scaune de bord sau investiții), și nici nu primim nicio compensație financiară pentru evaluările noastre, liste etc. Folosim link-uri afiliate/referențiale pentru unele servicii care ne vor oferi o mică sumă de compensații financiare sau alte beneficii (ex, stocare sporită în propriile noastre conturi) dacă cititorii se înscriu folosind link-urile furnizate. Toate pot fi văzute. [Aici.](/support/#affiliate-links). Noi nu lista de produse sau servicii doar pentru că acestea oferă link-uri afiliate, ne înscriem pentru link-uri afiliate dacă acestea sunt oferite pe produse sau servicii în care credem și au decis să lista indiferent.
+
+## Echipa
+
+<TeamList members={teamMembersList} />

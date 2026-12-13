@@ -1,0 +1,81 @@
+{
+  "criterias": [
+    "Online sau offline",
+    "Note"
+  ],
+  "tools": {
+    "duck": {
+      "name": "Duck.ai",
+      "logo": "/images/logos/ddg.png",
+      "link": "https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1",
+      "values": {
+        "Online sau offline": "Online",
+        "Note": "De la DuckDuckGo"
+      }
+    },
+    "ensu": {
+      "name": "Ensu",
+      "logo": "/images/logos/ensu.png",
+      "link": "https://ente.com/ensu/",
+      "values": {
+        "Online sau offline": "Offline",
+        "Note": "Din entec"
+      }
+    },
+    "gpt4all": {
+      "name": "GPT4All",
+      "logo": "/images/logos/gpt4all.png",
+      "link": "https://www.nomic.ai/gpt4all",
+      "values": {
+        "Online sau offline": "Offline",
+        "Note": ""
+      }
+    },
+    "jan": {
+      "name": "JanAI",
+      "logo": "/images/logos/janai.png",
+      "link": "https://jan.ai/",
+      "values": {
+        "Online sau offline": "Offline",
+        "Note": ""
+      }
+    },
+    "kagi": {
+      "name": "Kagi",
+      "logo": "/images/logos/kagi.png",
+      "link": "https://blog.kagi.com/announcing-assistant",
+      "values": {
+        "Online sau offline": "Online",
+        "Note": "Necesită contul Kagi"
+      }
+    },
+    "leo": {
+      "name": "Leo",
+      "logo": "/images/logos/brave.png",
+      "link": "https://brave.com/leo/",
+      "values": {
+        "Platform": "Leo",
+        "Online sau offline": "Online",
+        "Note": "De la Brave, necesită Brave Browser"
+      }
+    },
+    "lumo": {
+      "name": "Lumo",
+      "logo": "/images/logos/lumo.png",
+      "link": "https://lumo.proton.me",
+      "values": {
+        "Online sau offline": "Online",
+        "Note": "Din Proton"
+      }
+    },
+    "maple": {
+      "name": "Maple",
+      "logo": "/images/logos/maple.png",
+      "link": "https://trymaple.ai/",
+      "values": {
+        "Online sau offline": "Online",
+        "Note": ""
+      }
+    }
+  }
+}

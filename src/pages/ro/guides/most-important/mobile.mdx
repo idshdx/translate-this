@@ -1,0 +1,35 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Mobile: Introducere\""
+topic: "Introducere în confidențialitatea și securitatea dispozitivelor mobile"
+weight: 7
+draft: false
+---
+
+# Confidențialitate și securitate dispozitive mobile
+
+Smartphone-urile sunt avantajul tehnologiei de supraveghere. Pentru majoritatea oamenilor, supercomputer miniaturale merge cu ei peste tot, urmărire mișcările lor, comunicații, aportul de conținut, interese (prin aplicațiile descărcate și site-uri vizitate), și în multe cazuri ei chiar urmări informații de sănătate ca pașii luate și obiceiurile de somn ca alarmele de dimineață.
+
+**Imaginează-ți o clipă dacă ți s-ar pierde telefonul.** Imaginați-vă un străin ridicând telefonul și verificând. Poate că sunt o persoană bună care încearcă să-și recupereze proprietarul, dar poate că nu sunt. Ei pot vedea aplicația dvs. bancară și poate chiar accesa contul doar prin deschiderea acestuia. Ei pot citi toate textele și defila prin imagini. Ele pot verifica chiar istoricul web sau harta.
+
+Pierderea telefonului este mai mult decât un inconvenient sau cheltuieli: este un risc personal masiv. **Cel mai mare pas pe care îl puteți face pentru a minimiza această supraveghere și pentru a maximiza securitatea dumneavoastră este de a deveni mai puțin dependent de telefon.** De exemplu, dacă mergi la băcănie ca de obicei, știi deja unde este. Lăsați telefonul acasă și luați o listă de cumpărături scrisă manual pe o hârtie.
+
+Oricât am încerca, uneori nu avem de ales decât să purtăm sau să folosim telefoanele. Este posibil să aveți nevoie de ea pentru a naviga la un loc nou sau să fie accesibile în timp ce la locul de muncă. **Următorul pas este de a minimiza datele colectate de telefon în primul rând.** În această secțiune, am de gând să partajeze setările, aplicațiile, și comportamente generale recomandate atât pentru iOS și Android, care pot fi schimbate pentru a maximiza setările de confidențialitate.
+
+## Android sau iOS?
+
+Această dezbatere a avut loc de la începutul telefoanelor inteligente. Adevărul este că în aceste zile, există foarte puține diferențe semnificative în securitatea oricărui dispozitiv care se aplică utilizatorului mediu. ([Sursă](https://proton.me/blog/android-vs-ios-security)) Cu toate acestea, există încă câteva diferențe cheie care merită luate în considerare.
+
+Androizii sunt populare, deoarece acestea sunt ieftine și oferă mult mai mult personalizare decât iOS. Androizii permit magazine de aplicații terțe, cum ar fi F-Droid și aplicații "sideload" direct fără un magazin de aplicații, care pot crește confidențialitatea, dar deschide și posibilitatea de a instala o aplicație rău intenționată dacă nu sunteți atent. Cu toate acestea, procesul Google de verificare a aplicațiilor în Play Store nu este la fel de cuprinzător în comparație cu Apple App Store, ceea ce înseamnă că chiar și în aplicațiile oficiale Play Store rău intenționate sunt relativ frecvente.
+
+Androizii suferă în general de un ciclu de viață mai scurt - de obicei 2-3 ani cel mult - și uneori se luptă cu împingerea actualizărilor în timp util. Acest lucru se datorează faptului că Androids sunt realizate de o varietate de producători care trebuie să modifice fiecare nouă versiune pentru a fi compatibile cu dispozitivele lor, prelungind astfel timpul între eliberarea în amonte și atunci când acesta ajunge în mâinile utilizatorului final. ([Sursă](https://www.tomsguide.com/us/old-phones-unsafe,news-24846.html), [sursă](https://9to5google.com/2023/01/18/android-13-device-distribution/).)
+
+Dacă alegeți să mergeți pe ruta Android, vă recomand cu tărie Google Pixel. Ei primesc cel mai lung suport al oricărui dispozitiv Android (până la 7 ani pentru unele modele), au cea mai bună securitate hardware, obține actualizări mai repede decât alți producători, și nu veți obține aplicații "bloatware" preinstalate sau transmiterea de date unor terțe părți suplimentare, cum ar fi în mod normal, ar fi implicate dacă ați primit un dispozitiv de la un producător ca Samsung, OnePlus, Motorola, etc (plus, veți avea cea mai bună selecție de [sisteme de operare personalizate](/guides/moderately-important/mobile-habits) dacă decideți să faceți acest pas în viitor).
+
+iPhone-urile sunt populare cu oamenii care doresc un dispozitiv care "doar funcționează." Spre deosebire de Android, împingând actualizări este incredibil de rapid, deoarece toate dispozitivele sunt fabricate direct de către Apple cu foarte puțină variație între hardware-ul. În plus, magazinul Apple App are un sistem de aprobare mai strict pentru aplicații decât Google Play, ceea ce înseamnă că este mai greu să plasezi aplicații rău intenționate în App Store decât Google Play Store. ([Sursă](https://nordvpn.com/blog/ios-vs-android-security/).) Aplicațiile malicioase fac uneori încă prin intermediul, dar este mai puțin frecvente.
+
+Dispozitivele Apple sunt garantate cu cel puțin 5 ani de sprijin ([sursă](https://arstechnica.com/gadgets/2024/06/apple-commits-to-5-years-of-iphone-updates-though-it-usually-releases-more-anyway/)), dar sunt frecvent încă primesc actualizări de securitate chiar mai mult timp. Cu toate acestea, ecosistemul Apple este puternic blocat - care este mare pentru securitate, dar înseamnă că nu se poate încărca nici un sistem de operare alternativ sau aplicații terțe (în prezent se depun eforturi în unele țări pentru a forța Apple să se deschidă către magazinele de aplicații terțe și să se debaraseze - în special "Legea privind piețele digitale" a UE - cu toate acestea, punerea în aplicare nu merge bine și implementarea actuală de către Apple este acuzată cu precizie de "condiționalitate malicioasă").
+
+În ceea ce privește confidențialitatea, cred că Apple colectează la fel de multe informații despre tine ca și Google. Diferența este că Apple nu se bazează pe publicitate - în special publicitate orientată - la fel de mult ca Google. În timp ce Apple vinde unele spațiu publicitar, informațiile rămân în primul rând în-house pentru îmbunătățirea produsului. Aceasta este o margine foarte ușoară peste Google, deși cu modificările recomandate în paginile următoare puteți reduce semnificativ datele colectate în ambele cazuri, făcând alegerea preferată în mare măsură personală în cele din urmă. Apple a fost, de asemenea, în mod constant lider în caracteristici implementante care îmbunătățește confidențialitatea utilizatorilor și securitatea, cum ar fi App Tracking Transparență, per-applic permission comggles, și Advanced Data Protection.
+
+Indiferent de dispozitivul pe care îl alegi, **Te descurajez să nu-ți spargi vreodată telefonul.** Compromisul unui telefon ca care dezactivează multe dintre caracteristicile de securitate, vă împiedică să obțineți actualizări de securitate, și, în general, vă face semnificativ mai sensibile la malware.

@@ -1,0 +1,64 @@
+{
+  "session": {
+    "name": "Session",
+    "logo": "/images/logos/session.png",
+    "logo_alt": "Session Logo",
+    "link": "https://getsession.org/",
+    "use_cases": [
+      "Cel mai bun pentru utilizatorii care doresc descentralizate, anonime, ceapa-direcționate de mesagerie"
+    ],
+    "pros": [
+      "[Auditat recent](https://getsession.org/blog/session-code-audit)",
+      "Disponibil pe [toate sistemele de operare](/criteria#definitions)",
+      "Disponibil pe [F- Droid](https://fdroid.getsession.org/)",
+      "Descentralizat",
+      "Nu sunt necesare date cu caracter personal pentru a se înscrie"
+    ],
+    "cons": [
+      "Lipsa [secretul perfect înainte](https://csrc.nist.gov/glossary/term/perfect_forward_secrecy)",
+      "Critismele privind dependența lor de criptomonedă (aspectul criptomonedei este invizibil pentru utilizatorul final)"
+    ]
+  },
+  "signal": {
+    "name": "Signal",
+    "logo": "/images/logos/signal.png",
+    "logo_alt": "Signal Logo",
+    "link": "https://signal.org/",
+    "use_cases": [
+      "Cel mai bun pentru utilizatorii care doresc standardul de aur în intimitate și securitate",
+      "Cel mai bun pentru utilizatorii care sunt confortabili folosind un număr de telefon pentru înregistrare",
+      "Cel mai bun pentru utilizatorii care doresc ceva cu utilizatorii cele mai frecvente și brand-recunoaștere"
+    ],
+    "pros": [
+      "[Auditat recent](https://community.signalusers.org/t/wiki-overview-of-third-party-security-audits/13243)",
+      "Disponibil pe [toate sistemele de operare](/criteria#definitions)",
+      "Numele de utilizator pot fi schimbate oricând un număr nelimitat de ori",
+      "[Securitatea de renume mondial](https://en.wikipedia.org/wiki/Signal_(messaging_app)#Securitate)"
+    ],
+    "cons": [
+      "Nu este disponibil pe F-Droid",
+      "Centralizate",
+      "Numărul de telefon necesar pentru înregistrare (poate fi [VoIP](/guides/less-important/voip))"
+    ]
+  },
+  "simplex": {
+    "name": "SimpleX",
+    "logo": "/images/logos/simplex.png",
+    "logo_alt": "SimpleX Logo",
+    "link": "https://simplex.chat/",
+    "use_cases": [
+      "Cel mai bun pentru adoptorii timpurii care doresc avantajul de vârf în intimitate și inovare anonimitate"
+    ],
+    "pros": [
+      "[Auditat recent](https://simplex.chat/blog/20221108-simplex-chat-v4.2-security-audit-new-website.html)",
+      "Disponibil pe [toate sistemele de operare](/criteria#definitions)",
+      "Disponibil pe [F- Droid](https://f-droid.org/packages/chat.simplex.app/)",
+      "Descentralizat",
+      "Nu sunt necesare date pentru înscriere",
+      "Fără ID-uri de utilizator, adăugați contacte prin codul QR sau link temporar"
+    ],
+    "cons": [
+      "Încă devreme în dezvoltare, pot fi lipseste caracteristici"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Introducere",
+    "description": "Această pagină va acoperi importanța întăririi dispozitivelor mobile, precum și abordarea dezbaterii vechi \"Android vs iOS\" din perspectiva vieții private și a securității.",
+    "link": "/guides/most-important/mobile"
+  },
+  {
+    "title": "Configurări",
+    "description": "Această pagină oferă o listă de setări pe care recomandăm schimbarea pentru a ajuta la reducerea cantității de date colectate de către dispozitivul însuși, pentru a îmbunătăți securitatea, și mai mult.",
+    "link": "/guides/most-important/mobile-settings/"
+  },
+  {
+    "title": "Aplicații de înlocuire",
+    "description": "Această pagină sugerează respectarea vieții private și/sau aplicații axate pe securitate pe care le puteți folosi în locul aplicațiilor stoc care de obicei nava cu dispozitivul. Acesta include aplicații precum calendar, e-mail, navigare, note, fotografii și multe altele.",
+    "link": "/guides/most-important/mobile-apps/"
+  },
+  {
+    "title": "Obiceiuri mobile",
+    "description": "Această pagină acoperă modificările comportamentale pe care le puteți face pentru a face telefonul cât mai privat posibil, inclusiv reducerea numărului de aplicații pe care le instalați, folosind magazine de aplicații terțe, ROM personalizate și multe altele.",
+    "link": "/guides/moderately-important/mobile-habits/"
+  }
+]

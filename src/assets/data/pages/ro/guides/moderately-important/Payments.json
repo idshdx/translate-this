@@ -1,0 +1,59 @@
+{
+  "criterias": [
+    "Carduri virtuale",
+    "Carduri preplătite",
+    "Țări"
+  ],
+  "tools": {
+    "ironvest": {
+      "name": "IronVest",
+      "logo": "/images/logos/ironvest.png",
+      "link": "https://ironvest.com/virtual-cards/",
+      "values": {
+        "Carduri virtuale": "Da, necesită un plan plătit",
+        "Carduri preplătite": "Da",
+        "Țări": "Statele Unite"
+      }
+    },
+    "monzo": {
+      "name": "Monzo",
+      "logo": "/images/logos/monzo.png",
+      "link": "https://monzo.com/i/monzo-plus/",
+      "values": {
+        "Carduri virtuale": "Da, necesită un plan plătit",
+        "Carduri preplătite": "Nu",
+        "Țări": "Regatul Unit"
+      }
+    },
+    "mysudo": {
+      "name": "MySudo",
+      "logo": "/images/logos/mysudo.png",
+      "link": "https://anonyome.com/individuals/mysudo/",
+      "values": {
+        "Carduri virtuale": "Da, necesită un plan plătit",
+        "Carduri preplătite": "Nu",
+        "Țări": "Statele Unite"
+      }
+    },
+    "privacy": {
+      "name": "Privacy",
+      "logo": "/images/logos/privacy.png",
+      "link": "https://app.privacy.com/join/UZ9WY",
+      "values": {
+        "Carduri virtuale": "Da",
+        "Carduri preplătite": "Nu",
+        "Țări": "Statele Unite"
+      }
+    },
+    "revolut": {
+      "name": "Revolut",
+      "logo": "/images/logos/revolut.png",
+      "link": "https://www.revolut.com/",
+      "values": {
+        "Carduri virtuale": "Da, poate necesita un plan plătit în funcție de locație",
+        "Carduri preplătite": "Nu",
+        "Țări": "Australia, Austria, Belgia, Bulgaria, Croația, Republica Cipru, Republica Cehă, Danemarca, Estonia, Finlanda, Franța, Germania, Grecia, Ungaria, Islanda, Irlanda, Italia, Japonia, Letonia, Liechtenstein, Lituania, Luxemburg, Malta, Țările de Jos, Norvegia, Polonia, Portugalia, România, Slovacia, Slovenia, Spania, Suedia, Elveția, Regatul Unit și Statele Unite."
+      }
+    }
+  }
+}

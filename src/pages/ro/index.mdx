@@ -1,0 +1,49 @@
+---
+layout: "@layouts/default.astro"
+title: Acasă
+draft: false
+---
+
+import sections from "@assets/data/pages/ro/index/Sections.json";
+import guides from "@assets/data/pages/ro/index/Guides.json";
+
+import Hero from "@components/pages/front-page/Hero.astro";
+import Section from "@components/pages/front-page/Section.astro";
+import Cards from "@components/pages/front-page/Cards.astro";
+import { TEXT_GRADIENT_PRIMARY } from "@styles/common.ts";
+
+<Hero>
+  <span slot="title">
+    <div>Ghidul începătorului</div>
+
+<span class={TEXT_GRADIENT_PRIMARY}>Confidențialitatea datelor</span>
+    &
+<span class={TEXT_GRADIENT_PRIMARY}>Securitatea cibernetică</span>
+  </span>
+  **Cum ți-ar plăcea să te simți - și mai important, _fi_ - În condiții de siguranță on-line din nou?** Cei mai mulți dintre noi știm că ne-am putea descurca mai bine atunci când vine vorba de obiceiurile noastre online: refolosim parole proaste, împărtășim prea multe informații personale și ne lăsăm expuși la tot felul de riscuri pe internet. Dar nu trebuie să fie așa și nici nu trebuie să fie greu.
+
+  _Bine ati venit la noul ulei._ Acest site este conceput pentru a ajuta cititorii să preia controlul asupra datelor lor și să își recapete confidențialitatea online. **Ești programator, sysadmin, expert în rețele sau hacker? Dacă ai răspuns "nu," ești în locul potrivit!** Acest site nu este destinat experților tehnici. Dacă știți cum să descărcați o aplicație pe telefon, cum să vă înscrieți pentru un cont de e-mail, sau ce este o parolă, aveți calificările pentru a aborda sfaturile și conținutul de pe acest site.
+
+Fie că sunteți în căutarea de a vă păstra în siguranță de furtul de identitate și hacks comune, dacă pur și simplu obiect la supravegherea în masă, sau ceva între, acest site vă va ajuta să învățați elementele de bază despre protejarea identitatea ta, siguranța ta, și datele într-un mod care este accesibil și realizabil. **Bine ai venit la intimitate făcut ușor.**
+
+</Hero>
+
+<Section>
+
+## Secțiuni
+
+Ghiduri care acoperă securitatea, intimitatea și anonimatul grupate în funcție de importanța lor.
+
+<Cards items={sections} color="primary" callToAction="Citeste mai multe" />
+
+</Section>
+
+<Section>
+
+## Ghiduri de pornire rapidă
+
+Ghiduri care sunt frecvent împărtășite ca răspuns la întrebări populare.
+
+<Cards items={guides} color="secondary" callToAction="Află mai multe" />
+
+</Section>

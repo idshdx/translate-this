@@ -1,0 +1,43 @@
+---
+layout: "@layouts/guides.astro"
+title: "Cum obtinerea hacked într-adevăr funcționează"
+topic: "Cum obtinerea hacked într-adevăr funcționează"
+weight: 9
+draft: false
+---
+
+import Highlighting from "@components/common/Highlighting.astro";
+
+# Cum obtinerea hacked într-adevăr funcționează
+
+Una dintre cele mai frecvente concepții greșite despre "obtinerea hacked" este modul în care funcționează cu adevărat. Majoritatea oamenilor cred "**Nimeni nu are nici un motiv să mă hack.**" Deși acest lucru poate fi adevărat, rareori un criminal cibernetic va viza un străin total care s - ar putea să nu aibă nici măcar ceva util. Mentalitatea "Nu sunt o țintă destul de valoroasă" trădează o neînțelegere fundamentală a ceea ce se întâmplă de fapt majorității oamenilor în majoritatea cazurilor. **Iată cum încălcarea datelor și hacking moderne funcționează într-adevăr în cele mai multe situații:**
+
+Dacă citiți acest lucru, probabil aveți un cont cu un serviciu major care are milioane de utilizatori, cum ar fi Gmail, Amazon, eBay, sau Facebook. Infractorii cibernetici inteligenți vizează companii majore ca acestea (și pe cele mai mici). **Aceste companii îndură [miliarde](https://it.slashdot.org/story/24/01/17/1423212/jpmorgan-suffers-45-billion-cyber-attacks-a-day) de atacuri în fiecare zi.**
+
+<Highlighting variant="warning">
+  **Apărătorul trebuie să reușească de fiecare dată, dar atacatorul trebuie să aibă noroc doar o dată.**
+</Highlighting>
+
+Odată ce atacatorul este în, ei fura tot ce pot înainte de a fi observat și dat afară din sistem: nume de utilizator, parole, numere de card, adrese IP, orice jurnalele de serviciu și pot accesa.
+
+De obicei, companiile responsabile criptează cele mai sensibile informații precum parolele și numerele de card (dar [Nu întotdeauna.](https://krebsonsecurity.com/2019/03/facebook-stored-hundreds-of-millions-of-user-passwords-in-plain-text-for-years/)), și rareori lucruri cum ar fi numele de utilizator și adresa IP (care pot dezvălui locația fizică exactă).
+
+Acest lucru contează pentru că pasul doi este de a sorta prin și decripta orice informație hacker a furat. **Există diverse programe - total legale și gratuite - pentru a ajuta la spargerea parolei.** O parolă dată poate fi spartă în mai puțin de o secundă, în funcție de complexitatea acesteia și calculatorul criminalului. Asta nu necesită nici un supercomputer guvernamental. Un calculator decent-puternic capabil să spargă zeci sau sute de parole într-o oră poate costa undeva în jurul valorii de 1000 dolari și poate fi achiziționat de pe raft la magazinul de electronice locale.
+
+## Cum funcționează spargerea parolei
+
+Există două metode principale de a ghici o parolă. Primul se numește "**Atacul dicționarului.**" Asta când **criminalul încarcă un dicționar în software și verifică parola ta împotriva dicționarului, inclusiv variații comune.** De exemplu, `P4ssw0rd` este o variație comună de `password`, astfel încât programul va verifica pentru asta. Diverse dicționare sunt disponibile gratuit, inclusiv parole comune cunoscute (colectate din încălcarea datelor anterioare), versuri cântec, nume celebre, citate, și mai mult. Un hacker poate face chiar și propriul dicționar personalizat pentru tine cu informații cum ar fi numele membrilor familiei, date importante, animale de companie, echipe sportive, și mai mult, ușor colectate pentru gratuit online, folosind [oameni caută site-uri web](/guides/moderately-important/people-search/) și [Informații privind rețelele de socializare publice](/guides/less-important/misc/#sharing-information). Ascensiunea AI a făcut doar mai ușor pentru infractori să colecteze și să organizeze aceste informații rapid și cu puțin efort.
+
+A doua metodă se numește "**Atac brutal.**" Acest lucru este în cazul în care hackerul specifică parametrii (cum ar fi "6-12 caractere, inclusiv litere de caz de sus și de jos") și software-ul ghicește fiecare posibilitate care îndeplinește acest criteriu, începând cu "aaaaaaa," apoi trece la "aaaaaaaa" și așa mai departe. Parolele mai mici de șase caractere, indiferent de complexitate, pot fi brute forțate în [mai puțin de o secundă](https://proton.me/blog/how-long-should-my-password-be/).
+
+Cea mai bună apărare împotriva acestui lucru este de a utiliza o [administrator parole](/guides/most-important/passwords/) pentru a genera parole puternice, unice pentru fiecare cont.
+
+## Alte metode
+
+Există, desigur, nenumărate alte moduri de a obține contul spart. Una dintre cele mai comune este [phishing](/guides/less-important/misc#phishing--clicking-links), în cazul în care un atacator va încerca să vă păcălească în clic pe un link rău intenționat. Acest lucru ar putea veni sub forma unui e-mail/DM vizat, un post dintr-un cont deja compromis pe social media pe care le urmați, sau un [anunț rău intenționat](https://techcrunch.com/2022/12/22/fbi-ad-blocker/). Exemple comune includ lucruri cum ar fi "există o problemă cu pachetul dvs. de la Amazon, faceți clic aici" sau "Sunt oferindu-ne gratuit merch la primii 100 de adepți care fac clic pe acest link." Cea mai bună apărare împotriva acestui lucru este de a fi pur și simplu alertă și precaut de link-uri neașteptate sau "prea bine să fie adevărat" oferte.
+
+Alta se numeste "indemanare credibila." Acest lucru este valabil atunci când refolosiți acreditări (cum ar fi același nume de utilizator și parolă) pe mai multe site-uri. După ce un criminal a obținut deja parola de la o încălcare a datelor anterioare (sau atac de phishing), acestea pot încerca să folosească același [nume utilizator](/guides/less-important/misc#social-media)/[parolă](/guides/most-important/passwords) combinație pe alte site-uri populare, cum ar fi Amazon, Netflix, Facebook, sau [furnizor de email](/guides/moderately-important/email-aliasing). Cea mai bună apărare împotriva acestui lucru este de a evita [refolosirea parolelor](/guides/most-important/passwords/) și pentru a permite [autentificare multifactor](/guides/most-important/mfa/) pe toate conturile.
+
+În cazuri rare (dar nu nemaiauzite), s-ar putea cădea victimă unui fel de malware ca un keylogger sau infostealer. Acestea sunt programe rele - de obicei instalate sub pretexte false, cum ar fi [phishing](/guides/less-important/misc#phishing--clicking-links) - care înregistrează fiecare apăsare de tastă pe care o faceți, cum ar fi termenii de căutare, site-urile pe care le vizitați (potențial inclusiv capturi de ecran), parolele pe care le introduceți sau mai mult. Aceste programe pot ajunge pe calculatorul dvs. într-o varietate de moduri cum ar fi descărcarea suspecte, neîncredere, sau programe piratate, care se încadrează pentru un atac de phishing, sau în cazul în care cineva (cum ar fi un partener abuziv) obține acces la dispozitivul fără să știi. Cel mai bun mod de a apăra împotriva acestui lucru este de a descărca doar software-ul de încredere din surse oficiale și pentru a asigura dispozitivele sunt [curat](/guides/most-important/auditing/) și [actualizat](/guides/less-important/misc/#automatic-updates).
+
+Dacă citești asta, aproape sigur ai fost prins deja în multiple încălcări ale datelor. Puteți verifica site-uri ca [Am fost lovit](https://haveibeenpwned.com/) sau [DataBreach.com](https://databreach.com/) Pentru a vedea ce informații ale tale a fost scurgeri de către cine.

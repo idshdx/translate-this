@@ -1,0 +1,55 @@
+---
+layout: "@layouts/guides.astro"
+title: "Înțelegerea criptării"
+topic: "Ce este criptarea?"
+weight: 6
+draft: false
+---
+
+import Highlighting from "@components/common/Highlighting.astro";
+
+# Înțelegerea criptării
+
+Criptarea este practic folosind un cod pentru a ascunde datele. Să analizăm următoarele numere:
+
+`8 5 12 12 15 (space) 23 15 18 12 5`
+
+Dacă nu o puteți citi, încercați să înlocuiți numerele cu litera corespunzătoare, începând cu A=1 (B=2, C=3, așa mai departe). Rezultatul este:
+
+`H E L L O (space) W O R L D`
+
+Acest cod simplu, în stil școlar este - prin definiție - un tip de criptare. Protocoale moderne de criptare, ca [Semnal](https://en.wikipedia.org/wiki/Signal_Protocol) și [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard), sunt semnificativ mai complicate, dar la bază conceptul este același: **înlocuirea datelor ușor de înțeles cu înlocuitorii care pot fi înțeleși numai cu o cheie.** În exemplul pe care l-am dat mai devreme, cheia este să știe că A=1, B=2 și așa mai departe. În criptarea software-ului mai avansată, cheia ia forma parolei. Domeniul de criptare se numește "criptografie." Vă rugăm să rețineți, aceasta este o explicație extrem de mult prea simplificată.
+
+**Criptarea este un concept central în securitatea cibernetică, precum și în intimitate.** În funcție de modul în care ceva este criptat - dacă este criptat la toate - datele dumneavoastră pot fi expuse la o multitudine de amenințări. De exemplu, majoritatea calculatoarelor - implicit - nu sunt "criptate în repaus." Acest lucru înseamnă că oricine poate pop-out cu ușurință hard disk-ul, conectați-l în computerul lor cu un adaptor USB, și navigați fișierele, fără login sau parolă necesară. Am făcut acest lucru personal propriilor mele dispozitive - și celor ale membrilor familiei (la cererea lor) - de numeroase ori în scopul recuperării datelor. În circumstanțe ideale, aceasta nu este o problemă deoarece fișierele de pe dispozitivul dumneavoastră tind să rămână pe dispozitivul dumneavoastră - cu excepția serviciilor de sincronizare în cloud, cum ar fi Google Drive sau Dropbox. Cu toate acestea, în cazul în care dispozitivul este vreodată furat sau confiscat, nu pot supraestima cât de ușor poate fi accesat conținutul dvs. de către oricine îl posedă, chiar și fără a cunoaște parola de autentificare.
+
+Starea traficului online - adică orice trimiteți de la un dispozitiv la altul - este doar puțin mai bună de atunci. [majoritatea](https://www.darkreading.com/application-security/encrypted-traffic-once-thought-safe-now-responsible-for-most-cyberthreats) traficul pe internet este "criptat în tranzit" - ceea ce înseamnă că este criptat atunci când lasă dispozitivul și călătorește prin internet. Cu toate acestea, majoritatea acestor date sunt decriptate (și adesea stocate) odată ce ajung la serverul furnizorului, ceea ce înseamnă că conținutul este ușor vizibil pentru oricine are acces la acel server pentru orice motiv - și nu doar acces fizic, fie. Asta înseamnă că orice atacator care are acces la server poate avea acces și la conținutul dumneavoastră. Acest lucru poate include nu doar DM-uri, ci conținut "privat" ca o pagină de social media blocată, videoclipuri YouTube nelistate, servere Doar-invitații Discord, și fișiere stocate în cloud.
+
+**Pentru maxima confidentialitate si securitate, este imperativ sa se foloseasca un anumit tip de criptare numita "End-to-End Encription"** (cunoscut și sub alte nume, cum ar fi "e2ee," "zero-cunoaștere criptare," "zero-access criptare," sau "client-side"). Aceasta înseamnă că datele sunt criptate de la expeditor la reciever - nu sunt decriptate la serverele furnizorului. Numai expeditorul și destinatarul pot citi datele, nimeni altcineva între poate - nici chiar furnizorul. (Vezi ce s - a întâmplat sub "[Sfaturi și trucuri](#tips--tricks)")
+
+Nu toate serviciile sunt în măsură să funcționeze cu criptare de la un capăt la altul. De exemplu, o "platformă de social media zero-cunoaștere" nu are sens, deoarece însăși fundamentul social media este că posturile dvs. sunt menite să fie în mare măsură vizibile publicului dorit. Cu toate acestea, comunicațiile directe - cum ar fi DMS, e-mail, și stocarea cloud - pot și ar trebui să fie zero-cunoaștere, chiar dacă numai la-rest (ca în cazul majorității [email criptat](/guides/moderately-important/email/) furnizori).
+
+Criptarea poate și trebuie utilizată în orice situație în care este posibilă și disponibilă. Aceasta include - dar nu se limitează la - comunicații, stocare fișiere, criptare dispozitiv, și mai mult. Pe măsură ce continuați prin acest site, amintiți-vă că: **atunci când se ocupă de dispozitive, cererea de criptare. Atunci când se ocupă de servicii online, cererea de criptare de la un capăt la altul sau zero cunoștințe specifice.**
+
+<Highlighting variant="warning">
+
+## Nu pierde parola!
+
+Poate că cel mai mare dezavantaj al criptarea de la un capăt la altul este faptul că - dacă este făcut corect - furnizorul nu are acces la cheile de criptare. Pur și simplu, furnizorul nu poate reseta e-mail-ul fără criptarea permanentă a tuturor datelor. Am avut personal (sau second-hand văzut alții au) această experiență cu servicii ca [ProtonMail](/guides/moderately-important/email/), [Bitwarden](/guides/most-important/passwords/), și [depozitare în nor](/guides/less-important/backups/). În unele cazuri, există soluții de recuperare recomandate sau de lucru, dar acestea sunt de multe ori neprietenos de utilizator sau vin cu [caveats](https://restoreprivacy.com/protonmail-discloses-user-data-leading-to-arrest-in-spain/) utilizatorul trebuie să fie conștient. Cea mai simplă soluție este să nu-ți pierzi niciodată parola. Pentru mai multe informații despre cum se păstrează în siguranță parolele, vezi [Această pagină](/guides/most-important/passwords/). De asemenea, vă recomandăm să profitați de cele mai multe sau toate metodele de recuperare (atâta timp cât ați cercetat riscurile și acestea se potrivesc dvs. [model de amenințare](/guides/prologue/threat-model/)). Acestea includ adesea lucruri precum un cod de rezervă, contacte de recuperare (cum ar fi o adresă de e-mail secundară sau alți utilizatori care vă pot verifica), un fișier pe care îl puteți descărca, sau ceva similar.
+
+</Highlighting>
+
+## Hashing
+
+Pe măsură ce treci prin călătoria ta de intimitate, uneori poți da peste termenul "hashing." Hashing este un fel de criptare cu sens unic care nu poate fi inversată. Hashing este util pentru o varietate de situații. De exemplu, parolele ar trebui hashed înainte de a fi stocate pe server pentru a se asigura că acestea nu pot fi decriptate în cazul în care serviciul suferă o încălcare a datelor. Hașii de programe pot fi, de asemenea, generate pentru a verifica integritatea înainte de instalare - că programul nu a fost modificat sau corupt în timpul descărcării și este legitim. Aceste zile procesul este în mare măsură automatizat în majoritatea situațiilor - cum ar fi descărcarea și instalarea de actualizări sau aplicații, dar uneori poate (și ar trebui) să fie făcut manual. Per ansamblu hashing nu este un concept ar trebui să vă faceți griji cu privire la prea mult, dar este informații utile pentru a avea ca s-ar putea vedea cuvântul pop-up din când în când.
+
+## Sfaturi și trucuri
+
+- Nu te lăsa influențat de jargon ca "criptare militară." Acesta este un termen de marketing lipsit de sens care nu are valoare sau informații în el. Verificați [politica de confidențialitate](https://write.as/thenewoil/how-to-read-a-privacy-policy) pentru a vedea ce date poate accesa într-adevăr serviciul.
+
+- Fiți conștienți că termenii "acces zero" sau "cunoștințe zero" pot fi uneori înșelătoare, deoarece aceste servicii nu pot fi întotdeauna neapărat acces/cunoștințe ZERO. În timp ce conținutul în sine poate fi criptat, pot exista încă metadate sau alte date periferice accesibile. Asigurați-vă că verificați cu atenție politica de confidențialitate - și contactați serviciul dacă este necesar - pentru a înțelege ce este cu adevărat protejat și ce nu este.
+
+- Amintește-ți [metadate](/guides/prologue/metadata/). Chiar dacă conținutul în sine este criptat în condiții de siguranță, metadatele pot fi la fel de revelatoare. Verificați politica de confidențialitate pentru a vedea ce date nu este criptat. Contactați serviciul cu întrebări dacă nu sunteți sigur.
+
+- Fii precaut la termeni precum "criptare rezistentă la foc" sau alți termeni similari. Acest lucru poate indica un furnizor antiglonț - adică un furnizor care ignoră cererile de aplicare a legii. În timp ce acest lucru poate părea un lucru bun la început, aceste servicii atrage de multe ori și de a se ocupa în mod special pentru infractori, ceea ce înseamnă că este doar o chestiune de timp înainte de a obține închis de aplicare a legii și datele ajunge într-un dulap de probe.
+
+- Fiți conștienți că există _multe_ criptarea și hashing algoritmi disponibile astăzi. Multe dintre ele sunt vechi și au fost depreciate deoarece au fost găsite deficiențe (cum ar fi MD5 sau DES). Deși ar fi imposibil pentru mine de a lista fiecare standard în prezent acceptabil, unele dintre cele comune să se uite pentru include AES, RSA, ECC, SHA256 (sau mai bine), TLS 1.3 (sau mai bine) și Argon2. ML-KEM, ML-DSA și SLH-DSA ar trebui să devină mai frecvente în anii următori ca standarde de criptare post-quantum.

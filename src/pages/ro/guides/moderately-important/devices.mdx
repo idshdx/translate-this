@@ -1,0 +1,237 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Cybersecurity: Device Encription\""
+topic: "\"Device Encription\""
+weight: 2
+draft: false
+---
+
+# Criptare dispozitiv
+
+Criptarea dispozitivelor este esențială pentru a le proteja de accesul neautorizat. Criptarea este gratuit, așa că vă recomandăm criptarea tot ce se poate, doar ai grijă să nu uitați parola și să păstrați sârguincios [copii de siguranță](/guides/less-important/backups).
+
+**Vă recomandăm să puneți prioritate pe criptarea dispozitivelor care sunt ușor portabile,** cum ar fi telefoane, calculatoare laptop, și hard disk-uri externe sau bețe USB. Telefoanele ar trebui să fie criptate ca acestea se pierd și furat de multe ori și să conțină informații sensibile (deși dacă ați urmat meu [recomandări](/guides/most-important/mobile) ar trebui să existe date mai puțin sensibile pe telefon decât majoritatea oamenilor). Laptopurile, chiar dacă nu le iei niciodată de pe birou sau din casă, sunt ușor de furat pentru un hoț, așa că ar trebui să fie criptate.
+
+**Criptarea telefoanelor este ușoară.** Atât Android cât și iOS sunt criptate automat dacă atribuiți un PIN blocare, model, sau altă formă de autentificare. Am recomandat să se permită această caracteristică [mai devreme](/guides/most-important/mobile-settings).
+
+Criptarea desktop-uri, laptop-uri, și hard disk-uri externe necesită un pic mai mult efort. Dispozitive Mac vin cu un program de criptare propriu numit [Vault de fișiere](https://support.apple.com/en-us/HT204837). Acest lucru este relativ sigur și ușor, așa că ar trebui să funcționeze pentru majoritatea oamenilor. Unele ediții Windows vin, de asemenea, cu un serviciu de proprietate ușor de utilizat numit“[BitLocker](https://docs.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview)” Ar trebui să meargă pentru cei care o au. Există câteva considerații cu BitLocker, totuși.
+
+Dacă sunteți crearea unui nou calculator Windows 11 (fie upgrade de la Windows 10 sau de cumpărare de noi), Microsoft face extrem de dificil să treacă prin proces fără a utiliza un cont Microsoft online. Dacă faceți acest lucru, calculatorul va avea automat BitLocker activat, dar va încerca să susțină cheile de recuperare de la serverele Microsoft. În timp ce acest lucru este convenabil, creează, de asemenea, un masiv [portiță de scăpare de securitate](https://www.forbes.com/sites/thomasbrewster/2026/01/22/microsoft-gave-fbi-keys-to-unlock-bitlocker-encrypted-data/), face datele [unu](https://en.wikipedia.org/wiki/2021_Microsoft_Exchange_Server_data_breach)  [încălcare](https://www.theverge.com/2024/4/3/24119787/microsoft-cloud-email-hack-china-us-cyber-report)  [departe](https://en.wikipedia.org/wiki/EternalBlue) de la a fi expus public la orice atacator aleator, și ar trebui remarcat faptul că înregistrările de securitate Microsoft poate fi cel mai generos descris ca "[abismal](https://www.virtru.com/blog/industry-updates/microsoft-data-breaches-2025)".
+
+I [recomandă](/guides/moderately-important/desktop-settings/#windows-11-recommended-settings) împotriva utilizării unui cont Microsoft online din motive de confidențialitate. Poți folosi [Asta](https://www.tomshardware.com/how-to/install-windows-11-without-microsoft-account) ghid pentru a evita cerința de a semna în timpul instalării. Odată ce se face, puteți folosi [Asta](https://arstechnica.com/gadgets/2026/01/how-to-encrypt-your-pcs-disk-without-giving-the-keys-to-microsoft/) ghid pentru a seta BitLocker în sus într-un mod în care cheile de recuperare sunt stocate în condiții de siguranță offline. Dacă doriți să utilizați un cont Microsoft pentru orice motiv, eu încă sugerează stocarea cheile offline. Același ghid ar trebui să funcționeze în timpul instalației inițiale. Dacă ați instalat deja Windows 11 pentru prima dată folosind un cont Microsoft, va trebui să decriptați computerul și apoi să-l recriptați de la zero. Același ghid are instrucțiuni și pentru asta.
+
+Majoritatea distribuțiilor Linux oferă șansa de a cripta complet dispozitivul cu LUKS în timpul instalării.
+
+Pentru hard disk-uri externe, stick-uri USB, și dispozitive Windows fără BitLocker (sau dacă doar nu doriți să utilizați un software de criptare brevetat cum ar fi BitLocker sau File Vault), atunci vă recomandăm [VeraCrypt](https://www.veracrypt.io/en/Home.html). Veracrypt este un software gratuit, open source care permite diferite forme de criptare. Pentru majoritatea cititorilor mei și în majoritatea cazurilor, **utilizează "criptarea completă a discului," însemnând că întregul dispozitiv este criptat complet.**
+
+## Activarea criptării complete a discului cu VeraCrypt
+
+1. Selectați meniul "System" și apoi "Criptează Partiția Sistemului/Drive..."
+
+   <img
+     src="/images/steps/veracrypt-encrypting/01.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+2. Selectați "Criptați o partiție/drive non-sistem."
+
+   <img
+     src="/images/steps/veracrypt-encrypting/02.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+3. Alege "Normal."
+
+   <img
+     src="/images/steps/veracrypt-encrypting/03.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+4. Apoi "Criptați partiția sistemului Windows."
+
+   <img
+     src="/images/steps/veracrypt-encrypting/04.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+5. Asigurați-vă că algoritmii sunt setați la AES și SHA-512
+
+   <img
+     src="/images/steps/veracrypt-encrypting/05.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+6. Alegeți o [Bună frază de password](/guides/most-important/passwords).
+
+   <img
+     src="/images/steps/veracrypt-encrypting/06.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+7. Mutați mouse-ul în jurul valorii de aleatoriu până când bara de la partea de jos este plin și verde, apoi faceți clic pe "Următorul."
+
+   <img
+     src="/images/steps/veracrypt-encrypting/07.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+8. Faceți clic pe "Următorul."
+
+   <img
+     src="/images/steps/veracrypt-encrypting/08.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+9. Alegeți o locație pentru discul de salvare.
+
+   <img
+     src="/images/steps/veracrypt-encrypting/09.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+10. Urmați instrucțiunile de pe această parte și păstrați fișierul și / sau stick-ul USB undeva în condiții de siguranță. Chiar și ceva la fel de simplu ca o actualizare de rutină are potențialul de a merge prost și singura modalitate de a recupera datele va fi de a decripta unitatea folosind acest USB.
+
+    <img
+      src="/images/steps/veracrypt-encrypting/10.png"
+      alt="Screenshot"
+      class="max-w-[500px]"
+    />
+
+11. Odată ce discul de recuperare a fost verificat cu succes, faceți clic pe "Următorul."
+
+    <img
+      src="/images/steps/veracrypt-encrypting/11.png"
+      alt="Screenshot"
+      class="max-w-[500px]"
+    />
+
+12. Selectați un mod de ștergere. Pentru majoritatea oamenilor, cred că 3-pass va oferi cel mai bun amestec de protecție și viteză. Fiți conștienți că cu cât numărul este mai mare, cu atât poate dura mai mult (după cum se explică pe următorul ecran).
+
+    <img
+      src="/images/steps/veracrypt-encrypting/12.png"
+      alt="Screenshot"
+      class="max-w-[500px]"
+    />
+
+13. După aceea, vi se va cere să lăsați VeraCrypt testa sistemul pentru a asigura totul este compatibil și funcționează în mod corespunzător. Când faceți clic pe "Test," sistemul dvs. va reporni și vi se va solicita să introduceți fraza de acces de criptare înainte de cizmele computerului. În majoritatea cazurilor, în cazul în care testul nu reușește, sistemul va reporni și anula operațiunea. În cazuri rare, poate fi necesar să utilizați discul de recuperare pentru a rezolva orice probleme.
+
+    <img
+      src="/images/steps/veracrypt-encrypting/13.png"
+      alt="Screenshot"
+      class="max-w-[500px]"
+    />
+
+14. Dacă testul a avut succes, VeraCrypt va începe automat după logare și vă va determina să începeți procesul de criptare. Asigurați-vă că ați făcut un bun [backup](/guides/less-important/backups) din fișierele dvs. doar pentru a fi în siguranță, apoi faceți clic pe "Criptare" atunci când este gata.
+
+    <img
+      src="/images/steps/veracrypt-encrypting/14.png"
+      alt="Screenshot"
+      class="max-w-[500px]"
+    />
+
+15. VeraCrypt va începe criptarea sistemului. În funcție de dispozitivul dumneavoastră și de modul de ștergere, acest lucru poate dura câteva minute sau câteva ore sau mai mult. Dacă în orice moment trebuie să întrerupeți criptarea - cum ar fi să închideți dispozitivul - puteți apăsa butonul "Defer" și puteți relua procesul în siguranță la o dată ulterioară.
+    <img
+      src="/images/steps/veracrypt-encrypting/15.png"
+      alt="Screenshot"
+      class="max-w-[500px]"
+    />
+
+## Criptarea discurilor externe cu VeraCrypt
+
+Pentru a cripta discuri externe - cum ar fi unități de rezervă - urmați acești pași:
+
+1. Selectați meniul "Instrumente" și apoi "Volum Creation Wizard"
+
+   <img
+     src="/images/steps/veracrypt-external-encrypting/01.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+2. Selectează "Criptează o partiție/motor nesistem"
+
+   <img
+     src="/images/steps/veracrypt-external-encrypting/02.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+3. Selectați "Manual standard VeraCript"
+
+   <img
+     src="/images/steps/veracrypt-external-encrypting/03.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+4. Alegeți "Device ales"
+
+   <img
+     src="/images/steps/veracrypt-external-encrypting/04.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+5. Alegeți discul și partiția pe care doriți să o criptare
+
+   <img
+     src="/images/steps/veracrypt-external-encrypting/05.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+6. Alegeți "Creați volumul criptat și formatați-l" (**ATENȚIONARE**: acest lucru va șterge toate datele deja pe disc)
+
+   <img
+     src="/images/steps/veracrypt-external-encrypting/06.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+7. Selectați "AES" ca Algoritm de criptare și "SHA-512" ca Algoritmul Hash
+
+   <img
+     src="/images/steps/veracrypt-external-encrypting/07.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+8. Verificați dacă dimensiunea discului este corectă (_Rețineți că poate fi puțin mai mic decât spațiul anunțat. În acest exemplu, stick-ul meu USB este promovat ca un 16GB. E normal._)
+
+   <img
+     src="/images/steps/veracrypt-external-encrypting/08.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+9. Alegeți un bun [parolă](/guides/most-important/passwords) sau fraza de pas
+
+   <img
+     src="/images/steps/veracrypt-external-encrypting/09.png"
+     alt="Screenshot"
+     class="max-w-[500px]"
+   />
+
+10. Răspunde dacă va trebui să stochezi fișiere mari (cum ar fi video) sau nu
+
+    <img
+      src="/images/steps/veracrypt-external-encrypting/10.png"
+      alt="Screenshot"
+      class="max-w-[500px]"
+    />
+
+11. Mutați mouse-ul în jurul valorii de aleatoriu până când bara de la partea de jos este plin și verde, apoi faceți clic pe "Format."
+    <img
+      src="/images/steps/veracrypt-external-encrypting/11.png"
+      alt="Screenshot"
+      class="max-w-[500px]"
+    />

@@ -1,0 +1,52 @@
+{
+  "addy": {
+    "name": "Addy.io",
+    "logo": "/images/logos/addyio.png",
+    "logo_alt": "Addy.io Logo",
+    "link": "https://addy.io/",
+    "use_cases": [
+      "Cel mai bun pentru persoanele care folosesc Proton, dar doresc să compartimenteze servicii",
+      "Cel mai bun pentru persoanele cu buget care nu trimit sau primesc multe e-mailuri (planul Lite)"
+    ],
+    "pros": [
+      "Reduceri pentru alte servicii disponibile prin intermediul acestora [parteneriate](https://addy.io/perks/)"
+    ],
+    "cons": [
+      "Limite privind lărgimea de bandă a planurilor inferioare",
+      "Limite privind răspunsurile/trimiterile la toate planurile"
+    ]
+  },
+  "mailx": {
+    "name": "MailX",
+    "logo": "/images/logos/mailx.png",
+    "logo_alt": "MailX Logo",
+    "link": "https://www.ivpn.net/en/services/",
+    "use_cases": [
+      "Cel mai bun pentru persoanele care folosesc [IVPN](/guides/less-important/vpns) sau [SPN](/guides/less-important/vpns/#honorable-mention-safing-private-network)",
+      "Cel mai bun pentru persoanele care doresc control granular asupra filtrului DNS"
+    ],
+    "pros": [
+      "Inclus în planurile IVPN Plus sau Pro Suite",
+      "DNS Granular, personalizabil inclus"
+    ],
+    "cons": [
+      "Nu pot fi achiziționate ca un produs independent, spre deosebire de Addy.io sau SimpleLogin"
+    ]
+  },
+  "simplelogin": {
+    "name": "SimpleLogin",
+    "logo": "/images/logos/simplelogin.png",
+    "logo_alt": "SimpleLogin Logo",
+    "link": "https://simplelogin.io/?slref=thenewoil",
+    "use_cases": [
+      "Cel mai bun pentru persoanele care folosesc Proton și preferă să grupeze sau ecosisteme similare",
+      "Cel mai bun pentru persoanele care trimit sau primesc loturi de emailuri"
+    ],
+    "pros": [
+      "Includerea în planurile nelimitate sau superioare ale Proton",
+      "Se integrează cu [Pasă de Proton](/guides/most-important/passwords)",
+      "Poate fi achiziționat ca un produs independent, dacă doriți"
+    ],
+    "cons": []
+  }
+}

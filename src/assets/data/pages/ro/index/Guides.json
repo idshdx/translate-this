@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Furtul de identitate",
+    "description": "Aceste pagini te vor învăța cum să protejezi împotriva celor mai obișnuite tehnici folosite pentru a te imita și a-ți fura identitatea.",
+    "link": "/guides/quick-start/identity"
+  },
+  {
+    "title": "Dispozitive mobile",
+    "description": "Ai un telefon nou și vrei să obții cât mai multă intimitate și securitate din el? Începe de aici.",
+    "link": "/guides/quick-start/mobile"
+  },
+  {
+    "title": "Calculatoare & laptop de birou",
+    "description": "Doriți să protejați Mac sau PC-ul cât mai mult posibil? Acest ghid este pentru tine!",
+    "link": "/guides/moderately-important/desktop-settings"
+  },
+  {
+    "title": "Rețeaua principală",
+    "description": "Dacă tocmai ați primit un nou router, se gândesc la obținerea unui nou router, sau pur și simplu doresc să știe cel mai bun mod de a proteja rețeaua de acasă de amenințări, acest ghid un punct de pornire must-citit.",
+    "link": "/guides/quick-start/wifi-guide"
+  },
+  {
+    "title": "Creatori ai conținutului",
+    "description": "Dacă doriți să fie un influencer, streamer, sau alt tip de creator de conținut, acest ghid vă va ajuta să vă protejeze de doxxers, urmăritori, și scurgeri de date.",
+    "link": "/guides/quick-start/streamer-guide"
+  }
+]

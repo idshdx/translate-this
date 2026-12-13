@@ -1,0 +1,88 @@
+---
+layout: "@layouts/guides.astro"
+title: "\"Cybersecurity: Cum se creează dispozitive sigure\""
+topic: "Cum se creează dispozitive securizate"
+weight: 2
+draft: false
+---
+
+import Highlighting from "@components/common/Highlighting.astro";
+
+# Cum se creează dispozitive securizate
+
+**Înainte de a începe să vă asigurați viața digitală, mai întâi trebuie să aveți un loc sigur de operare. Aceasta înseamnă că va trebui să aveți dispozitive în care puteți avea încredere sunt sigure, private și fără compromisuri.** Dacă dispozitivul dumneavoastră este compromis, în funcție de natura compromisului, acesta poate scurge date sensibile variind de la indentificabile <span title="Date despre utilizarea dispozitivului și software-ului, performanța și comportamentul utilizatorului trimise unui furnizor pentru analiză, de obicei pentru îmbunătățirea produsului sau pentru publicitate.">telemetrie</span> la parole și legitimații de autentificare (ca în cazul "spyware" sau "stalkerware"). În timp ce unele dintre paginile de mai târziu în acest site va aborda unele dintre aceste alte preocupări (cum ar fi datele de locație), această pagină va discuta cum să auditeze dispozitivele și conturile existente pentru a verifica pentru compromis. Vă rugăm să rețineți că pentru o mare parte din această pagină, [modelarea amenințării](/guides/prologue/threat-model) va juca un rol deosebit de important în acțiunile pe care ar trebui să le luați.
+
+<Highlighting variant="warning">
+
+Este esențial să observăm că este imposibil să se dovedească un negativ. Cu alte cuvinte, **Nimeni nu poate garanta 100% definitiv că un dispozitiv este liber de toate compromisurile cunoscute.** Acest lucru este valabil în special în cazul dispozitivelor folosite, chiar și în cazul celor resetate de fabrică. Cel mai bun mod de a asigura un dispozitiv probabil și rezonabil de sigur este de a cumpăra unul nou în persoană, în numerar de la un comerciant de încredere. Chiar și atunci, în cazul în care modelul de amenințare este un adversar național-stat capabil de a livra [atacuri asupra lanțului de aprovizionare](https://www.crowdstrike.com/cybersecurity-101/cyberattacks/supply-chain-attacks/), Niciodată nu poți fi 100% sigur. Foarte, foarte, foarte puțini oameni vor avea vreodată nevoie să vă faceți griji cu privire la modele de amenințare acest extrem, dar este în valoare de a se afirma pentru a evita a agățarea cititorilor într-un fals sentiment de securitate. Ține minte asta în timp ce citești această pagină.
+
+</Highlighting>
+
+## Resete noi de dispozitive și fabrică
+
+Ideal, **cea mai bună modalitate de a asigura un dispozitiv securizat este de a cumpăra pur și simplu unul nou.** Pentru majoritatea modelelor de amenințare, acest lucru nu este necesar, dar pentru cei cu modele de mare amenințare, ar putea fi cel mai bun mod de a asigura securitatea. De exemplu, cei care trăiesc cu adversarul lor se poate plasa în rău în cazul în care atacator lor este folosind stalkerware și se eliminat - ei vor observa îndepărtarea într-un fel sau altul. (În acest caz, ar trebui să ia în considerare, de asemenea, în cazul în care puteți stoca în condiții de siguranță acest dispozitiv că nu va fi găsit.) Dacă vă temeți că adversarul dumneavoastră este capabil să intercepteze dispozitivul și să-l compromită înainte de a ajunge la el, ar fi cel mai bine să cumpere un dispozitiv în persoană (cu numerar pentru intimitate maximă și anonimat). Pentru recomandarea mea de dispozitive mobile, a se vedea [Aici.](/guides/most-important/mobile#android-or-ios). Pentru recomandarea mea de dispozitive de birou, vezi [Aici.](/guides/moderately-important/desktop-settings).
+
+În loc de a cumpăra un nou dispozitiv, **a doua cea mai bună opțiune este de a reseta dispozitivul curent.** În ambele cazuri, va fi probabil tentat să returneze rapid noul dispozitiv la o stare similară cu cum a fost înainte - aceleași fișiere, aceleași aplicații, etc. Amintește-ți să faci asta cu mare grijă. După cum s-a explicat în restul acestei pagini, compromisul poate veni sub formă de aplicații, setări de cont, și mai mult, așa că nu presupuneți că pentru că ați cumpărat un nou dispozitiv sau ați resetat unul existent că sunteți în siguranță pentru a relua viața ca normal. Tratați dispozitivul curățat ca pe o zonă sigură: examinați cu atenție fiecare fișier și aplicație pe care o lăsați înăuntru ca și cum ar fi potențialul spion.
+
+## Securizarea dispozitivelor mobile
+
+În cazul în care nu puteți cumpăra pur și simplu un nou dispozitiv sau fabrică resetați-l, există o serie de măsuri pe care le puteți lua pentru a verifica integritatea și "curățenia" dispozitivelor mobile.
+
+**Începe cu o repornire de bază a telefonului.** Cele mai multe malware-uri mobile nu sunt persistente, astfel încât dacă dispozitivul este înrădăcinat sau închis (pe care îl descurajez puternic) atunci acest lucru va clar cele mai de bază amenințări. În cazul malware-ului persistent, acest lucru este adesea realizat printr-o aplicație. Multe aplicații mascate ca unelte nevinovate - cum ar fi telespectatorii PDF, lanterne, VPN-uri, sau jocuri - sunt colectarea în secret de date. Ia acest timp pentru a merge prin telefon și **eliminați cât mai multe aplicații posibil.** Chiar dacă aveți încredere în ei - cum ar fi aplicația băncii dumneavoastră - aș recomanda eliminarea acestora dacă nu aveți într-adevăr nevoie de ele sau să le utilizați frecvent.
+
+Următorul, **Gândește-te să faci o scanare a virusului.** Recomand servicii ca [Malwarebytes](https://www.malwarebytes.com/) sau [Bitdefender](https://www.bitdefender.com/), Amândoi oferă un scaner pentru Android și iOS. [iVerifică baza](https://iverify.io/products/basic) este un alt instrument puternic pe care îl recomand pentru a găsi potențial malware pe dispozitivul dumneavoastră. Aplicația costă 1 dolar o dată și puteți trimite datele pentru o scanare puternică, cuprinzătoare o dată pe lună gratuit după aceea. Acest instrument a dovedit [foarte eficace](https://arstechnica.com/security/2024/12/1-phone-scanner-finds-seven-pegasus-spyware-infections/) în unele cazuri. Numai pentru iPhone, puteți lua în considerare, de asemenea, utilizarea [iMazing](https://imazing.com/spyware-analyzer) pentru a scana după orice infecții cunoscute.
+
+Odată ce sunteți destul de sigur că aveți un dispozitiv curat, puteți elimina acest lucru dacă se potrivește modelul de amenințare. Sunt de părere că prin practicarea igienei digitale bune și menținerea dispozitivelor la zi, caracteristicile antivirus stoc sunt suficiente pentru majoritatea utilizatorilor. Dacă aveți un model de amenințare ridicată, puteți alege să păstrați aceste aplicații pe dispozitiv pentru a vă ajuta să vă păstrați în siguranță.
+
+În cele din urmă, să ia acest timp **verifică setările dispozitivului** pentru orice indicatori suplimentari de compromis.
+
+### Pe Android verifica pentru următoarele:
+
+    * Orice aplicație pe care ați omis-o (Setări > aplicații)
+    * Indicatori ai aplicațiilor supraîncărcate (Setări > Aplicații > Acces special la aplicații > Instalează aplicații necunoscute (Căutați orice care spune "permis"))
+    * Aplicații de administrare a dispozitivului (Setări > Securitate > Mai multe setări de securitate > Aplicații de administrare a dispozitivului)
+    * Aplicații de gestionare a certificatelor (Setări > Securitate > Mai multe setări de securitate > Criptare și acreditări > Aplicație de gestionare a certificatelor (nu ar trebui să existe niciun set implicit)
+    * Verificați permisiunile aplicației (Setări > confidențialitate > tabloul de bord pentru confidențialitate)
+    * Alte conturi (Setări > Parole și Conturi)
+    * Alte tastaturi pe care nu le-ai adăugat (Setări > Sisteme > Tastatură)
+    * Alți utilizatori (Setări > Sistem > Utilizatori multipli)
+
+### La verificarea iOS pentru următoarele:
+
+    * Orice aplicație pe care ați omis-o (Setări, în partea de jos)
+    * Ce sincronizare cu iCloud (Setări > [Numele tău] în partea de sus > iCloud)
+    * Profiluri de gestionare a dispozitivelor mobile (Setări > General > VPN & Device Management)
+    * Verificați permisiunile aplicației (Setări > Derulare în partea de jos)
+    * Execută o verificare a siguranței (Setări > confidențialitate și securitate > verificare a siguranței)
+
+## Securizarea dispozitivelor de birou
+
+Din cauza naturii deschise a computerelor desktop și laptop, poate fi mai dificil de verificat pentru semne de compromis pe aceste dispozitive. Încă o dată, cea mai bună mutare aici este de a cumpăra un nou dispozitiv sau, în lipsa că, fabrica resetați unul existent.
+
+Dacă nu sunteți în măsură să cumpere un nou dispozitiv sau fabrică resetați unul existent, începeți cu o scanare antivirus. Pentru dispozitivele Windows, vă recomandăm [Malwarebytes](https://www.malwarebytes.com/) sau [Bitdefender](https://www.bitdefender.com/). Pentru dispozitive Mac, vă recomandăm instrumentele disponibile de la [Obiectiv- A se vedea](https://objective-see.org/tools.html) să scaneze diferite tipuri de compromis.
+
+De asemenea, vă încurajez cu fermitate să treceți prin și să eliminați orice aplicații sau programe de care nu aveți nevoie sau să recunoașteți (aveți grijă cu asta pe Windows, deoarece unele programe pot fi de fapt dependențe pe care programele dvs. existente le necesită pentru a rula).
+
+Pe Macs, examinați toate permisiunile aplicației mergând la secțiunea "Privacy & Security" a Configurărilor dumneavoastră. De asemenea, puteți verifica regulile firewall (Setări > Rețeaua > Firewall) pentru orice excepții neobișnuite și puteți activa modul Lockdown (Setări > Privacy & Security) pentru protecții suplimentare. Un program ca [Little Snitch](https://www.obdev.at/products/littlesnitch/index.html) sau [LuLu](https://objective-see.com/products/lulu.html) vă poate ajuta să detectați orice activitate neobișnuită.
+
+Pe Windows, puteți verifica orice firewall neobișnuit sau setări de securitate (Privacy & Security > Windows Security). Evaluați permisiunile de aplicație pentru orice permisiuni inutile (Privacy & Security > App permissions) și luați în considerare un instrument ca [SimpleWall](https://www.henrypp.org/product/simplewall) să detecteze orice activitate neobișnuită a rețelei.
+
+## Asigurarea conturilor
+
+Această secțiune este un pic vag, deoarece este imposibil pentru mine să acopere fiecare serviciu sau aplicație acolo și setările și capacitățile pentru fiecare serviciu variază sălbatic, cu toate acestea compromisul de cont este un alt mod comun un adversar vă poate supraveghea. Acest lucru poate lua mai multe forme, de la pur și simplu logare și uita la activitatea dumneavoastră pentru a obține o copie a tuturor mesajelor pe propriul lor dispozitiv de sincronizare cu contul.
+
+Începeți prin implementarea securizată [parole](/guides/most-important/passwords) pe toate conturile. Dacă crezi că contul tău a fost compromis, schimbă parola. Ar trebui să adăugați, de asemenea, [autentificarea a doi factori](/guides/most-important/mfa) pentru a evita compromisurile viitoare.
+
+De asemenea, trebuie să verificați setările contului pentru orice alte dispozitive aprobate sau înregistrate. Cele mai multe conturi au un buton cu un singur clic pentru a se deconecta din toate celelalte sesiuni sau a revoca alte dispozitive, care ar trebui să deconecteze orice adversari în cazul în care acestea sunt autentificate în altă parte și obținerea de copii ale mesajelor sau au acces la contul dumneavoastră. În cazul e-mailului, de exemplu, o tehnică comună este de a stabili o adresă de expediere astfel încât un atacator să primească o copie a fiecărui e-mail pe care îl primiți. Asigurați-vă că pentru a verifica regulile de expediere și asigurați-vă că e-mailurile nu sunt transmise la cineva nu doriți ca acestea să meargă la. Între timp, serviciile precum Netflix ar trebui să includă toate celelalte dispozitive în care sunteți conectat. Asigurați-vă că recunoașteți aceste dispozitive.
+
+## Să te protejezi mergând înainte
+
+Acest site este umplut cu sfaturi pentru a proteja confidențialitatea și vă asigura împotriva o multitudine de amenințări comune variind de la publicitate vizate, furt de identitate, încălcări ale datelor, și criminali cibernetici nesofisticate. Este opinia mea (părtinitoare) că totul pe acest site este valoros și în valoare de timp pentru a investiga. Cu toate acestea, mergând înainte, există încă câteva tehnici specifice care ies în evidență:
+
+- **Păstrați dispozitivele securizate.** Acum că ai creat spații digitale sigure, păstrează-le în siguranță. Luați în considerare trecerea la [aplicații](/guides/most-important/mobile-apps) care ajută la protejarea datelor și la păstrarea în siguranță a dispozitivului. Schimbă-te. [configurări mobile](/guides/most-important/mobile-settings) și/sau [configurări desktop](/guides/moderately-important/desktop-settings) pentru a reduce cantitatea de date pe care le partajați. Gândește-te [metadate](/guides/moderately-important/mobile-habits). Luați în considerare trecerea la un sistem de operare personalizat pentru Android, permițând modul Lockdown pe iOS, și / sau Linux pe desktop.
+- **Controlează-ți dispozitivele.** Cel mai bun mod de a vă proteja dispozitivele de compromis este de a le păstra pe tine în orice moment. Pentru că acest lucru nu poate fi întotdeauna posibil, eu, de asemenea, puternic încuraja [criptare](/guides/moderately-important/devices) dispozitivele și setarea parolelor puternice de conectare pentru a preveni accesul neautorizat.
+- **Utilizați parole puternice și autentificare.** Utilizați [administrator parole](/guides/most-important/passwords) și [autentificare multifactor](/guides/most-important/mfa) pentru a proteja conturile de compromis. Pentru a proteja accesul la aceste servicii, recomand securizarea dispozitivelor cu o puternică [fraza de pas](/guides/most-important/passwords#tips--tricks) Doar tu știi. Evitați încuietorile biometrice (cum ar fi FaceID) sau PIN-uri/Patere ușor de ghicit sau alte forme de autentificare care ar putea fi utilizate fără cunoștințe sau consimțământul dumneavoastră dacă dormiți sau în alt mod departe de dispozitiv pentru o perioadă de timp. De asemenea, ar trebui să ia în considerare schimbarea întrebări de securitate și răspunsuri la ceva ce un atacator nu poate ghici pentru a le evita pur și simplu resetarea parolei și obtinerea înapoi în.
+- **Păstrați dispozitivul curat.** Dacă compromisul dispozitivului este o preocupare, asigurați-vă că pentru a păstra dispozitivul cât mai curat de informații sensibile posibil. Comută la un [mesager criptat](/guides/moderately-important/messaging) și să permită dispariția mesajelor. Set your [browser](/guides/most-important/browser) pentru a nu stoca nici o istorie. Întotdeauna amintiți-vă să păstrați dispozitivul cât mai curat de aplicații și fișiere posibil. Luați în considerare utilizarea [VPN](/guides/less-important/vpns) sau [Navigator Tor](/guides/most-important/browser#tor-browser) pentru a proteja traficul de un router sau rețea compromisă.
+Fiți conștienți de faptul că acest site se concentrează pe un model foarte limitat, amenințare la nivel inferior, astfel încât, în timp ce servește ca o fundație mare, s-ar putea să fie nevoie să facă mai multe cercetări și să învețe mai mult pentru a vă proteja în mod adecvat. Intru mai adânc în asta. [Aici.](/guides/prologue/threat-model#what-threat-model-does-this-website-address).
+
+Pentru mai multe informații despre integritatea dispozitivului și cum să vă asigurați că dispozitivele sunt sigure și sigure, încurajez cu fermitate cititorii să verifice [Această pagină](https://www.privacyguides.org/en/device-integrity/) din Ghidul de confidențialitate.

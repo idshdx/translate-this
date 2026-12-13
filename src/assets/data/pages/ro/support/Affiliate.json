@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Bookshop.org",
+    "link": "https://bookshop.org/shop/thenewoil",
+    "img": "/images/logos/bookshop.png",
+    "subtext": "Cărți recomandate despre confidențialitate și securitate"
+  },
+  {
+    "name": "Ente",
+    "link": "https://ente.io",
+    "img": "/images/logos/ente.png",
+    "subtext": "Codul de referință: FDVPU2\nStocare foto criptată"
+  },
+  {
+    "name": "Filen",
+    "link": "https://filen.io/r/834a3bd235bca0caa53141f2ebc30438",
+    "img": "/images/logos/filen.png",
+    "subtext": "Stocare cloud criptată"
+  },
+  {
+    "name": "Mega",
+    "link": "https://mega.nz/aff=UBJLjO7sxZU",
+    "img": "/images/logos/mega.png",
+    "subtext": "Stocare cloud criptată"
+  },
+  {
+    "name": "Nitrokey",
+    "link": "https://shop.nitrokey.com/shop?aff_ref=14",
+    "img": "/images/logos/nitrokey.png",
+    "subtext": "Open source Privacy & security hardware"
+  },
+  {
+    "name": "Optery",
+    "link": "https://get.optery.com/i6hwjfton0ap",
+    "img": "/images/logos/optery.png",
+    "subtext": "Serviciul de ștergere a datelor"
+  },
+  {
+    "name": "OrangeWebsite",
+    "link": "https://affiliate.orangewebsite.com/idevaffiliate.php?id=14853",
+    "img": "/images/logos/orange.png",
+    "subtext": "Furnizor de servicii de găzduire în condiții de confidențialitate"
+  },
+  {
+    "name": "Privacy.com",
+    "link": "https://app.privacy.com/join/UZ9WY",
+    "img": "/images/logos/privacy.png",
+    "subtext": "Mască de card de plată digitală"
+  },
+  {
+    "name": "Proton",
+    "link": "https://go.getproton.me/aff_c?offer_id=7&aff_id=2187",
+    "img": "/images/logos/proton.png",
+    "subtext": "Email criptat, VPN, Cloud Storage, Manager parole, & Calendar"
+  },
+  {
+    "name": "Redact.Dev",
+    "link": "https://redact.dev?affiliateCode=THENEWOIL",
+    "img": "/images/logos/redact.png",
+    "img_dark": "/images/logos/redact-dark.png",
+    "subtext": "Serviciul de ștergere a datelor și a conținutului"
+  },
+  {
+    "name": "SimpleLogin",
+    "link": "https://simplelogin.io/?slref=thenewoil",
+    "img": "/images/logos/simplelogin.png",
+    "subtext": "Serviciul de mascare a adresei de e-mail"
+  },
+  {
+    "name": "Tuta",
+    "link": "https://tuta.com/?t-src=the-new-oil",
+    "img": "/images/logos/tuta.png",
+    "subtext": "Email & calendar criptat"
+  }
+]
